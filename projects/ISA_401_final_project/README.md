@@ -10,15 +10,17 @@ ISA 401 Final Project, Fall 2026, Team 5, Section B
 | Recorded technical presentation (YouTube, unlisted) | [https://youtu.be/NSbE_yQh5X0] |
 | This repository | [https://github.com/valeskjw/ISA_401_final_project] |
 
-## Team
+## Personal Contribution
+
+  In this project we wanted to find out which statistical factors led to a possible march madness upset. We knew what the experts on cbs and espn said every year about why certain games would go certain ways, but we wanted to fact check them with real data and also find commonly overlooked stats like advanced metrics and non-basketball stats such as travel distance. In the end we found a few key statistics such as injuries, 3pt shooting, and bench depth had no correlation with success while factors such as ppg, starbpm, and spg/ turnover margin had large impacts. 
+  I personally built the pipeline that took the stats for each game and assigned a game key and team key to each game. Theys keys could then be joined with other stats on other tables. I used a college basketball R library and a stats API to pull the largest chunk of the data. Stats such as travel distance required a more difficult approach. I used LLM extraction from wikipedia pages to get venue locations and then fed those locations into a geography api to get travel distance for each team for each game. I also created a secondary dataset of the most common phrases pulled from march madness prediction articles from the last ten years to get a profile on what the experts were saying. I joined the common phrases with actual stats that we had pulled to see if they had any validity. This was tested by calculating a significance score for each stat (normalizing for seed) with a benchmark at 0.05. I then worked on creating visualizations for a few of those significant stats. 
+
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| [Joseph Valeski] | [for example: the API pulls and the merge] | [https://USERNAME.github.io/portfolio/#...] |
-| [Dominic Sanchez] | [Visualizations (Upset Rates by Seed, Recent Winning Percentage, Upset Rate by Three Point Percentage, Upset Rates by Steals per Game)] | [https://github.com/dsanchez8306/business_intelligence] |
-| [Nick Begany] | [Markdowns (Upsets by year, Travel distance correlation, Upsets by school size, Bench depth) Visualizations (Upset rate by school size, Upset rate by bench depth)] | [https://github.com/nbegany/portfolio] |
-
-Each member adds this project to their own portfolio site, in their own words, with a link back to this repository and the dashboard, and updates the Skills section of their portfolio and of their business_intelligence README with skills they used in this project.
+| Joseph Valeski | Visualizations (Expert Topics, Expert Topics with Significance, PPG, barthag, Strength of schedule, injuries, stat coverage, upsets by conference, Top2Avg, StarBPM), Markdowns (StatSignificance, 01Basketballstats, travel data, other school stats, Player Stats, season stats, expert advice, Final_Project) | [https://github.com/valeskjw/portfolio/tree/main/projects/ISA_401_final_project] |
+| Dominic Sanchez | Visualizations (Upset Rates by Seed, Recent Winning Percentage, Upset Rate by Three Point Percentage, Upset Rates by Steals per Game)] | [https://github.com/dsanchez8306/business_intelligenc] |
+| Nick Begany | Markdowns (Upsets by year, Travel distance correlation, Upsets by school size, Bench depth) Visualizations (Upset rate by school size, Upset rate by bench depth) | [https://github.com/nbegany/portfolio] |
 
 ## The Question
 
