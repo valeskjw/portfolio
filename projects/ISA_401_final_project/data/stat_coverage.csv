@@ -1,0 +1,217 @@
+Category,Stat,Version,column,n_games,n_non_null,n_null,pct_coverage,pct_null,n_win,n_loss,q_bh,significant_controlled
+Advanced ratings (Torvik),adj_d,Disparity (underdog minus favorite),D_adj_d,1548,588,960,38,62,144,444,4.259698921659626e-5,TRUE
+Advanced ratings (Torvik),adj_d,Favorite,F_adj_d,1548,588,960,38,62,144,444,0.009528616943066096,TRUE
+Advanced ratings (Torvik),adj_d,Underdog,U_adj_d,1548,588,960,38,62,144,444,0.04112696562195876,TRUE
+Advanced ratings (Torvik),adj_d_rk,Disparity (underdog minus favorite),D_adj_d_rk,1548,588,960,38,62,144,444,1.5113285581103904e-4,TRUE
+Advanced ratings (Torvik),adj_d_rk,Favorite,F_adj_d_rk,1548,588,960,38,62,144,444,0.0018450372657003162,TRUE
+Advanced ratings (Torvik),adj_d_rk,Underdog,U_adj_d_rk,1548,588,960,38,62,144,444,0.029922881074346812,TRUE
+Advanced ratings (Torvik),adj_o,Disparity (underdog minus favorite),D_adj_o,1548,588,960,38,62,144,444,0.009528616943066096,TRUE
+Advanced ratings (Torvik),adj_o,Favorite,F_adj_o,1548,588,960,38,62,144,444,0.0048219018595424675,TRUE
+Advanced ratings (Torvik),adj_o,Underdog,U_adj_o,1548,588,960,38,62,144,444,0.7068447003100995,FALSE
+Advanced ratings (Torvik),adj_o_rk,Disparity (underdog minus favorite),D_adj_o_rk,1548,588,960,38,62,144,444,0.0977532680200856,FALSE
+Advanced ratings (Torvik),adj_o_rk,Favorite,F_adj_o_rk,1548,588,960,38,62,144,444,0.0017081529822936315,TRUE
+Advanced ratings (Torvik),adj_o_rk,Underdog,U_adj_o_rk,1548,588,960,38,62,144,444,0.7888956063357472,FALSE
+Advanced ratings (Torvik),adj_t,Disparity (underdog minus favorite),D_adj_t,1548,588,960,38,62,144,444,0.972037077077841,FALSE
+Advanced ratings (Torvik),adj_t,Favorite,F_adj_t,1548,588,960,38,62,144,444,0.6029222046658831,FALSE
+Advanced ratings (Torvik),adj_t,Underdog,U_adj_t,1548,588,960,38,62,144,444,0.6029222046658831,FALSE
+Advanced ratings (Torvik),adj_t_rk,Disparity (underdog minus favorite),D_adj_t_rk,1548,588,960,38,62,144,444,0.9475358190378903,FALSE
+Advanced ratings (Torvik),adj_t_rk,Favorite,F_adj_t_rk,1548,588,960,38,62,144,444,0.593627535062744,FALSE
+Advanced ratings (Torvik),adj_t_rk,Underdog,U_adj_t_rk,1548,588,960,38,62,144,444,0.45421234178544234,FALSE
+Advanced ratings (Torvik),barthag,Disparity (underdog minus favorite),D_barthag,1548,588,960,38,62,144,444,1.6891763865071887e-6,TRUE
+Advanced ratings (Torvik),barthag,Favorite,F_barthag,1548,588,960,38,62,144,444,6.960249397399312e-7,TRUE
+Advanced ratings (Torvik),barthag,Underdog,U_barthag,1548,588,960,38,62,144,444,0.02909739018986683,TRUE
+Advanced ratings (Torvik),barthag_rk,Disparity (underdog minus favorite),D_barthag_rk,1548,588,960,38,62,144,444,1.1469822813210046e-5,TRUE
+Advanced ratings (Torvik),barthag_rk,Favorite,F_barthag_rk,1548,588,960,38,62,144,444,1.6891763865071887e-6,TRUE
+Advanced ratings (Torvik),barthag_rk,Underdog,U_barthag_rk,1548,588,960,38,62,144,444,0.033484135913396516,TRUE
+Advanced ratings (Torvik),wab,Disparity (underdog minus favorite),D_wab,1548,588,960,38,62,144,444,0.014206919288577854,TRUE
+Advanced ratings (Torvik),wab,Favorite,F_wab,1548,588,960,38,62,144,444,0.055237800020202385,FALSE
+Advanced ratings (Torvik),wab,Underdog,U_wab,1548,588,960,38,62,144,444,0.7008657148552445,FALSE
+Basic basketball,APG,Disparity (underdog minus favorite),D_APG,1548,853,695,55.1,44.9,190,663,0.9704711660055094,FALSE
+Basic basketball,APG,Favorite,F_APG,1548,853,695,55.1,44.9,190,663,0.758294940201851,FALSE
+Basic basketball,APG,Underdog,U_APG,1548,853,695,55.1,44.9,190,663,0.6505505691659824,FALSE
+Basic basketball,AvgMargin,Disparity (underdog minus favorite),D_AvgMargin,1548,1548,0,100,0,329,1219,2.5257094085849506e-5,TRUE
+Basic basketball,AvgMargin,Favorite,F_AvgMargin,1548,1548,0,100,0,329,1219,1.0990469973637957e-5,TRUE
+Basic basketball,AvgMargin,Underdog,U_AvgMargin,1548,1548,0,100,0,329,1219,0.2993100484319327,FALSE
+Basic basketball,BlocksPerGame,Disparity (underdog minus favorite),D_BlocksPerGame,1548,853,695,55.1,44.9,190,663,0.8782793467749387,FALSE
+Basic basketball,BlocksPerGame,Favorite,F_BlocksPerGame,1548,853,695,55.1,44.9,190,663,0.7068447003100995,FALSE
+Basic basketball,BlocksPerGame,Underdog,U_BlocksPerGame,1548,853,695,55.1,44.9,190,663,0.9441388253486233,FALSE
+Basic basketball,DRPG,Disparity (underdog minus favorite),D_DRPG,1548,853,695,55.1,44.9,190,663,0.502702796105419,FALSE
+Basic basketball,DRPG,Favorite,F_DRPG,1548,853,695,55.1,44.9,190,663,0.972037077077841,FALSE
+Basic basketball,DRPG,Underdog,U_DRPG,1548,853,695,55.1,44.9,190,663,0.38878007508977425,FALSE
+Basic basketball,FG_Pct,Disparity (underdog minus favorite),D_FG_Pct,1548,853,695,55.1,44.9,190,663,0.8865855228618237,FALSE
+Basic basketball,FG_Pct,Favorite,F_FG_Pct,1548,853,695,55.1,44.9,190,663,0.26837533817535647,FALSE
+Basic basketball,FG_Pct,Underdog,U_FG_Pct,1548,853,695,55.1,44.9,190,663,0.38878007508977425,FALSE
+Basic basketball,FT_Pct,Disparity (underdog minus favorite),D_FT_Pct,1548,853,695,55.1,44.9,190,663,0.9023835644064263,FALSE
+Basic basketball,FT_Pct,Favorite,F_FT_Pct,1548,853,695,55.1,44.9,190,663,0.8076080151778099,FALSE
+Basic basketball,FT_Pct,Underdog,U_FT_Pct,1548,853,695,55.1,44.9,190,663,0.972037077077841,FALSE
+Basic basketball,FoulsPerGame,Disparity (underdog minus favorite),D_FoulsPerGame,1548,853,695,55.1,44.9,190,663,0.8980101919476227,FALSE
+Basic basketball,FoulsPerGame,Favorite,F_FoulsPerGame,1548,853,695,55.1,44.9,190,663,0.8865855228618237,FALSE
+Basic basketball,FoulsPerGame,Underdog,U_FoulsPerGame,1548,853,695,55.1,44.9,190,663,0.9704711660055094,FALSE
+Basic basketball,Losses,Disparity (underdog minus favorite),D_Losses,1548,1548,0,100,0,329,1219,0.6505505691659824,FALSE
+Basic basketball,Losses,Favorite,F_Losses,1548,1548,0,100,0,329,1219,0.2490517059220229,FALSE
+Basic basketball,Losses,Underdog,U_Losses,1548,1548,0,100,0,329,1219,0.8076080151778099,FALSE
+Basic basketball,ORPG,Disparity (underdog minus favorite),D_ORPG,1548,853,695,55.1,44.9,190,663,0.2871597387364221,FALSE
+Basic basketball,ORPG,Favorite,F_ORPG,1548,853,695,55.1,44.9,190,663,0.07412948642393762,FALSE
+Basic basketball,ORPG,Underdog,U_ORPG,1548,853,695,55.1,44.9,190,663,0.8531992846481756,FALSE
+Basic basketball,PAPG,Disparity (underdog minus favorite),D_PAPG,1548,1548,0,100,0,329,1219,0.9903579632514132,FALSE
+Basic basketball,PAPG,Favorite,F_PAPG,1548,1548,0,100,0,329,1219,0.8782793467749387,FALSE
+Basic basketball,PAPG,Underdog,U_PAPG,1548,1548,0,100,0,329,1219,0.8782793467749387,FALSE
+Basic basketball,PPG,Disparity (underdog minus favorite),D_PPG,1548,1548,0,100,0,329,1219,0.009528616943066096,TRUE
+Basic basketball,PPG,Favorite,F_PPG,1548,1548,0,100,0,329,1219,0.0035155493379906222,TRUE
+Basic basketball,PPG,Underdog,U_PPG,1548,1548,0,100,0,329,1219,0.7308578592859121,FALSE
+Basic basketball,RPG,Disparity (underdog minus favorite),D_RPG,1548,853,695,55.1,44.9,190,663,0.838083591000547,FALSE
+Basic basketball,RPG,Favorite,F_RPG,1548,853,695,55.1,44.9,190,663,0.32908302003181444,FALSE
+Basic basketball,RPG,Underdog,U_RPG,1548,853,695,55.1,44.9,190,663,0.4560026619083934,FALSE
+Basic basketball,StealsPerGame,Disparity (underdog minus favorite),D_StealsPerGame,1548,853,695,55.1,44.9,190,663,0.019857200763697527,TRUE
+Basic basketball,StealsPerGame,Favorite,F_StealsPerGame,1548,853,695,55.1,44.9,190,663,0.14066827790424669,FALSE
+Basic basketball,StealsPerGame,Underdog,U_StealsPerGame,1548,853,695,55.1,44.9,190,663,0.15228574747534962,FALSE
+Basic basketball,ThreeP_Pct,Disparity (underdog minus favorite),D_ThreeP_Pct,1548,853,695,55.1,44.9,190,663,0.5871657953318592,FALSE
+Basic basketball,ThreeP_Pct,Favorite,F_ThreeP_Pct,1548,853,695,55.1,44.9,190,663,0.9441388253486233,FALSE
+Basic basketball,ThreeP_Pct,Underdog,U_ThreeP_Pct,1548,853,695,55.1,44.9,190,663,0.366613885131958,FALSE
+Basic basketball,TurnoversPerGame,Disparity (underdog minus favorite),D_TurnoversPerGame,1548,853,695,55.1,44.9,190,663,0.4560026619083934,FALSE
+Basic basketball,TurnoversPerGame,Favorite,F_TurnoversPerGame,1548,853,695,55.1,44.9,190,663,0.7665400191942885,FALSE
+Basic basketball,TurnoversPerGame,Underdog,U_TurnoversPerGame,1548,853,695,55.1,44.9,190,663,0.6505505691659824,FALSE
+Basic basketball,WinPct,Disparity (underdog minus favorite),D_WinPct,1548,1548,0,100,0,329,1219,0.5205588825790969,FALSE
+Basic basketball,WinPct,Favorite,F_WinPct,1548,1548,0,100,0,329,1219,0.17884530924594078,FALSE
+Basic basketball,WinPct,Underdog,U_WinPct,1548,1548,0,100,0,329,1219,0.8865855228618237,FALSE
+Basic basketball,Wins,Disparity (underdog minus favorite),D_Wins,1548,1548,0,100,0,329,1219,0.2128044167100746,FALSE
+Basic basketball,Wins,Favorite,F_Wins,1548,1548,0,100,0,329,1219,0.11773759035125725,FALSE
+Basic basketball,Wins,Underdog,U_Wins,1548,1548,0,100,0,329,1219,0.9430646745650847,FALSE
+Coach,SeasonsEverAtSchool,Disparity (underdog minus favorite),D_SeasonsEverAtSchool,1548,1548,0,100,0,329,1219,0.35834501080899983,FALSE
+Coach,SeasonsEverAtSchool,Favorite,F_SeasonsEverAtSchool,1548,1548,0,100,0,329,1219,0.15228574747534962,FALSE
+Coach,SeasonsEverAtSchool,Underdog,U_SeasonsEverAtSchool,1548,1548,0,100,0,329,1219,0.8759907221308794,FALSE
+Coach,YearsAtSchool,Disparity (underdog minus favorite),D_YearsAtSchool,1548,1548,0,100,0,329,1219,0.35834501080899983,FALSE
+Coach,YearsAtSchool,Favorite,F_YearsAtSchool,1548,1548,0,100,0,329,1219,0.15348625660286233,FALSE
+Coach,YearsAtSchool,Underdog,U_YearsAtSchool,1548,1548,0,100,0,329,1219,0.8782793467749387,FALSE
+Four factors,FF_FT_Rate,Disparity (underdog minus favorite),D_FF_FT_Rate,1548,853,695,55.1,44.9,190,663,0.3606810840349448,FALSE
+Four factors,FF_FT_Rate,Favorite,F_FF_FT_Rate,1548,853,695,55.1,44.9,190,663,0.9066195091999633,FALSE
+Four factors,FF_FT_Rate,Underdog,U_FF_FT_Rate,1548,853,695,55.1,44.9,190,663,0.37824335428032546,FALSE
+Four factors,FF_ORB_Pct,Disparity (underdog minus favorite),D_FF_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.3978945491992469,FALSE
+Four factors,FF_ORB_Pct,Favorite,F_FF_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.09730611072150443,FALSE
+Four factors,FF_ORB_Pct,Underdog,U_FF_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.7068447003100995,FALSE
+Four factors,FF_Opp_FT_Rate,Disparity (underdog minus favorite),D_FF_Opp_FT_Rate,1548,853,695,55.1,44.9,190,663,0.6609258137012998,FALSE
+Four factors,FF_Opp_FT_Rate,Favorite,F_FF_Opp_FT_Rate,1548,853,695,55.1,44.9,190,663,0.9784763259648475,FALSE
+Four factors,FF_Opp_FT_Rate,Underdog,U_FF_Opp_FT_Rate,1548,853,695,55.1,44.9,190,663,0.5553570976907546,FALSE
+Four factors,FF_Opp_ORB_Pct,Disparity (underdog minus favorite),D_FF_Opp_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.5655571750019975,FALSE
+Four factors,FF_Opp_ORB_Pct,Favorite,F_FF_Opp_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.40463017466889495,FALSE
+Four factors,FF_Opp_ORB_Pct,Underdog,U_FF_Opp_ORB_Pct,1548,853,695,55.1,44.9,190,663,0.8840461749930167,FALSE
+Four factors,FF_Opp_TOV_Pct,Disparity (underdog minus favorite),D_FF_Opp_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.009528616943066096,TRUE
+Four factors,FF_Opp_TOV_Pct,Favorite,F_FF_Opp_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.05077555810852148,FALSE
+Four factors,FF_Opp_TOV_Pct,Underdog,U_FF_Opp_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.4657328576204212,FALSE
+Four factors,FF_Opp_eFG_Pct,Disparity (underdog minus favorite),D_FF_Opp_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.6067532045206091,FALSE
+Four factors,FF_Opp_eFG_Pct,Favorite,F_FF_Opp_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.45421234178544234,FALSE
+Four factors,FF_Opp_eFG_Pct,Underdog,U_FF_Opp_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.972037077077841,FALSE
+Four factors,FF_TOV_Pct,Disparity (underdog minus favorite),D_FF_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.33312073581621154,FALSE
+Four factors,FF_TOV_Pct,Favorite,F_FF_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.5395427032066239,FALSE
+Four factors,FF_TOV_Pct,Underdog,U_FF_TOV_Pct,1548,853,695,55.1,44.9,190,663,0.7068447003100995,FALSE
+Four factors,FF_eFG_Pct,Disparity (underdog minus favorite),D_FF_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.9704711660055094,FALSE
+Four factors,FF_eFG_Pct,Favorite,F_FF_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.40463017466889495,FALSE
+Four factors,FF_eFG_Pct,Underdog,U_FF_eFG_Pct,1548,853,695,55.1,44.9,190,663,0.45421234178544234,FALSE
+Player (star power and depth),BenchMinShare,Disparity (underdog minus favorite),D_BenchMinShare,1548,664,884,42.9,57.1,157,507,0.34937295646280964,FALSE
+Player (star power and depth),BenchMinShare,Favorite,F_BenchMinShare,1548,664,884,42.9,57.1,157,507,0.33312073581621154,FALSE
+Player (star power and depth),BenchMinShare,Underdog,U_BenchMinShare,1548,664,884,42.9,57.1,157,507,0.6896793292814859,FALSE
+Player (star power and depth),MaxUsage,Disparity (underdog minus favorite),D_MaxUsage,1548,664,884,42.9,57.1,157,507,0.16714880711838798,FALSE
+Player (star power and depth),MaxUsage,Favorite,F_MaxUsage,1548,664,884,42.9,57.1,157,507,0.33052935260353244,FALSE
+Player (star power and depth),MaxUsage,Underdog,U_MaxUsage,1548,664,884,42.9,57.1,157,507,0.4560026619083934,FALSE
+Player (star power and depth),Players,Disparity (underdog minus favorite),D_Players,1548,664,884,42.9,57.1,157,507,0.44570098061502106,FALSE
+Player (star power and depth),Players,Favorite,F_Players,1548,664,884,42.9,57.1,157,507,0.9642086955116814,FALSE
+Player (star power and depth),Players,Underdog,U_Players,1548,664,884,42.9,57.1,157,507,0.33312073581621154,FALSE
+Player (star power and depth),PlayersOver5Pct,Disparity (underdog minus favorite),D_PlayersOver5Pct,1548,664,884,42.9,57.1,157,507,0.9642086955116814,FALSE
+Player (star power and depth),PlayersOver5Pct,Favorite,F_PlayersOver5Pct,1548,664,884,42.9,57.1,157,507,0.9642086955116814,FALSE
+Player (star power and depth),PlayersOver5Pct,Underdog,U_PlayersOver5Pct,1548,664,884,42.9,57.1,157,507,0.972037077077841,FALSE
+Player (star power and depth),RotationSize,Disparity (underdog minus favorite),D_RotationSize,1548,664,884,42.9,57.1,157,507,0.6226642300133839,FALSE
+Player (star power and depth),RotationSize,Favorite,F_RotationSize,1548,664,884,42.9,57.1,157,507,0.4828246343154443,FALSE
+Player (star power and depth),RotationSize,Underdog,U_RotationSize,1548,664,884,42.9,57.1,157,507,0.9441388253486233,FALSE
+Player (star power and depth),StarBPM,Disparity (underdog minus favorite),D_StarBPM,1548,664,884,42.9,57.1,157,507,0.029922881074346812,TRUE
+Player (star power and depth),StarBPM,Favorite,F_StarBPM,1548,664,884,42.9,57.1,157,507,0.017432863613792458,TRUE
+Player (star power and depth),StarBPM,Underdog,U_StarBPM,1548,664,884,42.9,57.1,157,507,0.555226235630306,FALSE
+Player (star power and depth),StarDBPM,Disparity (underdog minus favorite),D_StarDBPM,1548,664,884,42.9,57.1,157,507,0.014456844053417623,TRUE
+Player (star power and depth),StarDBPM,Favorite,F_StarDBPM,1548,664,884,42.9,57.1,157,507,0.36573517316187,FALSE
+Player (star power and depth),StarDBPM,Underdog,U_StarDBPM,1548,664,884,42.9,57.1,157,507,0.028648153977362145,TRUE
+Player (star power and depth),StarMinShare,Disparity (underdog minus favorite),D_StarMinShare,1548,664,884,42.9,57.1,157,507,0.432364224706889,FALSE
+Player (star power and depth),StarMinShare,Favorite,F_StarMinShare,1548,664,884,42.9,57.1,157,507,0.6896793292814859,FALSE
+Player (star power and depth),StarMinShare,Underdog,U_StarMinShare,1548,664,884,42.9,57.1,157,507,0.4657328576204212,FALSE
+Player (star power and depth),StarOBPM,Disparity (underdog minus favorite),D_StarOBPM,1548,664,884,42.9,57.1,157,507,0.7772769150550957,FALSE
+Player (star power and depth),StarOBPM,Favorite,F_StarOBPM,1548,664,884,42.9,57.1,157,507,0.1852498609519951,FALSE
+Player (star power and depth),StarOBPM,Underdog,U_StarOBPM,1548,664,884,42.9,57.1,157,507,0.4657328576204212,FALSE
+Player (star power and depth),StarORtg,Disparity (underdog minus favorite),D_StarORtg,1548,664,884,42.9,57.1,157,507,0.7068447003100995,FALSE
+Player (star power and depth),StarORtg,Favorite,F_StarORtg,1548,664,884,42.9,57.1,157,507,0.44829235982587845,FALSE
+Player (star power and depth),StarORtg,Underdog,U_StarORtg,1548,664,884,42.9,57.1,157,507,0.14066827790424669,FALSE
+Player (star power and depth),StarPORPAG,Disparity (underdog minus favorite),D_StarPORPAG,1548,664,884,42.9,57.1,157,507,0.26243709182509595,FALSE
+Player (star power and depth),StarPORPAG,Favorite,F_StarPORPAG,1548,664,884,42.9,57.1,157,507,0.05848410530712928,FALSE
+Player (star power and depth),StarPORPAG,Underdog,U_StarPORPAG,1548,664,884,42.9,57.1,157,507,0.9704711660055094,FALSE
+Player (star power and depth),StarTS,Disparity (underdog minus favorite),D_StarTS,1548,664,884,42.9,57.1,157,507,0.40463017466889495,FALSE
+Player (star power and depth),StarTS,Favorite,F_StarTS,1548,664,884,42.9,57.1,157,507,0.9642086955116814,FALSE
+Player (star power and depth),StarTS,Underdog,U_StarTS,1548,664,884,42.9,57.1,157,507,0.15348625660286233,FALSE
+Player (star power and depth),StarUsage,Disparity (underdog minus favorite),D_StarUsage,1548,664,884,42.9,57.1,157,507,0.8385104410278086,FALSE
+Player (star power and depth),StarUsage,Favorite,F_StarUsage,1548,664,884,42.9,57.1,157,507,0.40463017466889495,FALSE
+Player (star power and depth),StarUsage,Underdog,U_StarUsage,1548,664,884,42.9,57.1,157,507,0.6790946825505007,FALSE
+Player (star power and depth),Top2Avg,Disparity (underdog minus favorite),D_Top2Avg,1548,664,884,42.9,57.1,157,507,0.0018450372657003162,TRUE
+Player (star power and depth),Top2Avg,Favorite,F_Top2Avg,1548,664,884,42.9,57.1,157,507,0.0036845854463179862,TRUE
+Player (star power and depth),Top2Avg,Underdog,U_Top2Avg,1548,664,884,42.9,57.1,157,507,0.35005841159009754,FALSE
+Player (star power and depth),Top5MinShare,Disparity (underdog minus favorite),D_Top5MinShare,1548,664,884,42.9,57.1,157,507,0.34937295646280964,FALSE
+Player (star power and depth),Top5MinShare,Favorite,F_Top5MinShare,1548,664,884,42.9,57.1,157,507,0.33312073581621154,FALSE
+Player (star power and depth),Top5MinShare,Underdog,U_Top5MinShare,1548,664,884,42.9,57.1,157,507,0.6896793292814859,FALSE
+Player (star power and depth),Top7MinShare,Disparity (underdog minus favorite),D_Top7MinShare,1548,664,884,42.9,57.1,157,507,0.8076080151778099,FALSE
+Player (star power and depth),Top7MinShare,Favorite,F_Top7MinShare,1548,664,884,42.9,57.1,157,507,0.7068447003100995,FALSE
+Player (star power and depth),Top7MinShare,Underdog,U_Top7MinShare,1548,664,884,42.9,57.1,157,507,0.972037077077841,FALSE
+Player availability,MissingMinutes,Disparity (underdog minus favorite),D_MissingMinutes,1548,624,924,40.3,59.7,148,476,0.5045807553691957,FALSE
+Player availability,MissingMinutes,Favorite,F_MissingMinutes,1548,624,924,40.3,59.7,148,476,0.6559883109690514,FALSE
+Player availability,MissingMinutes,Underdog,U_MissingMinutes,1548,624,924,40.3,59.7,148,476,0.12931133873954376,FALSE
+Player availability,MissingPlayers,Disparity (underdog minus favorite),D_MissingPlayers,1548,624,924,40.3,59.7,148,476,0.40463017466889495,FALSE
+Player availability,MissingPlayers,Favorite,F_MissingPlayers,1548,624,924,40.3,59.7,148,476,0.7591505839408328,FALSE
+Player availability,MissingPlayers,Underdog,U_MissingPlayers,1548,624,924,40.3,59.7,148,476,0.0973676011373734,FALSE
+Schedule and form,Last10OppWinPct,Disparity (underdog minus favorite),D_Last10OppWinPct,1548,1548,0,100,0,329,1219,0.33052935260353244,FALSE
+Schedule and form,Last10OppWinPct,Favorite,F_Last10OppWinPct,1548,1548,0,100,0,329,1219,0.45421234178544234,FALSE
+Schedule and form,Last10OppWinPct,Underdog,U_Last10OppWinPct,1548,1548,0,100,0,329,1219,0.4828246343154443,FALSE
+Schedule and form,Last10WinPct,Disparity (underdog minus favorite),D_Last10WinPct,1548,1548,0,100,0,329,1219,0.9784763259648475,FALSE
+Schedule and form,Last10WinPct,Favorite,F_Last10WinPct,1548,1548,0,100,0,329,1219,0.42730437910679964,FALSE
+Schedule and form,Last10WinPct,Underdog,U_Last10WinPct,1548,1548,0,100,0,329,1219,0.45421234178544234,FALSE
+Schedule and form,OOWP,Disparity (underdog minus favorite),D_OOWP,1548,1548,0,100,0,329,1219,0.35005841159009754,FALSE
+Schedule and form,OOWP,Favorite,F_OOWP,1548,1548,0,100,0,329,1219,0.44180531560110986,FALSE
+Schedule and form,OOWP,Underdog,U_OOWP,1548,1548,0,100,0,329,1219,0.5696306880785643,FALSE
+Schedule and form,OWP,Disparity (underdog minus favorite),D_OWP,1548,1548,0,100,0,329,1219,0.34830571020162454,FALSE
+Schedule and form,OWP,Favorite,F_OWP,1548,1548,0,100,0,329,1219,0.3246453739730887,FALSE
+Schedule and form,OWP,Underdog,U_OWP,1548,1548,0,100,0,329,1219,0.7068447003100995,FALSE
+Schedule and form,RPI,Disparity (underdog minus favorite),D_RPI,1548,1548,0,100,0,329,1219,0.0035155493379906222,TRUE
+Schedule and form,RPI,Favorite,F_RPI,1548,1548,0,100,0,329,1219,0.01694884978638306,TRUE
+Schedule and form,RPI,Underdog,U_RPI,1548,1548,0,100,0,329,1219,0.7068447003100995,FALSE
+Schedule and form,SOS,Disparity (underdog minus favorite),D_SOS,1548,1548,0,100,0,329,1219,0.33052935260353244,FALSE
+Schedule and form,SOS,Favorite,F_SOS,1548,1548,0,100,0,329,1219,0.2993100484319327,FALSE
+Schedule and form,SOS,Underdog,U_SOS,1548,1548,0,100,0,329,1219,0.6728050309658649,FALSE
+Schedule and form,SOSRank,Disparity (underdog minus favorite),D_SOSRank,1548,1548,0,100,0,329,1219,0.4560026619083934,FALSE
+Schedule and form,SOSRank,Favorite,F_SOSRank,1548,1548,0,100,0,329,1219,0.42311698619070875,FALSE
+Schedule and form,SOSRank,Underdog,U_SOSRank,1548,1548,0,100,0,329,1219,0.7068447003100995,FALSE
+Schedule and form,nc_cur_sos,Disparity (underdog minus favorite),D_nc_cur_sos,1548,588,960,38,62,144,444,0.5854943683297489,FALSE
+Schedule and form,nc_cur_sos,Favorite,F_nc_cur_sos,1548,588,960,38,62,144,444,0.9704711660055094,FALSE
+Schedule and form,nc_cur_sos,Underdog,U_nc_cur_sos,1548,588,960,38,62,144,444,0.44829235982587845,FALSE
+Schedule and form,nc_elite_sos,Disparity (underdog minus favorite),D_nc_elite_sos,1548,588,960,38,62,144,444,0.14932692955306676,FALSE
+Schedule and form,nc_elite_sos,Favorite,F_nc_elite_sos,1548,588,960,38,62,144,444,0.5676464582511467,FALSE
+Schedule and form,nc_elite_sos,Underdog,U_nc_elite_sos,1548,588,960,38,62,144,444,0.20378556277271356,FALSE
+Schedule and form,nc_fut_sos,Disparity (underdog minus favorite),D_nc_fut_sos,1548,588,960,38,62,144,444,0.9430646745650847,FALSE
+Schedule and form,nc_fut_sos,Favorite,F_nc_fut_sos,1548,588,960,38,62,144,444,0.9704711660055094,FALSE
+Schedule and form,nc_fut_sos,Underdog,U_nc_fut_sos,1548,588,960,38,62,144,444,0.9430646745650847,FALSE
+Schedule and form,ov_cur_sos,Disparity (underdog minus favorite),D_ov_cur_sos,1548,588,960,38,62,144,444,0.04275158662494354,TRUE
+Schedule and form,ov_cur_sos,Favorite,F_ov_cur_sos,1548,588,960,38,62,144,444,0.45421234178544234,FALSE
+Schedule and form,ov_cur_sos,Underdog,U_ov_cur_sos,1548,588,960,38,62,144,444,0.09730611072150443,FALSE
+Schedule and form,ov_elite_sos,Disparity (underdog minus favorite),D_ov_elite_sos,1548,588,960,38,62,144,444,0.003353355352642704,TRUE
+Schedule and form,ov_elite_sos,Favorite,F_ov_elite_sos,1548,588,960,38,62,144,444,0.04957154276014419,TRUE
+Schedule and form,ov_elite_sos,Underdog,U_ov_elite_sos,1548,588,960,38,62,144,444,0.04870813392820201,TRUE
+Schedule and form,ov_fut_sos,Disparity (underdog minus favorite),D_ov_fut_sos,1548,588,960,38,62,144,444,0.04275158662494354,TRUE
+Schedule and form,ov_fut_sos,Favorite,F_ov_fut_sos,1548,588,960,38,62,144,444,0.45421234178544234,FALSE
+Schedule and form,ov_fut_sos,Underdog,U_ov_fut_sos,1548,588,960,38,62,144,444,0.09730611072150443,FALSE
+School,AcceptanceRate,Disparity (underdog minus favorite),D_AcceptanceRate,1548,1513,35,97.7,2.3,322,1191,0.4657328576204212,FALSE
+School,AcceptanceRate,Favorite,F_AcceptanceRate,1548,1533,15,99,1,325,1208,0.6215170388687358,FALSE
+School,AcceptanceRate,Underdog,U_AcceptanceRate,1548,1527,21,98.6,1.4,326,1201,0.6505505691659824,FALSE
+School,GraduationRate150,Disparity (underdog minus favorite),D_GraduationRate150,1548,1522,26,98.3,1.7,324,1198,0.45421234178544234,FALSE
+School,GraduationRate150,Favorite,F_GraduationRate150,1548,1533,15,99,1,325,1208,0.42557507229567165,FALSE
+School,GraduationRate150,Underdog,U_GraduationRate150,1548,1536,12,99.2,0.8,328,1208,0.7008657148552445,FALSE
+School,IsPublic,Disparity (underdog minus favorite),D_IsPublic,1548,1522,26,98.3,1.7,324,1198,0.9430646745650847,FALSE
+School,IsPublic,Favorite,F_IsPublic,1548,1533,15,99,1,325,1208,0.9784763259648475,FALSE
+School,IsPublic,Underdog,U_IsPublic,1548,1536,12,99.2,0.8,328,1208,0.8232931536547703,FALSE
+School,UndergradEnrollment,Disparity (underdog minus favorite),D_UndergradEnrollment,1548,1522,26,98.3,1.7,324,1198,0.9642086955116814,FALSE
+School,UndergradEnrollment,Favorite,F_UndergradEnrollment,1548,1533,15,99,1,325,1208,0.9430646745650847,FALSE
+School,UndergradEnrollment,Underdog,U_UndergradEnrollment,1548,1536,12,99.2,0.8,328,1208,0.8315913472056455,FALSE
+Travel,StraightLineMiles,Disparity (underdog minus favorite),D_StraightLineMiles,1548,591,957,38.2,61.8,144,447,0.36573517316187,FALSE
+Travel,StraightLineMiles,Favorite,F_StraightLineMiles,1548,591,957,38.2,61.8,144,447,0.7442578578048241,FALSE
+Travel,StraightLineMiles,Underdog,U_StraightLineMiles,1548,591,957,38.2,61.8,144,447,0.45421234178544234,FALSE

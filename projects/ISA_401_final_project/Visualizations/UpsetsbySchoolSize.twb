@@ -1,0 +1,878 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='upsets_by_school_size' inline='true' name='federated.0qyfilr1jjtldb1c3c1i10yxtgkg' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='upsets_by_school_size' name='textscan.1y2n4pq1qrc2o01a9icw71uutjvt'>
+            <connection class='textscan' directory='C:/Users/nbb17/OneDrive/Documents/GitHub/ISA_401_final_project/data' filename='upsets_by_school_size.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1y2n4pq1qrc2o01a9icw71uutjvt' name='upsets_by_school_size.csv' table='[upsets_by_school_size#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='game_id' ordinal='0' />
+            <column datatype='integer' name='season' ordinal='1' />
+            <column datatype='integer' name='day_num' ordinal='2' />
+            <column datatype='string' name='round' ordinal='3' />
+            <column datatype='integer' name='w_team_id' ordinal='4' />
+            <column datatype='string' name='winning_team' ordinal='5' />
+            <column datatype='integer' name='w_seed' ordinal='6' />
+            <column datatype='integer' name='l_team_id' ordinal='7' />
+            <column datatype='string' name='losing_team' ordinal='8' />
+            <column datatype='integer' name='l_seed' ordinal='9' />
+            <column datatype='integer' name='w_score' ordinal='10' />
+            <column datatype='integer' name='l_score' ordinal='11' />
+            <column datatype='integer' name='seed_difference' ordinal='12' />
+            <column datatype='integer' name='point_difference' ordinal='13' />
+            <column datatype='boolean' name='is_upset' ordinal='14' />
+            <column datatype='integer' name='undergrad_enrollment' ordinal='15' />
+            <column datatype='string' name='school_size' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>game_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[game_id]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>game_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>day_num</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[day_num]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>day_num</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>round</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[round]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>round</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>w_team_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[w_team_id]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>w_team_id</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>winning_team</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[winning_team]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>winning_team</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>w_seed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[w_seed]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>w_seed</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>l_team_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[l_team_id]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>l_team_id</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>losing_team</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[losing_team]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>losing_team</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>l_seed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[l_seed]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>l_seed</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>w_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[w_score]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>w_score</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>l_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[l_score]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>l_score</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seed_difference</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[seed_difference]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>seed_difference</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>point_difference</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[point_difference]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>point_difference</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_upset</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_upset]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>is_upset</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>undergrad_enrollment</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[undergrad_enrollment]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>undergrad_enrollment</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>school_size</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[school_size]</local-name>
+            <parent-name>[upsets_by_school_size.csv]</parent-name>
+            <remote-alias>school_size</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='upsets_by_school_size.csv' datatype='table' name='[__tableau_internal_object_id__].[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]' role='measure' type='quantitative' />
+      <column caption='Day Num' datatype='integer' name='[day_num]' role='dimension' type='quantitative' />
+      <column caption='Game Id' datatype='string' name='[game_id]' role='dimension' type='nominal' />
+      <column caption='Is Upset' datatype='boolean' name='[is_upset]' role='dimension' type='nominal' />
+      <column caption='L Score' datatype='integer' name='[l_score]' role='measure' type='quantitative' />
+      <column caption='L Seed' datatype='integer' name='[l_seed]' role='measure' type='quantitative' />
+      <column caption='L Team Id' datatype='integer' name='[l_team_id]' role='dimension' type='ordinal' />
+      <column caption='Losing Team' datatype='string' name='[losing_team]' role='dimension' type='nominal' />
+      <column caption='Point Difference' datatype='integer' name='[point_difference]' role='measure' type='quantitative' />
+      <column caption='Round' datatype='string' name='[round]' role='dimension' type='nominal' />
+      <column caption='School Size' datatype='string' name='[school_size]' role='dimension' type='nominal' />
+      <column caption='Season' datatype='integer' name='[season]' role='measure' type='quantitative' />
+      <column caption='Seed Difference' datatype='integer' name='[seed_difference]' role='measure' type='quantitative' />
+      <column caption='Undergrad Enrollment' datatype='integer' name='[undergrad_enrollment]' role='measure' type='quantitative' />
+      <column caption='W Score' datatype='integer' name='[w_score]' role='measure' type='quantitative' />
+      <column caption='W Seed' datatype='integer' name='[w_seed]' role='measure' type='quantitative' />
+      <column caption='W Team Id' datatype='integer' name='[w_team_id]' role='dimension' type='ordinal' />
+      <column caption='Winning Team' datatype='string' name='[winning_team]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/nbb17/AppData/Local/Temp/TableauTemp/#TableauTemp_0c0cys60raknsj1e9he5m0p4sr7m.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/03/2026 11:13:18 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>game_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[game_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>game_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>329</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>season</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[season]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>season</remote-alias>
+              <ordinal>1</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>day_num</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[day_num]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>day_num</remote-alias>
+              <ordinal>2</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>round</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[round]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>round</remote-alias>
+              <ordinal>3</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>w_team_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[w_team_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>w_team_id</remote-alias>
+              <ordinal>4</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>158</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>winning_team</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[winning_team]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>winning_team</remote-alias>
+              <ordinal>5</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>158</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>w_seed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[w_seed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>w_seed</remote-alias>
+              <ordinal>6</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>l_team_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[l_team_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>l_team_id</remote-alias>
+              <ordinal>7</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>90</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>losing_team</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[losing_team]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>losing_team</remote-alias>
+              <ordinal>8</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>90</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>l_seed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[l_seed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>l_seed</remote-alias>
+              <ordinal>9</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>w_score</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[w_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>w_score</remote-alias>
+              <ordinal>10</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>55</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>l_score</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[l_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>l_score</remote-alias>
+              <ordinal>11</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seed_difference</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[seed_difference]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>seed_difference</remote-alias>
+              <ordinal>12</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>point_difference</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[point_difference]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>point_difference</remote-alias>
+              <ordinal>13</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_upset</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_upset]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_upset</remote-alias>
+              <ordinal>14</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>undergrad_enrollment</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[undergrad_enrollment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>undergrad_enrollment</remote-alias>
+              <ordinal>15</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>155</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>school_size</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[school_size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>school_size</remote-alias>
+              <ordinal>16</ordinal>
+              <family>upsets_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='upsets_by_school_size.csv' id='upsets_by_school_size.csv_AB80EE141155402CBC48AF2B09422DBE'>
+            <properties context=''>
+              <relation connection='textscan.1y2n4pq1qrc2o01a9icw71uutjvt' name='upsets_by_school_size.csv' table='[upsets_by_school_size#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='game_id' ordinal='0' />
+                  <column datatype='integer' name='season' ordinal='1' />
+                  <column datatype='integer' name='day_num' ordinal='2' />
+                  <column datatype='string' name='round' ordinal='3' />
+                  <column datatype='integer' name='w_team_id' ordinal='4' />
+                  <column datatype='string' name='winning_team' ordinal='5' />
+                  <column datatype='integer' name='w_seed' ordinal='6' />
+                  <column datatype='integer' name='l_team_id' ordinal='7' />
+                  <column datatype='string' name='losing_team' ordinal='8' />
+                  <column datatype='integer' name='l_seed' ordinal='9' />
+                  <column datatype='integer' name='w_score' ordinal='10' />
+                  <column datatype='integer' name='l_score' ordinal='11' />
+                  <column datatype='integer' name='seed_difference' ordinal='12' />
+                  <column datatype='integer' name='point_difference' ordinal='13' />
+                  <column datatype='boolean' name='is_upset' ordinal='14' />
+                  <column datatype='integer' name='undergrad_enrollment' ordinal='15' />
+                  <column datatype='string' name='school_size' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='upset_winners_by_school_size' inline='true' name='federated.0p2if6u0a0i2yn10cldtq0mk2gzm' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='upset_winners_by_school_size' name='textscan.1asr63l0vx3pky19epfxq02emzbs'>
+            <connection class='textscan' directory='C:/Users/nbb17/OneDrive/Documents/GitHub/ISA_401_final_project/data' filename='upset_winners_by_school_size.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1asr63l0vx3pky19epfxq02emzbs' name='upset_winners_by_school_size.csv' table='[upset_winners_by_school_size#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='school_size' ordinal='0' />
+            <column datatype='integer' name='upset_wins' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[upset_winners_by_school_size.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>school_size</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[school_size]</local-name>
+            <parent-name>[upset_winners_by_school_size.csv]</parent-name>
+            <remote-alias>school_size</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>upset_wins</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[upset_wins]</local-name>
+            <parent-name>[upset_winners_by_school_size.csv]</parent-name>
+            <remote-alias>upset_wins</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='upset_winners_by_school_size.csv' datatype='table' name='[__tableau_internal_object_id__].[upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C]' role='measure' type='quantitative' />
+      <column caption='School Size' datatype='string' name='[school_size]' role='dimension' type='nominal' />
+      <column caption='Upset Wins' datatype='integer' name='[upset_wins]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/nbb17/AppData/Local/Temp/TableauTemp/#TableauTemp_15q5s0d12468is19sn92q10ysjh2.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/03/2026 11:14:42 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>school_size</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[school_size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>school_size</remote-alias>
+              <ordinal>0</ordinal>
+              <family>upset_winners_by_school_size.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>upset_wins</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[upset_wins]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>upset_wins</remote-alias>
+              <ordinal>1</ordinal>
+              <family>upset_winners_by_school_size.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='upset_winners_by_school_size.csv' id='upset_winners_by_school_size.csv_EC5A49F9F3E940C1B604AD47D0AA842C'>
+            <properties context=''>
+              <relation connection='textscan.1asr63l0vx3pky19epfxq02emzbs' name='upset_winners_by_school_size.csv' table='[upset_winners_by_school_size#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='school_size' ordinal='0' />
+                  <column datatype='integer' name='upset_wins' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Upsets by School Size'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='upset_winners_by_school_size' name='federated.0p2if6u0a0i2yn10cldtq0mk2gzm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0p2if6u0a0i2yn10cldtq0mk2gzm'>
+            <column-instance column='[school_size]' derivation='None' name='[none:school_size:nk]' pivot='key' type='nominal' />
+            <column caption='School Size' datatype='string' name='[school_size]' role='dimension' type='nominal' />
+            <column-instance column='[upset_wins]' derivation='Sum' name='[sum:upset_wins:qk]' pivot='key' type='quantitative' />
+            <column caption='Upset Wins' datatype='integer' name='[upset_wins]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.0p2if6u0a0i2yn10cldtq0mk2gzm].[sum:upset_wins:qk]' value='67' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0p2if6u0a0i2yn10cldtq0mk2gzm].[none:school_size:nk]' value='21' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0p2if6u0a0i2yn10cldtq0mk2gzm].[none:school_size:nk]</rows>
+        <cols>[federated.0p2if6u0a0i2yn10cldtq0mk2gzm].[sum:upset_wins:qk]</cols>
+      </table>
+      <simple-id uuid='{1033790A-AFA2-4979-AB9C-E060184D3653}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='75'>
+    <window class='worksheet' maximized='true' name='Upsets by School Size'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0p2if6u0a0i2yn10cldtq0mk2gzm].[none:school_size:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3362ECEA-AA41-44E6-B291-313EB1B24AAA}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='175' name='Upsets by School Size' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

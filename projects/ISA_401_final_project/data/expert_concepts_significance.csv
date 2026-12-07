@@ -1,0 +1,26 @@
+concept,articles_mentioning,share_of_articles,n_stats_tested,best_stat,best_version,n_significant,q_best,concept_label,significant,evidence,neg_log10_q
+scoring_offense,71,0.8160919540229885,2,PPG,Favorite,4,0.00351554933799062,Scoring offense,Significant,Significant (q < 0.05),2.4540068027018265
+scoring_defense,69,0.7931034482758621,3,adj_d,Disparity,3,4.259698921659626e-5,Scoring defense,Significant,Strong (q < 0.001),4.3706210960340695
+three_point_shooting,64,0.735632183908046,1,ThreeP_Pct,Underdog,0,0.366613885131958,Three point shooting,Not significant,None (q 0.20 or more),0.4357910905958593
+efficiency_metrics,60,0.6896551724137931,3,barthag,Favorite,8,6.960249397399312e-7,Efficiency metrics,Significant,Strong (q < 0.001),6.157375198611593
+rebounding,56,0.6436781609195402,5,ORPG,Favorite,0,0.07412948642393762,Rebounding,Not significant,Weak (q 0.05 to 0.20),1.1300090087009016
+coaching,55,0.632183908045977,1,YearsAtSchool,Favorite,0,0.15348625660286233,Coaching,Not significant,Weak (q 0.05 to 0.20),0.81393050584643
+size_length,53,0.6091954022988506,2,RPG,Favorite,0,0.32908302003181444,Size length,Not significant,None (q 0.20 or more),0.48269452577834504
+pace_tempo,49,0.5632183908045977,1,adj_t,Underdog,0,0.6029222046658831,Pace tempo,Not significant,None (q 0.20 or more),0.21973872146506956
+injuries,46,0.5287356321839081,2,MissingPlayers,Underdog,0,0.0973676011373734,Injuries,Not significant,Weak (q 0.05 to 0.20),1.011585529651036
+ball_security,42,0.4827586206896552,2,FF_TOV_Pct,Disparity,0,0.33312073581621154,Ball security,Not significant,None (q 0.20 or more),0.4773983328739063
+depth,42,0.4827586206896552,3,Top5MinShare,Favorite,0,0.33312073581621154,Depth,Not significant,None (q 0.20 or more),0.4773983328739063
+hot_momentum,42,0.4827586206896552,1,Last10WinPct,Favorite,0,0.4273043791067997,Hot momentum,Not significant,None (q 0.20 or more),0.3692626564171269
+star_power,40,0.45977011494252873,2,Top2Avg,Disparity,4,0.00184503726570031,Star power,Significant,Significant (q < 0.05),2.7339948576216884
+ball_movement_assists,36,0.41379310344827586,1,APG,Underdog,0,0.6505505691659824,Ball movement assists,Not significant,None (q 0.20 or more),0.18671893883162277
+scoring_margin_dominance,36,0.41379310344827586,1,AvgMargin,Favorite,2,1.0990469973637957e-5,Scoring margin dominance,Significant,Strong (q < 0.001),4.958983735911947
+school_profile_mid_major,35,0.40229885057471265,4,GraduationRate150,Favorite,0,0.42557507229567165,School profile mid major,Not significant,None (q 0.20 or more),0.3710238184044815
+record_win_pct,32,0.367816091954023,3,Wins,Favorite,0,0.11773759035125723,Record win pct,Not significant,Weak (q 0.05 to 0.20),0.9290848568189167
+forcing_turnovers,31,0.3563218390804598,2,FF_Opp_TOV_Pct,Disparity,2,0.00952861694306609,Forcing turnovers,Significant,Significant (q < 0.05),2.020970131637038
+shooting_efficiency,25,0.28735632183908044,2,FG_Pct,Favorite,0,0.26837533817535647,Shooting efficiency,Not significant,None (q 0.20 or more),0.5712573953080053
+rim_protection_blocks,24,0.27586206896551724,1,BlocksPerGame,Favorite,0,0.7068447003100995,Rim protection blocks,Not significant,None (q 0.20 or more),0.15067599385094416
+free_throws,21,0.2413793103448276,2,FF_FT_Rate,Disparity,0,0.3606810840349448,Free throws,Not significant,None (q 0.20 or more),0.4428766337134099
+fouls_foul_trouble,21,0.2413793103448276,3,FF_FT_Rate,Disparity,0,0.3606810840349448,Fouls foul trouble,Not significant,None (q 0.20 or more),0.4428766337134099
+schedule_strength,19,0.21839080459770116,5,ov_elite_sos,Disparity,6,0.0033533553526427,Schedule strength,Significant,Significant (q < 0.05),2.4745204222602437
+travel_home_court,10,0.11494252873563218,1,StraightLineMiles,Disparity,0,0.36573517316187,Travel home court,Not significant,None (q 0.20 or more),0.4368332710659584
+usage_go_to_scorer,9,0.10344827586206896,2,MaxUsage,Disparity,0,0.16714880711838798,Usage go to scorer,Not significant,Weak (q 0.05 to 0.20),0.776896718465671

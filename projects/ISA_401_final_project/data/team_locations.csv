@@ -1,0 +1,249 @@
+TeamID,KaggleName,School,City,State,MatchMethod,Confidence,NeedsReview,address,lat,lng,GeocodePrecision,geocode_ok
+1106,Alabama St,Alabama State University,Montgomery,AL,automatic,exact,FALSE,"Alabama State University, Montgomery, AL",32.3634509,-86.2935823,address,TRUE
+1384,St Francis PA,NA,NA,NA,unmatched,high,TRUE,NA,NA,NA,NA,FALSE
+1314,North Carolina,University of North Carolina at Chapel Hill,Chapel Hill,NC,automatic,exact,FALSE,"University of North Carolina at Chapel Hill, Chapel Hill, NC",35.9050354,-79.0477533,address,TRUE
+1361,San Diego St,San Diego State University,San Diego,CA,automatic,exact,FALSE,"San Diego State University, San Diego, CA",32.7761529,-117.0733037,address,TRUE
+1291,Mt St Mary's,Mount St. Mary's University,Emmitsburg,MD,llm,high,FALSE,"Mount St. Mary's University, Emmitsburg, MD",39.6805605,-77.3465509,address,TRUE
+1110,American Univ,American University,Washington,DC,llm,high,FALSE,"American University, Washington, DC",38.9377662,-77.0894641,address,TRUE
+1462,Xavier,Xavier University,Cincinnati,OH,automatic,exact,FALSE,"Xavier University, Cincinnati, OH",39.1513078,-84.4708348,address,TRUE
+1400,Texas,University of Texas at Austin,Austin,TX,automatic,exact,FALSE,"University of Texas at Austin, Austin, TX",30.2851494,-97.7339352,address,TRUE
+1116,Arkansas,University of Arkansas,Fayetteville,AR,automatic,exact,FALSE,"University of Arkansas, Fayetteville, AR",36.0970389,-94.1703322,address,TRUE
+1242,Kansas,University of Kansas,Lawrence,KS,automatic,exact,FALSE,"University of Kansas, Lawrence, KS",38.9535052,-95.263093,address,TRUE
+1120,Auburn,Auburn University,Auburn,AL,automatic,exact,FALSE,"Auburn University, Auburn, AL",32.5919529,-85.4959775,address,TRUE
+1140,BYU,Brigham Young University,Provo,UT,automatic,exact,FALSE,"Brigham Young University, Provo, UT",40.2498073,-111.6499458,address,TRUE
+1433,VCU,Virginia Commonwealth University,Richmond,VA,automatic,exact,FALSE,"Virginia Commonwealth University, Richmond, VA",37.5461246,-77.4540609,address,TRUE
+1166,Creighton,Creighton University,Omaha,NE,automatic,exact,FALSE,"Creighton University, Omaha, NE",41.2658565,-95.9450555,address,TRUE
+1257,Louisville,University of Louisville,Louisville,KY,automatic,exact,FALSE,"University of Louisville, Louisville, KY",38.2133224,-85.7577075,address,TRUE
+1179,Drake,Drake University,Des Moines,IA,automatic,exact,FALSE,"Drake University, Des Moines, IA",41.6030743,-93.6552753,address,TRUE
+1281,Missouri,University of Missouri,Columbia,MO,automatic,exact,FALSE,"University of Missouri, Columbia, MO",38.9364147,-92.329703,address,TRUE
+1211,Gonzaga,Gonzaga University,Spokane,WA,automatic,exact,FALSE,"Gonzaga University, Spokane, WA",47.6671025,-117.4030546,address,TRUE
+1208,Georgia,University of Georgia,Athens,GA,automatic,exact,FALSE,"University of Georgia, Athens, GA",33.9404278,-83.3730682,address,TRUE
+1222,Houston,University of Houston,Houston,TX,automatic,exact,FALSE,"University of Houston, Houston, TX",29.7207902,-95.3440627,address,TRUE
+1188,SIUE,Southern Illinois University Edwardsville,Edwardsville,IL,automatic,exact,FALSE,"Southern Illinois University Edwardsville, Edwardsville, IL",38.7941616,-90.0002789,address,TRUE
+1270,McNeese St,McNeese State University,Lake Charles,LA,llm,high,FALSE,"McNeese State University, Lake Charles, LA",30.1751363,-93.2112786,address,TRUE
+1155,Clemson,Clemson University,Clemson,SC,automatic,exact,FALSE,"Clemson University, Clemson, SC",34.6686916,-82.8374348,address,TRUE
+1276,Michigan,University of Michigan,Ann Arbor,MI,automatic,exact,FALSE,"University of Michigan, Ann Arbor, MI",42.2942142,-83.7100389,address,TRUE
+1471,UC San Diego,"University of California, San Diego",La Jolla,CA,automatic,exact,FALSE,"University of California, San Diego, La Jolla, CA",32.8792438,-117.2311247,address,TRUE
+1345,Purdue,Purdue University,West Lafayette,IN,automatic,exact,FALSE,"Purdue University, West Lafayette, IN",40.430028,-86.9264211,address,TRUE
+1219,High Point,High Point University,High Point,NC,automatic,exact,FALSE,"High Point University, High Point, NC",35.9720859,-79.9936582,address,TRUE
+1385,St John's,Saint John's University,Queens,NY,automatic,exact,FALSE,"Saint John's University, Queens, NY",40.721731,-73.7940147,address,TRUE
+1303,NE Omaha,University of Nebraska Omaha,Omaha,NE,llm,high,FALSE,"University of Nebraska Omaha, Omaha, NE",41.2577933,-96.0104971,address,TRUE
+1397,Tennessee,University of Tennessee,Knoxville,TN,automatic,exact,FALSE,"University of Tennessee, Knoxville, TN",35.9516352,-83.9308819,address,TRUE
+1459,Wofford,Wofford College,Spartanburg,SC,automatic,exact,FALSE,"Wofford College, Spartanburg, SC",34.9611582,-81.9353216,address,TRUE
+1401,Texas A&M,Texas A&M University,College Station,TX,automatic,exact,FALSE,"Texas A&M University, College Station, TX",30.6108618,-96.3520606,address,TRUE
+1463,Yale,Yale University,New Haven,CT,automatic,exact,FALSE,"Yale University, New Haven, CT",41.3135727,-72.9231731,address,TRUE
+1403,Texas Tech,Texas Tech University,Lubbock,TX,automatic,exact,FALSE,"Texas Tech University, Lubbock, TX",33.5937526,-101.8995955,address,TRUE
+1423,UNC Wilmington,University of North Carolina Wilmington,Wilmington,NC,llm,high,FALSE,"University of North Carolina Wilmington, Wilmington, NC",34.2249827,-77.8690774,address,TRUE
+1417,UCLA,"University of California, Los Angeles",Los Angeles,CA,automatic,exact,FALSE,"University of California, Los Angeles, Los Angeles, CA",34.0708777,-118.4468503,address,TRUE
+1429,Utah St,Utah State University,Logan,UT,automatic,exact,FALSE,"Utah State University, Logan, UT",41.7526959,-111.808733,address,TRUE
+1458,Wisconsin,University of Wisconsin–Madison,Madison,WI,automatic,exact,FALSE,"University of Wisconsin–Madison, Madison, WI",43.0802745,-89.4309587,address,TRUE
+1285,Montana,University of Montana,Missoula,MT,automatic,exact,FALSE,"University of Montana, Missoula, MT",46.8541841,-113.9655283,address,TRUE
+1104,Alabama,University of Alabama,Tuscaloosa,AL,automatic,exact,FALSE,"University of Alabama, Tuscaloosa, AL",33.2120822,-87.5396735,address,TRUE
+1352,Robert Morris,Robert Morris University,Moon,PA,automatic,exact,FALSE,"Robert Morris University, Moon, PA",40.5215586,-80.2115783,address,TRUE
+1112,Arizona,University of Arizona,Tucson,AZ,automatic,exact,FALSE,"University of Arizona, Tucson, AZ",32.2356985,-110.951744,address,TRUE
+1103,Akron,University of Akron,Akron,OH,automatic,exact,FALSE,"University of Akron, Akron, OH",41.0757383,-81.5114532,address,TRUE
+1124,Baylor,Baylor University,Waco,TX,automatic,exact,FALSE,"Baylor University, Waco, TX",31.5504341,-97.1102906,address,TRUE
+1280,Mississippi St,Mississippi State University,Mississippi State,MS,automatic,exact,FALSE,"Mississippi State University, Mississippi State, MS",33.4386876,-88.7943232,address,TRUE
+1161,Colorado St,Colorado State University,Fort Collins,CO,automatic,exact,FALSE,"Colorado State University, Fort Collins, CO",40.5706567,-105.0853995,address,TRUE
+1272,Memphis,University of Memphis,Memphis,TN,automatic,exact,FALSE,"University of Memphis, Memphis, TN",35.1189387,-89.9372196,address,TRUE
+1163,Connecticut,University of Connecticut,Storrs,CT,llm,high,FALSE,"University of Connecticut, Storrs, CT",41.8119263,-72.2647704,address,TRUE
+1328,Oklahoma,University of Oklahoma,Norman,OK,automatic,exact,FALSE,"University of Oklahoma, Norman, OK",35.1959878,-97.4457083,address,TRUE
+1181,Duke,Duke University,Durham,NC,automatic,exact,FALSE,"Duke University, Durham, NC",36.0001557,-78.9442297,address,TRUE
+1196,Florida,University of Florida,Gainesville,FL,automatic,exact,FALSE,"University of Florida, Gainesville, FL",29.6411884,-82.3562296,address,TRUE
+1313,Norfolk St,Norfolk State University,Norfolk,VA,automatic,exact,FALSE,"Norfolk State University, Norfolk, VA",36.8482215,-76.2629642,address,TRUE
+1228,Illinois,University of Illinois Urbana-Champaign,Urbana,IL,automatic,exact,FALSE,"University of Illinois Urbana-Champaign, Urbana, IL",40.1131563,-88.2247919,address,TRUE
+1235,Iowa St,Iowa State University,Ames,IA,automatic,exact,FALSE,"Iowa State University, Ames, IA",42.0279608,-93.6447375,address,TRUE
+1252,Lipscomb,Lipscomb University,Nashville,TN,automatic,exact,FALSE,"Lipscomb University, Nashville, TN",36.1050717,-86.7986409,address,TRUE
+1246,Kentucky,University of Kentucky,Lexington,KY,automatic,exact,FALSE,"University of Kentucky, Lexington, KY",38.0266291,-84.5047222,address,TRUE
+1407,Troy,Troy University,Troy,AL,automatic,exact,FALSE,"Troy University, Troy, AL",31.8022235,-85.9556867,address,TRUE
+1268,Maryland,"University of Maryland, College Park",College Park,MD,automatic,exact,FALSE,"University of Maryland, College Park, College Park, MD",38.9904124,-76.9438586,address,TRUE
+1213,Grand Canyon,Grand Canyon University,Phoenix,AZ,automatic,exact,FALSE,"Grand Canyon University, Phoenix, AZ",33.5131857,-112.127183,address,TRUE
+1277,Michigan St,Michigan State University,East Lansing,MI,automatic,exact,FALSE,"Michigan State University, East Lansing, MI",42.7023794,-84.4803869,address,TRUE
+1136,Bryant,Bryant University,Smithfield,RI,automatic,exact,FALSE,"Bryant University, Smithfield, RI",41.9220914,-71.5371517,address,TRUE
+1279,Mississippi,University of Mississippi,University,MS,llm,high,FALSE,"University of Mississippi, University, MS",34.3646125,-89.5396349,address,TRUE
+1307,New Mexico,University of New Mexico,Albuquerque,NM,automatic,exact,FALSE,"University of New Mexico, Albuquerque, NM",35.0866328,-106.6202094,address,TRUE
+1266,Marquette,Marquette University,Milwaukee,WI,automatic,exact,FALSE,"Marquette University, Milwaukee, WI",43.0374344,-87.9294774,address,TRUE
+1332,Oregon,University of Oregon,Eugene,OR,automatic,exact,FALSE,"University of Oregon, Eugene, OR",44.0444197,-123.0717603,address,TRUE
+1251,Liberty,Liberty University,Lynchburg,VA,automatic,exact,FALSE,"Liberty University, Lynchburg, VA",37.3539467,-79.1531533,address,TRUE
+1388,St Mary's CA,Saint Mary's College of California,Moraga,CA,llm,high,FALSE,"Saint Mary's College of California, Moraga, CA",37.8409597,-122.109459,address,TRUE
+1435,Vanderbilt,Vanderbilt University,Nashville,TN,automatic,exact,FALSE,"Vanderbilt University, Nashville, TN",36.1438011,-86.8028189,address,TRUE
+1438,Virginia,University of Virginia,Charlottesville,VA,automatic,exact,FALSE,"University of Virginia, Charlottesville, VA",38.0324342,-78.4990607,address,TRUE
+1447,Wagner,Wagner College,Staten Island,NY,automatic,exact,FALSE,"Wagner College, Staten Island, NY",40.6147187,-74.0935587,address,TRUE
+1224,Howard,Howard University,Washington,DC,automatic,exact,FALSE,"Howard University, Washington, DC",38.9221121,-77.0196303,address,TRUE
+1160,Colorado,University of Colorado Boulder,Boulder,CO,automatic,exact,FALSE,"University of Colorado Boulder, Boulder, CO",40.0070061,-105.2664423,address,TRUE
+1129,Boise St,Boise State University,Boise,ID,automatic,exact,FALSE,"Boise State University, Boise, ID",43.6032821,-116.1994141,address,TRUE
+1212,Grambling,Grambling State University,Grambling,LA,llm,high,FALSE,"Grambling State University, Grambling, LA",32.5195028,-92.7211638,address,TRUE
+1286,Montana St,Montana State University,Bozeman,MT,automatic,exact,FALSE,"Montana State University, Bozeman, MT",45.6639222,-111.079277,address,TRUE
+1253,Long Beach St,"California State University, Long Beach",Long Beach,CA,automatic,exact,FALSE,"California State University, Long Beach, Long Beach, CA",33.7817709,-118.1152001,address,TRUE
+1173,Dayton,University of Dayton,Dayton,OH,automatic,exact,FALSE,"University of Dayton, Dayton, OH",39.7383807,-84.1791678,address,TRUE
+1305,Nevada,"University of Nevada, Reno",Reno,NV,automatic,exact,FALSE,"University of Nevada, Reno, Reno, NV",39.5442688,-119.8163105,address,TRUE
+1182,Duquesne,Duquesne University,Pittsburgh,PA,automatic,exact,FALSE,"Duquesne University, Pittsburgh, PA",40.4381665,-79.9921461,address,TRUE
+1287,Morehead St,Morehead State University,Morehead,KY,automatic,exact,FALSE,"Morehead State University, Morehead, KY",38.1867483,-83.4332396,address,TRUE
+1355,S Dakota St,South Dakota State University,Brookings,SD,llm,high,FALSE,"South Dakota State University, Brookings, SD",44.344449,-96.7982371,address,TRUE
+1359,Samford,Samford University,Homewood,AL,automatic,exact,FALSE,"Samford University, Homewood, AL",33.4641484,-86.7939592,address,TRUE
+1301,NC State,North Carolina State University,Raleigh,NC,automatic,exact,FALSE,"North Carolina State University, Raleigh, NC",35.7718497,-78.674087,address,TRUE
+1324,Oakland,Oakland University,Rochester,MI,automatic,exact,FALSE,"Oakland University, Rochester, MI",42.6666333,-83.2065575,address,TRUE
+1376,South Carolina,University of South Carolina,Columbia,SC,automatic,exact,FALSE,"University of South Carolina, Columbia, SC",33.9928841,-81.0268676,address,TRUE
+1389,St Peter's,Saint Peter's University,Jersey City,NJ,llm,high,FALSE,"Saint Peter's University, Jersey City, NJ",40.7276245,-74.0721679,address,TRUE
+1450,Washington St,Washington State University,Pullman,WA,automatic,exact,FALSE,"Washington State University, Pullman, WA",46.7337716,-117.1498035,address,TRUE
+1158,Col Charleston,College of Charleston,Charleston,SC,llm,high,FALSE,"College of Charleston, Charleston, SC",32.7840902,-79.9380024,address,TRUE
+1159,Colgate,Colgate University,Hamilton,NY,automatic,exact,FALSE,"Colgate University, Hamilton, NY",42.8154037,-75.5395816,address,TRUE
+1391,Stetson,Stetson University,DeLand,FL,automatic,exact,FALSE,"Stetson University, DeLand, FL",29.0365347,-81.3005411,address,TRUE
+1436,Vermont,University of Vermont,Burlington,VT,automatic,exact,FALSE,"University of Vermont, Burlington, VT",44.4737365,-73.1941468,address,TRUE
+1255,Longwood,Longwood University,Farmville,VA,automatic,exact,FALSE,"Longwood University, Farmville, VA",37.3090314,-78.4016795,address,TRUE
+1241,James Madison,James Madison University,Harrisonburg,VA,automatic,exact,FALSE,"James Madison University, Harrisonburg, VA",38.4362412,-78.8687576,address,TRUE
+1443,WKU,Western Kentucky University,Bowling Green,KY,llm,high,FALSE,"Western Kentucky University, Bowling Green, KY",36.984529,-86.457647,address,TRUE
+1321,Northwestern,Northwestern University,Evanston,IL,automatic,exact,FALSE,"Northwestern University, Evanston, IL",42.0557157,-87.6752945,address,TRUE
+1194,FL Atlantic,Florida Atlantic University,Boca Raton,FL,llm,high,FALSE,"Florida Atlantic University, Boca Raton, FL",26.3743445,-80.1027236,address,TRUE
+1412,UAB,University of Alabama at Birmingham,Birmingham,AL,automatic,exact,FALSE,"University of Alabama at Birmingham, Birmingham, AL",33.5016153,-86.8060476,address,TRUE
+1304,Nebraska,University of Nebraska–Lincoln,Lincoln,NE,automatic,exact,FALSE,"University of Nebraska–Lincoln, Lincoln, NE",40.8305567,-96.6697373,address,TRUE
+1395,TCU,Texas Christian University,Fort Worth,TX,automatic,exact,FALSE,"Texas Christian University, Fort Worth, TX",32.7080148,-97.3611939,address,TRUE
+1338,Pittsburgh,University of Pittsburgh,Pittsburgh,PA,automatic,exact,FALSE,"University of Pittsburgh, Pittsburgh, PA",40.444153,-79.962461,address,TRUE
+1394,TAM C. Christi,Texas A&M University–Corpus Christi,Corpus Christi,TX,llm,high,FALSE,"Texas A&M University–Corpus Christi, Corpus Christi, TX",27.7127514,-97.3233877,address,TRUE
+1369,SE Missouri St,Southeast Missouri State University,Cape Girardeau,MO,llm,high,FALSE,"Southeast Missouri State University, Cape Girardeau, MO",37.3175802,-89.5284899,address,TRUE
+1113,Arizona St,Arizona State University,Tempe,AZ,automatic,exact,FALSE,"Arizona State University, Tempe, AZ",33.4213174,-111.9331631,address,TRUE
+1192,F Dickinson,"Fairleigh Dickinson University, Metropolitan Campus",Hackensack,NJ,llm,high,FALSE,"Fairleigh Dickinson University, Metropolitan Campus, Hackensack, NJ",40.8870781,-74.0410667,city only,TRUE
+1411,TX Southern,Texas Southern University,Houston,TX,llm,high,FALSE,"Texas Southern University, Houston, TX",29.7209058,-95.3596267,address,TRUE
+1234,Iowa,University of Iowa,Iowa City,IA,automatic,exact,FALSE,"University of Iowa, Iowa City, IA",41.6311024,-91.540752,address,TRUE
+1331,Oral Roberts,Oral Roberts University,Tulsa,OK,automatic,exact,FALSE,"Oral Roberts University, Tulsa, OK",36.0508252,-95.9521355,address,TRUE
+1202,Furman,Furman University,Greenville,SC,automatic,exact,FALSE,"Furman University, Greenville, SC",34.9257744,-82.4385258,address,TRUE
+1297,N Kentucky,Northern Kentucky University,Highland Heights,KY,llm,high,FALSE,"Northern Kentucky University, Highland Heights, KY",39.0346853,-84.4659598,address,TRUE
+1452,West Virginia,West Virginia University,Morgantown,WV,automatic,exact,FALSE,"West Virginia University, Morgantown, WV",39.6348398,-79.9542095,address,TRUE
+1336,Penn St,Pennsylvania State University,University Park,PA,automatic,exact,FALSE,"Pennsylvania State University, University Park, PA",40.8128971,-77.8710571,address,TRUE
+1343,Princeton,Princeton University,Princeton,NJ,automatic,exact,FALSE,"Princeton University, Princeton, NJ",40.3386752,-74.6583655,address,TRUE
+1418,Louisiana,University of Louisiana at Lafayette,Lafayette,LA,automatic,exact,FALSE,"University of Louisiana at Lafayette, Lafayette, LA",30.2117256,-92.0195772,address,TRUE
+1421,UNC Asheville,University of North Carolina at Asheville,Asheville,NC,automatic,exact,FALSE,"University of North Carolina at Asheville, Asheville, NC",35.6163156,-82.5676257,address,TRUE
+1364,UC Santa Barbara,"University of California, Santa Barbara",Santa Barbara,CA,automatic,exact,FALSE,"University of California, Santa Barbara, Santa Barbara, CA",34.4146025,-119.84581,address,TRUE
+1233,Iona,Iona University,New Rochelle,NY,automatic,exact,FALSE,"Iona University, New Rochelle, NY",40.9272305,-73.7856909,address,TRUE
+1231,Indiana,Indiana University Bloomington,Bloomington,IN,automatic,exact,FALSE,"Indiana University Bloomington, Bloomington, IN",39.1802358,-86.5093526,address,TRUE
+1245,Kent,Kent State University,Kent,OH,llm,high,FALSE,"Kent State University, Kent, OH",41.1441814,-81.3398329,address,TRUE
+1243,Kansas St,Kansas State University,Manhattan,KS,automatic,exact,FALSE,"Kansas State University, Manhattan, KS",39.2086412,-96.5884966,address,TRUE
+1344,Providence,Providence College,Providence,RI,automatic,exact,FALSE,"Providence College, Providence, RI",41.8442938,-71.4354886,address,TRUE
+1274,Miami FL,University of Miami,Coral Gables,FL,llm,high,FALSE,"University of Miami, Coral Gables, FL",25.7172725,-80.2787069,address,TRUE
+1425,USC,University of Southern California,Los Angeles,CA,automatic,exact,FALSE,"University of Southern California, Los Angeles, CA",34.021869,-118.2858579,address,TRUE
+1244,Kennesaw,Kennesaw State University,Kennesaw,GA,llm,high,FALSE,"Kennesaw State University, Kennesaw, GA",34.0383452,-84.5831053,address,TRUE
+1461,Wyoming,University of Wyoming,Laramie,WY,automatic,exact,FALSE,"University of Wyoming, Laramie, WY",41.314986,-105.5644551,address,TRUE
+1323,Notre Dame,University of Notre Dame,Notre Dame,IN,automatic,exact,FALSE,"University of Notre Dame, Notre Dame, IN",41.7045677,-86.2382203,address,TRUE
+1353,Rutgers,Rutgers University–New Brunswick,New Brunswick,NJ,automatic,exact,FALSE,"Rutgers University–New Brunswick, New Brunswick, NJ",40.496895,-74.4490361,address,TRUE
+1460,Wright St,Wright State University,Dayton,OH,automatic,exact,FALSE,"Wright State University, Dayton, OH",39.7842039,-84.0567799,address,TRUE
+1209,Georgia St,Georgia State University,Atlanta,GA,automatic,exact,FALSE,"Georgia State University, Atlanta, GA",33.7535889,-84.3854209,address,TRUE
+1293,Murray St,Murray State University,Murray,KY,automatic,exact,FALSE,"Murray State University, Murray, KY",36.6129699,-88.322088,address,TRUE
+1362,San Francisco,University of San Francisco,San Francisco,CA,automatic,exact,FALSE,"University of San Francisco, San Francisco, CA",37.7793627,-122.4514473,address,TRUE
+1308,New Mexico St,New Mexico State University,Las Cruces,NM,automatic,exact,FALSE,"New Mexico State University, Las Cruces, NM",32.2729032,-106.7434927,address,TRUE
+1350,Richmond,University of Richmond,Richmond,VA,automatic,exact,FALSE,"University of Richmond, Richmond, VA",37.5758797,-77.5412837,address,TRUE
+1240,Jacksonville St,Jacksonville State University,Jacksonville,AL,llm,high,FALSE,"Jacksonville State University, Jacksonville, AL",33.8249359,-85.7641095,address,TRUE
+1168,CS Fullerton,"California State University, Fullerton",Fullerton,CA,llm,high,FALSE,"California State University, Fullerton, Fullerton, CA",33.8830939,-117.8852152,address,TRUE
+1151,Chattanooga,University of Tennessee at Chattanooga,Chattanooga,TN,automatic,exact,FALSE,"University of Tennessee at Chattanooga, Chattanooga, TN",35.0457219,-85.3094883,city only,TRUE
+1261,LSU,Louisiana State University,Baton Rouge,LA,automatic,exact,FALSE,"Louisiana State University, Baton Rouge, LA",30.4062005,-91.1854129,address,TRUE
+1172,Davidson,Davidson College,Davidson,NC,automatic,exact,FALSE,"Davidson College, Davidson, NC",35.5032193,-80.8339303,address,TRUE
+1326,Ohio St,Ohio State University,Columbus,OH,automatic,exact,FALSE,"Ohio State University, Columbus, OH",40.0056982,-83.0286573,address,TRUE
+1260,Loyola-Chicago,Loyola University Chicago,Chicago,IL,automatic,exact,FALSE,"Loyola University Chicago, Chicago, IL",41.9990955,-87.6572748,address,TRUE
+1371,Seton Hall,Seton Hall University,South Orange,NJ,automatic,exact,FALSE,"Seton Hall University, South Orange, NJ",40.7433314,-74.2468921,address,TRUE
+1439,Virginia Tech,Virginia Polytechnic Institute and State University,Blacksburg,VA,automatic,exact,FALSE,"Virginia Polytechnic Institute and State University, Blacksburg, VA",37.2219268,-80.4272818,address,TRUE
+1437,Villanova,Villanova University,Villanova,PA,automatic,exact,FALSE,"Villanova University, Villanova, PA",40.0396086,-75.3395217,address,TRUE
+1174,Delaware,University of Delaware,Newark,DE,automatic,exact,FALSE,"University of Delaware, Newark, DE",39.6802837,-75.7530984,address,TRUE
+1455,Wichita St,Wichita State University,Wichita,KS,automatic,exact,FALSE,"Wichita State University, Wichita, KS",37.719343,-97.2898878,address,TRUE
+1111,Appalachian St,Appalachian State University,Boone,NC,automatic,exact,FALSE,"Appalachian State University, Boone, NC",36.2113525,-81.6860913,address,TRUE
+1216,Hartford,NA,NA,NA,unmatched,high,TRUE,NA,NA,NA,NA,FALSE
+1156,Cleveland St,Cleveland State University,Cleveland,OH,automatic,exact,FALSE,"Cleveland State University, Cleveland, OH",41.5025834,-81.6750871,address,TRUE
+1180,Drexel,Drexel University,Philadelphia,PA,automatic,exact,FALSE,"Drexel University, Philadelphia, PA",39.9545335,-75.1865653,address,TRUE
+1210,Georgia Tech,Georgia Institute of Technology,Atlanta,GA,automatic,exact,FALSE,"Georgia Institute of Technology, Atlanta, GA",33.7760948,-84.3988077,address,TRUE
+1317,North Texas,University of North Texas,Denton,TX,automatic,exact,FALSE,"University of North Texas, Denton, TX",33.2099083,-97.1514715,address,TRUE
+1329,Oklahoma St,Oklahoma State University,Stillwater,OK,automatic,exact,FALSE,"Oklahoma State University, Stillwater, OK",36.1313523,-97.0890651,address,TRUE
+1333,Oregon St,Oregon State University,Corvallis,OR,automatic,exact,FALSE,"Oregon State University, Corvallis, OR",44.563056,-123.2839234,address,TRUE
+1393,Syracuse,Syracuse University,Syracuse,NY,automatic,exact,FALSE,"Syracuse University, Syracuse, NY",43.0171129,-76.1185536,address,TRUE
+1457,Winthrop,Winthrop University,Rock Hill,SC,automatic,exact,FALSE,"Winthrop University, Rock Hill, SC",34.9391203,-81.0324911,address,TRUE
+1101,Abilene Chr,Abilene Christian University,Abilene,TX,llm,high,FALSE,"Abilene Christian University, Abilene, TX",32.4699728,-99.7073595,address,TRUE
+1207,Georgetown,Georgetown University,Washington,DC,automatic,exact,FALSE,"Georgetown University, Washington, DC",38.9089393,-77.0745796,address,TRUE
+1199,Florida St,Florida State University,Tallahassee,FL,automatic,exact,FALSE,"Florida State University, Tallahassee, FL",30.442216,-84.297453,address,TRUE
+1422,UNC Greensboro,University of North Carolina at Greensboro,Greensboro,NC,automatic,exact,FALSE,"University of North Carolina at Greensboro, Greensboro, NC",36.0683549,-79.8105666,address,TRUE
+1186,E Washington,Eastern Washington University,Cheney,WA,llm,high,FALSE,"Eastern Washington University, Cheney, WA",47.4910113,-117.5842545,address,TRUE
+1382,St Bonaventure,Saint Bonaventure University,Saint Bonaventure,NY,automatic,exact,FALSE,"Saint Bonaventure University, Saint Bonaventure, NY",42.08047,-78.4772369,city only,TRUE
+1325,Ohio,Ohio University,Athens,OH,automatic,exact,FALSE,"Ohio University, Athens, OH",39.3241782,-82.1015648,address,TRUE
+1125,Belmont,Belmont University,Nashville,TN,automatic,exact,FALSE,"Belmont University, Nashville, TN",36.1327716,-86.7925822,address,TRUE
+1396,Temple,Temple University,Philadelphia,PA,automatic,exact,FALSE,"Temple University, Philadelphia, PA",39.981188,-75.1562828,address,TRUE
+1341,Prairie View,Prairie View A&M University,Prairie View,TX,llm,high,FALSE,"Prairie View A&M University, Prairie View, TX",30.0960955,-95.9870007,address,TRUE
+1295,N Dakota St,North Dakota State University,Fargo,ND,llm,high,FALSE,"North Dakota State University, Fargo, ND",46.897155,-96.8182654,address,TRUE
+1300,NC Central,North Carolina Central University,Durham,NC,llm,high,FALSE,"North Carolina Central University, Durham, NC",35.973209,-78.8975505,address,TRUE
+1318,Northeastern,Northeastern University,Boston,MA,automatic,exact,FALSE,"Northeastern University, Boston, MA",42.3389515,-71.0893854,address,TRUE
+1133,Bradley,Bradley University,Peoria,IL,automatic,exact,FALSE,"Bradley University, Peoria, IL",40.6981131,-89.6155139,address,TRUE
+1278,Minnesota,University of Minnesota,Minneapolis,MN,automatic,exact,FALSE,"University of Minnesota, Minneapolis, MN",44.9863418,-93.1794451,address,TRUE
+1330,Old Dominion,Old Dominion University,Norfolk,VA,automatic,exact,FALSE,"Old Dominion University, Norfolk, VA",36.8862699,-76.3097248,address,TRUE
+1138,Buffalo,University at Buffalo,Buffalo,NY,automatic,exact,FALSE,"University at Buffalo, Buffalo, NY",42.9002153,-78.869362,address,TRUE
+1153,Cincinnati,University of Cincinnati,Cincinnati,OH,automatic,exact,FALSE,"University of Cincinnati, Cincinnati, OH",39.1314079,-84.5205867,address,TRUE
+1414,UC Irvine,"University of California, Irvine",Irvine,CA,automatic,exact,FALSE,"University of California, Irvine, Irvine, CA",33.6429469,-117.8401606,address,TRUE
+1416,UCF,University of Central Florida,Orlando,FL,automatic,exact,FALSE,"University of Central Florida, Orlando, FL",28.599591,-81.1971284,address,TRUE
+1205,Gardner Webb,Gardner–Webb University,Boiling Springs,NC,automatic,exact,FALSE,"Gardner–Webb University, Boiling Springs, NC",35.2478295,-81.670238,address,TRUE
+1387,St Louis,Saint Louis University,Saint Louis,MO,llm,high,FALSE,"Saint Louis University, Saint Louis, MO",38.635359,-90.231845,address,TRUE
+1449,Washington,University of Washington,Seattle,WA,automatic,exact,FALSE,"University of Washington, Seattle, WA",47.6554303,-122.3001692,address,TRUE
+1347,Radford,Radford University,Radford,VA,automatic,exact,FALSE,"Radford University, Radford, VA",37.1369987,-80.5497604,address,TRUE
+1254,LIU Brooklyn,Long Island University,Brooklyn & Brookville,NY,llm,high,FALSE,"Long Island University, Brooklyn & Brookville, NY",NA,NA,NA,FALSE
+1335,Penn,University of Pennsylvania,Philadelphia,PA,automatic,exact,FALSE,"University of Pennsylvania, Philadelphia, PA",39.9522148,-75.1955729,address,TRUE
+1348,Rhode Island,University of Rhode Island,Kingston,RI,automatic,exact,FALSE,"University of Rhode Island, Kingston, RI",41.4875099,-71.5343116,address,TRUE
+1372,SF Austin,Stephen F. Austin State University,Nacogdoches,TX,llm,high,FALSE,"Stephen F. Austin State University, Nacogdoches, TX",31.623554,-94.6434449,address,TRUE
+1139,Butler,Butler University,Indianapolis,IN,automatic,exact,FALSE,"Butler University, Indianapolis, IN",39.8407191,-86.1737494,address,TRUE
+1267,Marshall,Marshall University,Huntington,WV,automatic,exact,FALSE,"Marshall University, Huntington, WV",38.4236258,-82.4274024,address,TRUE
+1137,Bucknell,Bucknell University,Lewisburg,PA,automatic,exact,FALSE,"Bucknell University, Lewisburg, PA",40.9515356,-76.8879603,address,TRUE
+1420,UMBC,"University of Maryland, Baltimore County",Catonsville,MD,automatic,exact,FALSE,"University of Maryland, Baltimore County, Catonsville, MD",39.252377,-76.7089181,address,TRUE
+1448,Wake Forest,Wake Forest University,Winston-Salem,NC,automatic,exact,FALSE,"Wake Forest University, Winston-Salem, NC",36.133893,-80.2755578,address,TRUE
+1309,New Orleans,Louisiana State University New Orleans,New Orleans,LA,llm,medium,TRUE,"Louisiana State University New Orleans, New Orleans, LA",29.9911944,-90.0835067,address,TRUE
+1413,UC Davis,"University of California, Davis",Davis,CA,automatic,exact,FALSE,"University of California, Davis, Davis, CA",38.5337904,-121.7907544,address,TRUE
+1315,North Dakota,University of North Dakota,Grand Forks,ND,automatic,exact,FALSE,"University of North Dakota, Grand Forks, ND",47.9265412,-97.0721209,address,TRUE
+1190,ETSU,East Tennessee State University,Johnson City,TN,llm,high,FALSE,"East Tennessee State University, Johnson City, TN",36.3024236,-82.3692822,address,TRUE
+1195,FGCU,Florida Gulf Coast University,Fort Myers,FL,automatic,exact,FALSE,"Florida Gulf Coast University, Fort Myers, FL",26.4636478,-81.7747246,address,TRUE
+1292,MTSU,Middle Tennessee State University,Murfreesboro,TN,llm,high,FALSE,"Middle Tennessee State University, Murfreesboro, TN",35.8486008,-86.3609036,address,TRUE
+1374,SMU,Southern Methodist University,Dallas,TX,automatic,exact,FALSE,"Southern Methodist University, Dallas, TX",32.8418011,-96.7815281,address,TRUE
+1221,Holy Cross,College of the Holy Cross,Worcester,MA,automatic,exact,FALSE,"College of the Holy Cross, Worcester, MA",42.2366865,-71.8070248,address,TRUE
+1380,Southern Univ,"Southern University, Baton Rouge",Baton Rouge,LA,llm,high,FALSE,"Southern University, Baton Rouge, Baton Rouge, LA",30.5258157,-91.194946,address,TRUE
+1409,Tulsa,University of Tulsa,Tulsa,OK,automatic,exact,FALSE,"University of Tulsa, Tulsa, OK",36.1523306,-95.9459602,address,TRUE
+1114,Ark Little Rock,University of Arkansas at Little Rock,Little Rock,AR,llm,high,FALSE,"University of Arkansas at Little Rock, Little Rock, AR",34.7223681,-92.3383026,address,TRUE
+1122,Austin Peay,Austin Peay State University,Clarksville,TN,automatic,exact,FALSE,"Austin Peay State University, Clarksville, TN",36.5342965,-87.3543085,address,TRUE
+1392,Stony Brook,Stony Brook University,Stony Brook,NY,automatic,exact,FALSE,"Stony Brook University, Stony Brook, NY",40.9090809,-73.1205518,address,TRUE
+1428,Utah,University of Utah,Salt Lake City,UT,automatic,exact,FALSE,"University of Utah, Salt Lake City, UT",40.7628137,-111.8368719,address,TRUE
+1201,Fresno St,"California State University, Fresno",Fresno,CA,automatic,exact,FALSE,"California State University, Fresno, Fresno, CA",36.8210007,-119.7372795,address,TRUE
+1214,Hampton,Hampton University,Hampton,VA,automatic,exact,FALSE,"Hampton University, Hampton, VA",37.0210096,-76.3386255,address,TRUE
+1218,Hawaii,University of Hawaiʻi at Mānoa,Honolulu,HI,automatic,exact,FALSE,"University of Hawaiʻi at Mānoa, Honolulu, HI",21.2982795,-157.8186932,address,TRUE
+1143,California,"University of California, Berkeley",Berkeley,CA,automatic,exact,FALSE,"University of California, Berkeley, Berkeley, CA",37.8707751,-122.2656754,address,TRUE
+1320,Northern Iowa,University of Northern Iowa,Cedar Falls,IA,automatic,exact,FALSE,"University of Northern Iowa, Cedar Falls, IA",42.5102697,-92.4630553,address,TRUE
+1167,CS Bakersfield,"California State University, Bakersfield",Bakersfield,CA,llm,high,FALSE,"California State University, Bakersfield, Bakersfield, CA",35.3493892,-119.1033969,address,TRUE
+1386,St Joseph's PA,Saint Joseph's University,Philadelphia,PA,llm,high,FALSE,"Saint Joseph's University, Philadelphia, PA",39.9965297,-75.2415117,address,TRUE
+1453,WI Green Bay,University of Wisconsin–Green Bay,Green Bay,WI,llm,high,FALSE,"University of Wisconsin–Green Bay, Green Bay, WI",44.526527,-87.9073466,address,TRUE
+1451,Weber St,Weber State University,Ogden,UT,automatic,exact,FALSE,"Weber State University, Ogden, UT",41.1920906,-111.9391269,address,TRUE
+1264,Manhattan,Manhattan University,Riverdale,NY,automatic,exact,FALSE,"Manhattan University, Riverdale, NY",40.90056,-73.90639,city only,TRUE
+1316,North Florida,University of North Florida,Jacksonville,FL,automatic,exact,FALSE,"University of North Florida, Jacksonville, FL",30.2689865,-81.5096561,address,TRUE
+1217,Harvard,Harvard University,Cambridge,MA,automatic,exact,FALSE,"Harvard University, Cambridge, MA",42.3791064,-71.1196785,address,TRUE
+1248,Lafayette,Lafayette College,Easton,PA,automatic,exact,FALSE,"Lafayette College, Easton, PA",40.6986698,-75.209255,address,TRUE
+1434,Valparaiso,Valparaiso University,Valparaiso,IN,automatic,exact,FALSE,"Valparaiso University, Valparaiso, IN",41.4629628,-87.044689,address,TRUE
+1107,SUNY Albany,University at Albany,Albany,NY,llm,high,FALSE,"University at Albany, Albany, NY",42.6840271,-73.8258773,address,TRUE
+1157,Coastal Car,Coastal Carolina University,Conway,SC,llm,high,FALSE,"Coastal Carolina University, Conway, SC",33.7953227,-79.0126825,address,TRUE
+1142,Cal Poly,"California Polytechnic State University, San Luis Obispo",San Luis Obispo,CA,automatic,exact,FALSE,"California Polytechnic State University, San Luis Obispo, San Luis Obispo, CA",35.3074623,-120.6646483,address,TRUE
+1444,W Michigan,Western Michigan University,Kalamazoo,MI,llm,high,FALSE,"Western Michigan University, Kalamazoo, MI",42.2832928,-85.6102812,address,TRUE
+1454,WI Milwaukee,University of Wisconsin–Milwaukee,Milwaukee,WI,llm,high,FALSE,"University of Wisconsin–Milwaukee, Milwaukee, WI",43.077639,-87.8819425,address,TRUE
+1184,E Kentucky,Eastern Kentucky University,Richmond,KY,llm,high,FALSE,"Eastern Kentucky University, Richmond, KY",37.7341619,-84.3011984,address,TRUE
+1203,G Washington,George Washington University,Washington,DC,llm,high,FALSE,"George Washington University, Washington, DC",38.899865,-77.0474485,address,TRUE
+1273,Mercer,Mercer University,Macon,GA,automatic,exact,FALSE,"Mercer University, Macon, GA",32.8289341,-83.6506702,address,TRUE
+1390,Stanford,Stanford University,Stanford,CA,automatic,exact,FALSE,"Stanford University, Stanford, CA",37.4313138,-122.1693654,address,TRUE
+1269,Massachusetts,University of Massachusetts Amherst,Amherst,MA,llm,high,FALSE,"University of Massachusetts Amherst, Amherst, MA",42.3893259,-72.5283614,address,TRUE
+1299,NC A&T,North Carolina A&T State University,Greensboro,NC,llm,high,FALSE,"North Carolina A&T State University, Greensboro, NC",36.0726355,-79.7919754,city only,TRUE
+1247,La Salle,La Salle University,Philadelphia,PA,automatic,exact,FALSE,"La Salle University, Philadelphia, PA",40.0376298,-75.1540025,address,TRUE
+1424,UNLV,"University of Nevada, Las Vegas",Paradise,NV,automatic,exact,FALSE,"University of Nevada, Las Vegas, Paradise, NV",36.1079411,-115.1439051,address,TRUE
+1322,Northwestern LA,Northwestern State University,Natchitoches,LA,llm,high,FALSE,"Northwestern State University, Natchitoches, LA",31.7473401,-93.0989873,address,TRUE
+1334,Pacific,University of the Pacific,Stockton,CA,automatic,exact,FALSE,"University of the Pacific, Stockton, CA",37.9804238,-121.3128472,address,TRUE
+1290,MS Valley St,Mississippi Valley State University,Itta Bena,MS,llm,high,FALSE,"Mississippi Valley State University, Itta Bena, MS",33.4951269,-90.3229458,city only,TRUE
+1378,South Florida,University of South Florida,Tampa,FL,automatic,exact,FALSE,"University of South Florida, Tampa, FL",28.0599999,-82.4138362,address,TRUE
+1249,Lamar,Lamar University,Beaumont,TX,automatic,exact,FALSE,"Lamar University, Beaumont, TX",30.0388947,-94.0758929,address,TRUE
+1379,Southern Miss,University of Southern Mississippi,Hattiesburg,MS,automatic,exact,FALSE,"University of Southern Mississippi, Hattiesburg, MS",31.3292985,-89.3364747,address,TRUE
+1259,Loyola MD,Loyola University Maryland,Baltimore,MD,llm,high,FALSE,"Loyola University Maryland, Baltimore, MD",39.3483538,-76.6159318,address,TRUE
+1178,Detroit,University of Detroit Mercy,Detroit,MI,llm,high,FALSE,"University of Detroit Mercy, Detroit, MI",42.4140329,-83.1378653,address,TRUE
+1250,Lehigh,Lehigh University,Bethlehem,PA,automatic,exact,FALSE,"Lehigh University, Bethlehem, PA",40.6068028,-75.3782488,address,TRUE
+1427,UT San Antonio,University of Texas at San Antonio,San Antonio,TX,llm,high,FALSE,"University of Texas at San Antonio, San Antonio, TX",29.4246002,-98.4951405,city only,TRUE
+1294,N Colorado,University of Northern Colorado,Greeley,CO,llm,high,FALSE,"University of Northern Colorado, Greeley, CO",40.4028503,-104.7017242,address,TRUE
+1206,George Mason,George Mason University,Fairfax,VA,automatic,exact,FALSE,"George Mason University, Fairfax, VA",38.8313333,-77.3079884,address,TRUE
+1131,Boston Univ,Boston University,Boston,MA,llm,high,FALSE,"Boston University, Boston, MA",42.3504215,-71.1032247,address,TRUE
+1232,Indiana St,Indiana State University,Terre Haute,IN,automatic,exact,FALSE,"Indiana State University, Terre Haute, IN",39.4709168,-87.4092058,address,TRUE
+1115,Ark Pine Bluff,University of Arkansas at Pine Bluff,Pine Bluff,AR,llm,high,FALSE,"University of Arkansas at Pine Bluff, Pine Bluff, AR",34.2510696,-92.0289075,address,TRUE
+1358,Sam Houston St,Sam Houston State University,Huntsville,TX,llm,high,FALSE,"Sam Houston State University, Huntsville, TX",30.7133471,-95.5449136,address,TRUE
+1431,UTEP,University of Texas at El Paso,El Paso,TX,automatic,exact,FALSE,"University of Texas at El Paso, El Paso, TX",31.7601001,-106.4870476,city only,TRUE
+1165,Cornell,Cornell University,Ithaca,NY,automatic,exact,FALSE,"Cornell University, Ithaca, NY",42.452916,-76.4800635,address,TRUE
+1373,Siena,Siena University,Loudonville,NY,automatic,exact,FALSE,"Siena University, Loudonville, NY",42.7032355,-73.7636489,city only,TRUE
+1288,Morgan St,Morgan State University,Baltimore,MD,automatic,exact,FALSE,"Morgan State University, Baltimore, MD",39.3446663,-76.5836094,address,TRUE

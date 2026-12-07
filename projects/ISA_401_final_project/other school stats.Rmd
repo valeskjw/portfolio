@@ -1,0 +1,411 @@
+---
+title: "School stats (College Scorecard and coaching)"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+Non-basketball facts for every team that has played in the tournament: school
+facts from the U.S. Department of Education's **College Scorecard API**
+matched to Kaggle `TeamID`s, and **coaching years at the school** from Kaggle's
+coach file. It reads `data/tournament_games.csv` and `data/teams.csv`
+(from `01 Basketball Stats.Rmd`) and, if present, `data/team_locations.csv`
+(school names from the travel file). Slow steps reuse saved CSVs.
+
+| Output | Contents |
+|---|---|
+| `data/scorecard_schools.csv` | Every school returned by the API (the raw pull, cached) |
+| `data/school_llm_matches.csv` | OpenAI expansion of abbreviated Kaggle team names to full school names (cached) |
+| `data/school_stats.csv` | **One row per TeamID**: UnitID, public/private, acceptance rate, enrollment, graduation rate, campus coordinates |
+| `data/school_stats_unmatched.csv` | Teams that could not be matched (fix these in the manual file below) |
+| `data/coach_stats.csv` | **One row per GameID x TeamID**: head coach on game day, years at the school |
+| `data/school_unitid_manual.csv` | Optional. Columns `TeamID,UnitID`. Anything you put here overrides the automatic match |
+
+Join keys: school facts by `TeamID`; coaching by `GameID` + `TeamID` (also `Season`). The school values are one recent snapshot per school (the API's
+`latest` values), not season-by-season values.
+
+You need a free API key from <https://api.data.gov/signup/>. Put it in
+`.Renviron` as `COLLEGE_SCORECARD_API_KEY=your_key` and restart R.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+dir.create("data", showWarnings = FALSE)
+library(tidyverse)
+library(httr2)
+```
+
+```{r settings}
+library(tidyverse)   # safe to repeat; keeps this chunk working after an R restart
+scorecard_key      <- Sys.getenv("COLLEGE_SCORECARD_API_KEY")
+llm_model          <- "gpt-5.6-luna"
+use_llm_matching   <- TRUE     # expands abbreviated names such as "C Michigan"
+
+scorecard_file     <- "data/scorecard_schools.csv"
+llm_match_file     <- "data/school_llm_matches.csv"
+manual_file        <- "data/school_unitid_manual.csv"
+school_stats_file  <- "data/school_stats.csv"
+unmatched_file     <- "data/school_stats_unmatched.csv"
+
+coach_stats_file   <- "data/coach_stats.csv"
+kaggle_mirror      <- "https://media.githubusercontent.com/media/KernelMcgregor/2026MMMLM/refs/heads/main/Data/"
+
+refresh_coaches        <- FALSE  # TRUE = rebuild coach_stats.csv
+refresh_scorecard      <- FALSE  # TRUE = pull from the API again
+refresh_school_matches <- FALSE  # TRUE = redo the matching (API pull and LLM answers are still reused)
+
+# Scorecard field names. If the API reports an unknown field, fix it here.
+# 4-year completion rate = share of first-time, full-time students who finish
+# within 150% of normal time (6 years).
+completion_field <- "latest.completion.completion_rate_4yr_150nt"
+```
+
+```{r helpers}
+read_if_filled <- function(path, required_cols = NULL) {
+  if (!file.exists(path) || file.size(path) == 0) return(NULL)
+  df <- suppressWarnings(read_csv(path, show_col_types = FALSE))
+  if (nrow(df) == 0) return(NULL)
+  if (!is.null(required_cols) && !all(required_cols %in% names(df))) return(NULL)
+  df
+}
+
+haversine_miles <- function(lat1, lng1, lat2, lng2) {
+  rad <- pi / 180
+  a <- sin((lat2 - lat1) * rad / 2)^2 +
+    cos(lat1 * rad) * cos(lat2 * rad) * sin((lng2 - lng1) * rad / 2)^2
+  3958.8 * 2 * asin(pmin(1, sqrt(a)))
+}
+
+if (!file.exists("data/tournament_games.csv") || !file.exists("data/teams.csv")) {
+  stop("Missing data/tournament_games.csv or data/teams.csv. Run '01 Basketball Stats.Rmd' first.")
+}
+tournament_games <- read_csv("data/tournament_games.csv", show_col_types = FALSE)
+teams            <- read_csv("data/teams.csv", show_col_types = FALSE)
+```
+
+# Pull the College Scorecard
+
+About 6,500 schools in roughly 65 requests of 100. The result is cached, so this
+only runs once.
+
+```{r pull_scorecard}
+scorecard_cols <- c("UnitID", "ScorecardName", "City", "State", "Ownership_code",
+                    "AcceptanceRate", "UndergradEnrollment", "GraduationRate150",
+                    "CampusLat", "CampusLng")
+
+scorecard <- if (refresh_scorecard) NULL else read_if_filled(scorecard_file, scorecard_cols)
+
+if (is.null(scorecard)) {
+
+  if (scorecard_key == "") stop("Set COLLEGE_SCORECARD_API_KEY in .Renviron and restart R.")
+
+  api_fields <- c("id", "school.name", "school.city", "school.state", "school.ownership",
+                  "latest.admissions.admission_rate.overall", "latest.student.size",
+                  completion_field, "location.lat", "location.lon")
+
+  fetch_page <- function(page) {
+    resp <- httr2::request("https://api.data.gov/ed/collegescorecard/v1/schools") |>
+      httr2::req_url_query(api_key = scorecard_key, fields = paste(api_fields, collapse = ","),
+                    per_page = 100, page = page) |>
+      httr2::req_retry(max_tries = 3) |>
+      httr2::req_error(is_error = \(r) FALSE) |>
+      httr2::req_perform()
+    if (httr2::resp_status(resp) != 200) {
+      stop("Scorecard API error ", httr2::resp_status(resp), ": ", httr2::resp_body_string(resp))
+    }
+    httr2::resp_body_json(resp)
+  }
+
+  first <- fetch_page(0)
+  total_pages <- ceiling(first$metadata$total / 100)
+  message("Scorecard schools: ", first$metadata$total, " (", total_pages, " pages)")
+
+  pages <- vector("list", total_pages)
+  pages[[1]] <- first
+  for (p in seq_len(total_pages - 1)) {
+    pages[[p + 1]] <- fetch_page(p)
+    Sys.sleep(0.5)
+  }
+
+  raw <- pages |>
+    map(\(pg) pg$results) |>
+    list_flatten() |>
+    map(\(r) as_tibble(map(r, \(x) if (is.null(x)) NA else x))) |>
+    bind_rows()
+
+  scorecard <- raw |>
+    transmute(
+      UnitID              = as.integer(id),
+      ScorecardName       = school.name,
+      City                = school.city,
+      State               = school.state,
+      Ownership_code      = as.integer(school.ownership),
+      AcceptanceRate      = as.numeric(latest.admissions.admission_rate.overall),
+      UndergradEnrollment = as.numeric(latest.student.size),
+      GraduationRate150   = as.numeric(.data[[completion_field]]),
+      CampusLat           = as.numeric(location.lat),
+      CampusLng           = as.numeric(location.lon)
+    )
+  write_csv(scorecard, scorecard_file)
+}
+
+cat(nrow(scorecard), "schools |",
+    "acceptance rate present:", sum(!is.na(scorecard$AcceptanceRate)),
+    "| graduation rate present:", sum(!is.na(scorecard$GraduationRate150)), "\n")
+```
+
+# Match teams to schools
+
+Order of attack: (1) the school name already found for the travel file
+(`team_locations.csv`), (2) for teams not in it, OpenAI expands the Kaggle name
+to a full school name and state, (3) each name is matched inside its state, (4)
+`school_unitid_manual.csv` overrides anything. Names that match exactly are
+trusted. Close but inexact matches are flagged `NeedsReview`.
+
+```{r match_teams}
+norm_school <- function(x) {
+  x |>
+    str_to_lower() |>
+    str_replace_all("&", " and ") |>
+    str_replace_all("[^a-z0-9 ]", " ") |>
+    str_replace_all("\\b(the|university|college|of|at|and|in)\\b", " ") |>
+    str_squish() |>
+    str_replace_all(" ", "")
+}
+scorecard <- scorecard |> mutate(norm = norm_school(ScorecardName))
+
+# ---- targets: every team that has played in the tournament -----------------
+targets <- tibble(TeamID = unique(c(tournament_games$WTeamID, tournament_games$LTeamID))) |>
+  left_join(select(teams, TeamID, KaggleName = TeamName), by = "TeamID")
+
+known <- read_if_filled("data/team_locations.csv", c("TeamID", "School", "State", "lat", "lng"))
+if (is.null(known)) {
+  message("data/team_locations.csv not found: every team will use the OpenAI name expansion.")
+  known <- tibble(TeamID = integer(), School = character(), State = character(),
+                  lat = numeric(), lng = numeric())
+}
+targets <- targets |>
+  left_join(transmute(known, TeamID, KnownSchool = School, KnownState = State,
+                      KnownLat = lat, KnownLng = lng), by = "TeamID")
+
+# ---- OpenAI name expansion for teams with no known school ------------------
+need_llm <- targets |> filter(is.na(KnownSchool) | is.na(KnownState))
+llm_cache <- read_if_filled(llm_match_file, c("TeamID", "llm_school", "llm_state"))
+if (is.null(llm_cache)) llm_cache <- tibble(TeamID = integer(), KaggleName = character(),
+                                             llm_school = character(), llm_state = character())
+
+todo <- need_llm |> filter(!TeamID %in% llm_cache$TeamID)
+if (use_llm_matching && nrow(todo) > 0) {
+  message("Asking OpenAI to expand ", nrow(todo), " team name(s)")
+  type_row <- ellmer::type_object(
+    team_name = ellmer::type_string("The team name exactly as given"),
+    school    = ellmer::type_string("Official full name of the university or college"),
+    state     = ellmer::type_string("Two-letter state abbreviation of the main campus")
+  )
+  for (chunk in split(todo, ceiling(seq_len(nrow(todo)) / 30))) {
+    chat <- ellmer::chat_openai(
+      model = llm_model,
+      system_prompt = paste(
+        "These are NCAA Division I men's basketball team names as abbreviated in Kaggle data",
+        "(for example 'C Michigan' is Central Michigan University, 'St Joseph's PA' is Saint Joseph's University).",
+        "For each name give the official university name and the two-letter state of its main campus."
+      )
+    )
+    res <- tryCatch(
+      chat$chat_structured(paste(chunk$KaggleName, collapse = "\n"),
+                           type = ellmer::type_array(items = type_row)),
+      error = function(e) NULL
+    )
+    if (is.null(res)) next
+    llm_cache <- bind_rows(
+      llm_cache,
+      chunk |> inner_join(res, by = c("KaggleName" = "team_name")) |>
+        transmute(TeamID, KaggleName, llm_school = school, llm_state = state)
+    )
+    write_csv(llm_cache, llm_match_file)
+  }
+}
+
+targets <- targets |>
+  left_join(select(llm_cache, TeamID, llm_school, llm_state), by = "TeamID") |>
+  mutate(MatchName  = coalesce(KnownSchool, llm_school),
+         MatchState = coalesce(KnownState, llm_state),
+         NameSource = case_when(!is.na(KnownSchool) ~ "team_locations",
+                                !is.na(llm_school)  ~ "openai",
+                                TRUE ~ NA_character_))
+
+# ---- match inside the state ------------------------------------------------
+best_match <- function(name, state) {
+  empty <- tibble(UnitID = NA_integer_, sim = NA_real_)
+  if (is.na(name) || is.na(state)) return(empty)
+  pool <- filter(scorecard, State == state)
+  if (nrow(pool) == 0) return(empty)
+  n <- norm_school(name)
+  sim <- 1 - drop(adist(n, pool$norm)) / pmax(nchar(n), nchar(pool$norm))
+  # "Pennsylvania State" should match "Pennsylvania State University-Main Campus"
+  sim <- if_else(startsWith(pool$norm, n) | startsWith(n, pool$norm), pmax(sim, 0.9), sim)
+  # among near-ties (main campus vs branch campuses) prefer the biggest school
+  ok <- which(sim >= max(sim) - 0.03)
+  i <- ok[which.max(replace_na(pool$UndergradEnrollment[ok], 0))]
+  tibble(UnitID = pool$UnitID[i], sim = sim[i])
+}
+
+matched <- targets |>
+  mutate(m = map2(MatchName, MatchState, best_match)) |>
+  unnest(m) |>
+  mutate(
+    UnitID = if_else(!is.na(sim) & sim >= 0.8, UnitID, NA_integer_),
+    MatchMethod = case_when(is.na(UnitID) ~ "unmatched",
+                            sim >= 0.999 ~ "exact name + state",
+                            TRUE ~ "fuzzy name + state"),
+    NeedsReview = MatchMethod != "exact name + state"
+  )
+
+# ---- manual overrides ------------------------------------------------------
+manual <- read_if_filled(manual_file, c("TeamID", "UnitID"))
+if (!is.null(manual)) {
+  matched <- matched |>
+    left_join(transmute(manual, TeamID, ManualUnitID = as.integer(UnitID)), by = "TeamID") |>
+    mutate(MatchMethod = if_else(!is.na(ManualUnitID), "manual", MatchMethod),
+           NeedsReview = if_else(!is.na(ManualUnitID), FALSE, NeedsReview),
+           UnitID = coalesce(ManualUnitID, UnitID)) |>
+    select(-ManualUnitID)
+}
+```
+
+```{r build_school_stats}
+school_stats <- matched |>
+  left_join(select(scorecard, -norm), by = "UnitID") |>
+  mutate(
+    Control = case_when(Ownership_code == 1 ~ "Public",
+                        Ownership_code == 2 ~ "Private nonprofit",
+                        Ownership_code == 3 ~ "Private for-profit",
+                        TRUE ~ NA_character_),
+    IsPublic = case_when(Ownership_code == 1 ~ TRUE,
+                         Ownership_code %in% c(2, 3) ~ FALSE,
+                         TRUE ~ NA),
+    # If the travel file already located this campus, check the two agree.
+    CampusDiffMiles = haversine_miles(KnownLat, KnownLng, CampusLat, CampusLng),
+    NeedsReview = NeedsReview | (!is.na(CampusDiffMiles) & CampusDiffMiles > 30)
+  ) |>
+  select(TeamID, KaggleName, UnitID, ScorecardName, City, State,
+         Control, IsPublic, AcceptanceRate, UndergradEnrollment, GraduationRate150,
+         CampusLat, CampusLng, NameSource, MatchMethod, NeedsReview, CampusDiffMiles)
+
+write_csv(school_stats, school_stats_file)
+
+school_stats |>
+  filter(MatchMethod == "unmatched" | NeedsReview) |>
+  select(TeamID, KaggleName, ScorecardName, City, State, MatchMethod, CampusDiffMiles) |>
+  write_csv(unmatched_file)
+
+cat("teams:", nrow(school_stats), "\n")
+print(count(school_stats, MatchMethod))
+cat("flagged for review (see", unmatched_file, "):", sum(school_stats$NeedsReview), "\n")
+```
+
+# Checks
+
+```{r key_checks}
+check <- function(label, n) cat(sprintf("%-55s %s\n", label, if (n == 0) "OK" else paste("PROBLEM:", n)))
+
+all_ids <- unique(c(tournament_games$WTeamID, tournament_games$LTeamID))
+check("duplicate TeamID",                           sum(duplicated(school_stats$TeamID)))
+check("tournament TeamIDs missing from school_stats", length(setdiff(all_ids, school_stats$TeamID)))
+check("two teams matched to the same school (UnitID)",
+      sum(duplicated(na.omit(school_stats$UnitID))))
+check("campus more than 30 miles from travel-file coordinates",
+      sum(school_stats$CampusDiffMiles > 30, na.rm = TRUE))
+
+cat("\nMissing values:\n")
+school_stats |>
+  summarise(across(c(UnitID, Control, AcceptanceRate, UndergradEnrollment,
+                     GraduationRate150, CampusLat), \(x) sum(is.na(x)))) |>
+  print()
+
+cat("\nPublic vs private:\n")
+print(count(school_stats, Control))
+
+# How many games involve a team with a missing value (the games that would lose data)
+bind_rows(select(tournament_games, GameID, TeamID = WTeamID),
+          select(tournament_games, GameID, TeamID = LTeamID)) |>
+  left_join(school_stats, by = "TeamID") |>
+  summarise(team_games = n(),
+            no_acceptance_rate = mean(is.na(AcceptanceRate)),
+            no_graduation_rate = mean(is.na(GraduationRate150)),
+            no_enrollment      = mean(is.na(UndergradEnrollment)))
+```
+
+# Coaching: years at the school
+
+Source: Kaggle's `MTeamCoaches.csv` (coach name per team and season, with the
+first and last day number each coach was in charge).
+
+* `YearsAtSchool`: 1 = the coach's first season in an unbroken run at that team.
+* `SeasonsEverAtSchool`: seasons at that team in total, counting gaps.
+* `CensoredAt1985`: the file starts in 1985, so a coach already in place then
+  shows as year 1. Their tenure is understated.
+
+```{r coach_stats}
+coach_cols <- c("GameID", "Season", "DayNum", "TeamID", "Result", "CoachName",
+                "YearsAtSchool", "SeasonsEverAtSchool", "CensoredAt1985")
+
+coach_stats <- NULL
+if (!refresh_coaches && file.exists(coach_stats_file) && file.size(coach_stats_file) > 200) {
+  saved <- read_csv(coach_stats_file, show_col_types = FALSE)
+  if (all(coach_cols %in% names(saved))) coach_stats <- saved
+}
+
+if (is.null(coach_stats)) {
+
+  coaches_path <- "data/kaggle/MTeamCoaches.csv"
+  if (!file.exists(coaches_path)) {
+    dir.create("data/kaggle", showWarnings = FALSE, recursive = TRUE)
+    download.file(paste0(kaggle_mirror, "MTeamCoaches.csv"), coaches_path, mode = "wb", quiet = TRUE)
+  }
+  coaches <- read_csv(coaches_path, show_col_types = FALSE)
+
+  # A stint is a run of consecutive seasons by the same coach at the same team.
+  coach_seasons <- coaches |>
+    distinct(Season, TeamID, CoachName) |>
+    arrange(TeamID, CoachName, Season) |>
+    group_by(TeamID, CoachName) |>
+    mutate(stint = cumsum(Season - lag(Season, default = -Inf) != 1),
+           SeasonsEverAtSchool = row_number()) |>
+    group_by(TeamID, CoachName, stint) |>
+    mutate(StintStart = min(Season),
+           YearsAtSchool = Season - StintStart + 1,
+           CensoredAt1985 = StintStart == 1985) |>
+    ungroup() |>
+    select(Season, TeamID, CoachName, YearsAtSchool, SeasonsEverAtSchool, CensoredAt1985)
+
+  # The coach in charge on the day of each game (handles mid-season changes).
+  coach_stats <- tournament_games |>
+    select(GameID, Season, DayNum, WTeamID, LTeamID) |>
+    pivot_longer(c(WTeamID, LTeamID), names_to = "Side", values_to = "TeamID") |>
+    mutate(Result = if_else(Side == "WTeamID", "W", "L")) |>
+    select(-Side) |>
+    left_join(coaches, by = c("Season", "TeamID"), relationship = "many-to-many") |>
+    filter(DayNum >= FirstDayNum, DayNum <= LastDayNum) |>
+    group_by(GameID, TeamID) |>
+    slice_max(LastDayNum, n = 1, with_ties = FALSE) |>
+    ungroup() |>
+    left_join(coach_seasons, by = c("Season", "TeamID", "CoachName")) |>
+    select(all_of(coach_cols))
+
+  write_csv(coach_stats, coach_stats_file)
+}
+```
+
+```{r coach_key_checks}
+# Expect: 2 rows per game, unique keys, no missing tenure.
+cat("team-games:", nrow(coach_stats), "of", nrow(tournament_games) * 2, "\n")
+cat("duplicate GameID+TeamID:", sum(duplicated(coach_stats[c("GameID", "TeamID")])), "\n")
+cat("missing YearsAtSchool:", sum(is.na(coach_stats$YearsAtSchool)), "\n")
+cat("GameID not in tournament_games:", nrow(anti_join(coach_stats, tournament_games, by = "GameID")), "\n")
+
+coach_stats |>
+  group_by(Result) |>
+  summarise(mean_years = mean(YearsAtSchool), median_years = median(YearsAtSchool))
+```

@@ -1,0 +1,1002 @@
+GameID,Season,DayNum,Round,city_key,KaggleCity,KaggleState,venue,city,state,round_group,venue_lat,venue_lng,GeocodePrecision,VenueSource
+2025_134_1106_1384,2025,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2025_134_1314_1361,2025,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2025_135_1291_1110,2025,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2025_135_1462_1400,2025,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2025_136_1116_1242,2025,136,Round of 64,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_136_1120_1106,2025,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_136_1140_1433,2025,136,Round of 64,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_136_1166_1257,2025,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_136_1179_1281,2025,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_136_1211_1208,2025,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_136_1222_1188,2025,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_136_1270_1155,2025,136,Round of 64,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_136_1276_1471,2025,136,Round of 64,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_136_1345_1219,2025,136,Round of 64,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_136_1385_1303,2025,136,Round of 64,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_136_1397_1459,2025,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_136_1401_1463,2025,136,Round of 64,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_136_1403_1423,2025,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_136_1417_1429,2025,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_136_1458_1285,2025,136,Round of 64,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_137_1104_1352,2025,137,Round of 64,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_137_1112_1103,2025,137,Round of 64,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_137_1124_1280,2025,137,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_137_1161_1272,2025,137,Round of 64,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_137_1163_1328,2025,137,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_137_1181_1291,2025,137,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_137_1196_1313,2025,137,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_137_1228_1462,2025,137,Round of 64,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_137_1235_1252,2025,137,Round of 64,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_137_1246_1407,2025,137,Round of 64,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_137_1268_1213,2025,137,Round of 64,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_137_1277_1136,2025,137,Round of 64,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_137_1279_1314,2025,137,Round of 64,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_137_1307_1266,2025,137,Round of 64,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_137_1332_1251,2025,137,Round of 64,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_137_1388_1435,2025,137,Round of 64,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_138_1116_1385,2025,138,Round of 32,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_138_1120_1166,2025,138,Round of 32,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_138_1140_1458,2025,138,Round of 32,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_138_1222_1211,2025,138,Round of 32,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_138_1276_1401,2025,138,Round of 32,denver CO,Denver,CO,Ball Arena,Denver,CO,First and second rounds,39.7486838,-105.007544,address,arena
+2025_138_1345_1270,2025,138,Round of 32,providence RI,Providence,RI,Amica Mutual Pavilion,Providence,RI,First and second rounds,41.8236194,-71.4180896,address,arena
+2025_138_1397_1417,2025,138,Round of 32,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2025_138_1403_1179,2025,138,Round of 32,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2025_139_1104_1388,2025,139,Round of 32,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_139_1112_1332,2025,139,Round of 32,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_139_1181_1124,2025,139,Round of 32,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_139_1196_1163,2025,139,Round of 32,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2025_139_1246_1228,2025,139,Round of 32,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_139_1268_1161,2025,139,Round of 32,seattle WA,Seattle,WA,NA,NA,NA,NA,47.6038321,-122.330062,NA,city only
+2025_139_1277_1307,2025,139,Round of 32,cleveland OH,Cleveland,OH,Rocket Arena,Cleveland,OH,First and second rounds,41.4966862,-81.6885754,address,arena
+2025_139_1279_1235,2025,139,Round of 32,milwaukee WI,Milwaukee,WI,NA,NA,NA,NA,43.0386475,-87.9090751,NA,city only
+2025_143_1104_1140,2025,143,Sweet 16,newark NJ,Newark,NJ,NA,NA,NA,NA,40.735657,-74.1723667,NA,city only
+2025_143_1181_1112,2025,143,Sweet 16,newark NJ,Newark,NJ,NA,NA,NA,NA,40.735657,-74.1723667,NA,city only
+2025_143_1196_1268,2025,143,Sweet 16,san francisco CA,San Francisco,CA,NA,NA,NA,NA,37.7879363,-122.4075201,NA,city only
+2025_143_1403_1116,2025,143,Sweet 16,san francisco CA,San Francisco,CA,NA,NA,NA,NA,37.7879363,-122.4075201,NA,city only
+2025_144_1120_1276,2025,144,Sweet 16,atlanta GA,Atlanta,GA,NA,NA,NA,NA,33.7544657,-84.3898151,NA,city only
+2025_144_1222_1345,2025,144,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2025_144_1277_1279,2025,144,Sweet 16,atlanta GA,Atlanta,GA,NA,NA,NA,NA,33.7544657,-84.3898151,NA,city only
+2025_144_1397_1246,2025,144,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2025_145_1181_1104,2025,145,Elite Eight,newark NJ,Newark,NJ,NA,NA,NA,NA,40.735657,-74.1723667,NA,city only
+2025_145_1196_1403,2025,145,Elite Eight,san francisco CA,San Francisco,CA,NA,NA,NA,NA,37.7879363,-122.4075201,NA,city only
+2025_146_1120_1277,2025,146,Elite Eight,atlanta GA,Atlanta,GA,NA,NA,NA,NA,33.7544657,-84.3898151,NA,city only
+2025_146_1222_1397,2025,146,Elite Eight,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2025_152_1196_1120,2025,152,Final Four,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2025_152_1222_1181,2025,152,Final Four,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2025_154_1196_1222,2025,154,Championship,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2024_134_1161_1438,2024,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2024_134_1447_1224,2024,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2024_135_1160_1129,2024,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2024_135_1212_1286,2024,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2024_136_1112_1253,2024,136,Round of 64,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_136_1166_1103,2024,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_136_1173_1305,2024,136,Round of 64,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_136_1182_1140,2024,136,Round of 64,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_136_1211_1270,2024,136,Round of 64,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_136_1228_1287,2024,136,Round of 64,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_136_1235_1355,2024,136,Round of 64,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_136_1242_1359,2024,136,Round of 64,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_136_1277_1280,2024,136,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_136_1301_1403,2024,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_136_1314_1447,2024,136,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_136_1324_1246,2024,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_136_1332_1376,2024,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_136_1397_1389,2024,136,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_136_1400_1161,2024,136,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_136_1450_1179,2024,136,Round of 64,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_137_1104_1158,2024,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_137_1124_1159,2024,137,Round of 64,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_137_1155_1307,2024,137,Round of 64,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_137_1160_1196,2024,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_137_1163_1391,2024,137,Round of 64,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_137_1181_1436,2024,137,Round of 64,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_137_1213_1388,2024,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_137_1222_1255,2024,137,Round of 64,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_137_1241_1458,2024,137,Round of 64,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_137_1266_1443,2024,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_137_1321_1194,2024,137,Round of 64,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_137_1345_1212,2024,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_137_1361_1412,2024,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_137_1401_1304,2024,137,Round of 64,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_137_1429_1395,2024,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_137_1463_1120,2024,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_138_1112_1173,2024,138,Round of 32,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_138_1166_1332,2024,138,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_138_1211_1242,2024,138,Round of 32,salt lake city UT,Salt Lake City,UT,Delta Center,Salt Lake City,UT,First and second rounds,40.7683274,-111.9010551,address,arena
+2024_138_1228_1182,2024,138,Round of 32,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_138_1235_1450,2024,138,Round of 32,omaha NE,Omaha,NE,CHI Health Center,Omaha,NE,First and second rounds,41.2636669,-95.9279385,address,arena
+2024_138_1301_1324,2024,138,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2024_138_1314_1277,2024,138,Round of 32,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_138_1397_1400,2024,138,Round of 32,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2024_139_1104_1213,2024,139,Round of 32,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_139_1155_1124,2024,139,Round of 32,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_139_1163_1321,2024,139,Round of 32,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_139_1181_1241,2024,139,Round of 32,brooklyn NY,Brooklyn,NY,Barclays Center,Brooklyn,NY,First and second rounds,40.6825106,-73.9752519,address,arena
+2024_139_1222_1401,2024,139,Round of 32,memphis TN,Memphis,TN,NA,NA,NA,NA,35.146026,-90.0517786,NA,city only
+2024_139_1266_1160,2024,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_139_1345_1429,2024,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2024_139_1361_1463,2024,139,Round of 32,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2024_143_1104_1314,2024,143,Sweet 16,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2024_143_1155_1112,2024,143,Sweet 16,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2024_143_1163_1361,2024,143,Sweet 16,boston MA,Boston,MA,NA,NA,NA,NA,42.3588336,-71.0578303,NA,city only
+2024_143_1228_1235,2024,143,Sweet 16,boston MA,Boston,MA,NA,NA,NA,NA,42.3588336,-71.0578303,NA,city only
+2024_144_1181_1222,2024,144,Sweet 16,dallas TX,Dallas,TX,NA,NA,NA,NA,32.7762719,-96.7968559,NA,city only
+2024_144_1301_1266,2024,144,Sweet 16,dallas TX,Dallas,TX,NA,NA,NA,NA,32.7762719,-96.7968559,NA,city only
+2024_144_1345_1211,2024,144,Sweet 16,detroit MI,Detroit,MI,NA,NA,NA,NA,42.3315509,-83.046640300000007,NA,city only
+2024_144_1397_1166,2024,144,Sweet 16,detroit MI,Detroit,MI,NA,NA,NA,NA,42.3315509,-83.046640300000007,NA,city only
+2024_145_1104_1155,2024,145,Elite Eight,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2024_145_1163_1228,2024,145,Elite Eight,boston MA,Boston,MA,NA,NA,NA,NA,42.3588336,-71.0578303,NA,city only
+2024_146_1301_1181,2024,146,Elite Eight,dallas TX,Dallas,TX,NA,NA,NA,NA,32.7762719,-96.7968559,NA,city only
+2024_146_1345_1397,2024,146,Elite Eight,detroit MI,Detroit,MI,NA,NA,NA,NA,42.3315509,-83.046640300000007,NA,city only
+2024_152_1163_1104,2024,152,Final Four,glendale AZ,Glendale,AZ,State Farm Stadium,Glendale,AZ,Final Four,33.5277957,-112.2626719,address,arena
+2024_152_1345_1301,2024,152,Final Four,glendale AZ,Glendale,AZ,State Farm Stadium,Glendale,AZ,Final Four,33.5277957,-112.2626719,address,arena
+2024_154_1163_1345,2024,154,Championship,glendale AZ,Glendale,AZ,State Farm Stadium,Glendale,AZ,Final Four,33.5277957,-112.2626719,address,arena
+2023_134_1338_1280,2023,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2023_134_1394_1369,2023,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2023_135_1113_1305,2023,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2023_135_1192_1411,2023,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2023_136_1104_1394,2023,136,Round of 64,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_136_1116_1228,2023,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_136_1120_1234,2023,136,Round of 64,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_136_1181_1331,2023,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_136_1202_1438,2023,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_136_1222_1297,2023,136,Round of 64,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_136_1242_1224,2023,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_136_1268_1452,2023,136,Round of 64,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_136_1281_1429,2023,136,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_136_1321_1129,2023,136,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_136_1336_1401,2023,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_136_1343_1112,2023,136,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_136_1361_1158,2023,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_136_1397_1418,2023,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_136_1400_1159,2023,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_136_1417_1421,2023,136,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_137_1124_1364,2023,137,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_137_1163_1233,2023,137,Round of 64,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_137_1166_1301,2023,137,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_137_1192_1345,2023,137,Round of 64,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_137_1194_1272,2023,137,Round of 64,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_137_1211_1213,2023,137,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_137_1231_1245,2023,137,Round of 64,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_137_1243_1286,2023,137,Round of 64,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_137_1246_1344,2023,137,Round of 64,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_137_1266_1436,2023,137,Round of 64,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_137_1274_1179,2023,137,Round of 64,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_137_1277_1425,2023,137,Round of 64,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_137_1338_1235,2023,137,Round of 64,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_137_1388_1433,2023,137,Round of 64,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_137_1395_1113,2023,137,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_137_1462_1244,2023,137,Round of 64,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_138_1104_1268,2023,138,Round of 32,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_138_1116_1242,2023,138,Round of 32,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_138_1222_1120,2023,138,Round of 32,birmingham AL,Birmingham,AL,Legacy Arena,Birmingham,AL,First and second rounds,33.5237958,-86.8128958,address,arena
+2023_138_1343_1281,2023,138,Round of 32,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_138_1361_1202,2023,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_138_1397_1181,2023,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2023_138_1400_1336,2023,138,Round of 32,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2023_138_1417_1321,2023,138,Round of 32,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2023_139_1163_1388,2023,139,Round of 32,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_139_1166_1124,2023,139,Round of 32,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_139_1194_1192,2023,139,Round of 32,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_139_1211_1395,2023,139,Round of 32,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2023_139_1243_1246,2023,139,Round of 32,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_139_1274_1231,2023,139,Round of 32,albany NY,Albany,NY,MVP Arena,Albany,NY,First and second rounds,42.6486276,-73.754719,address,arena
+2023_139_1277_1266,2023,139,Round of 32,columbus OH,Columbus,OH,NA,NA,NA,NA,39.9622601,-83.0007065,NA,city only
+2023_139_1462_1338,2023,139,Round of 32,greensboro NC,Greensboro,NC,NA,NA,NA,NA,36.0726355,-79.7919754,NA,city only
+2023_143_1163_1116,2023,143,Sweet 16,las vegas NV,Las Vegas,NV,NA,NA,NA,NA,36.1674263,-115.1484131,NA,city only
+2023_143_1194_1397,2023,143,Sweet 16,new york NY,New York,NY,NA,NA,NA,NA,40.7127281,-74.0060152,NA,city only
+2023_143_1211_1417,2023,143,Sweet 16,las vegas NV,Las Vegas,NV,NA,NA,NA,NA,36.1674263,-115.1484131,NA,city only
+2023_143_1243_1277,2023,143,Sweet 16,new york NY,New York,NY,NA,NA,NA,NA,40.7127281,-74.0060152,NA,city only
+2023_144_1166_1343,2023,144,Sweet 16,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2023_144_1274_1222,2023,144,Sweet 16,kansas city MO,Kansas City,MO,NA,NA,NA,NA,39.100105,-94.5781416,NA,city only
+2023_144_1361_1104,2023,144,Sweet 16,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2023_144_1400_1462,2023,144,Sweet 16,kansas city MO,Kansas City,MO,NA,NA,NA,NA,39.100105,-94.5781416,NA,city only
+2023_145_1163_1211,2023,145,Elite Eight,las vegas NV,Las Vegas,NV,NA,NA,NA,NA,36.1674263,-115.1484131,NA,city only
+2023_145_1194_1243,2023,145,Elite Eight,new york NY,New York,NY,NA,NA,NA,NA,40.7127281,-74.0060152,NA,city only
+2023_146_1274_1400,2023,146,Elite Eight,kansas city MO,Kansas City,MO,NA,NA,NA,NA,39.100105,-94.5781416,NA,city only
+2023_146_1361_1166,2023,146,Elite Eight,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2023_152_1163_1274,2023,152,Final Four,houston TX,Houston,TX,NRG Stadium,Houston,TX,Final Four,29.6848581,-95.4108015,address,arena
+2023_152_1361_1194,2023,152,Final Four,houston TX,Houston,TX,NRG Stadium,Houston,TX,Final Four,29.6848581,-95.4108015,address,arena
+2023_154_1163_1361,2023,154,Championship,houston TX,Houston,TX,NRG Stadium,Houston,TX,Final Four,29.6848581,-95.4108015,address,arena
+2022_134_1231_1461,2022,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2022_134_1411_1394,2022,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2022_135_1323_1353,2022,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2022_135_1460_1136,2022,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2022_136_1116_1436,2022,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_136_1124_1313,2022,136,Round of 64,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_136_1166_1361,2022,136,Round of 64,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_136_1211_1209,2022,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_136_1242_1411,2022,136,Round of 64,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_136_1272_1129,2022,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_136_1276_1161,2022,136,Round of 64,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_136_1293_1362,2022,136,Round of 64,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_136_1308_1163,2022,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_136_1314_1266,2022,136,Round of 64,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_136_1344_1355,2022,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_136_1350_1234,2022,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_136_1388_1231,2022,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_136_1389_1246,2022,136,Round of 64,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_136_1397_1255,2022,136,Round of 64,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_136_1417_1103,2022,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_137_1112_1460,2022,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_137_1120_1240,2022,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_137_1181_1168,2022,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_137_1222_1412,2022,137,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_137_1228_1151,2022,137,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_137_1235_1261,2022,137,Round of 64,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_137_1274_1425,2022,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_137_1277_1172,2022,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_137_1323_1104,2022,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_137_1326_1260,2022,137,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_137_1345_1463,2022,137,Round of 64,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_137_1395_1371,2022,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_137_1400_1439,2022,137,Round of 64,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_137_1403_1286,2022,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_137_1437_1174,2022,137,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_137_1458_1159,2022,137,Round of 64,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_138_1116_1308,2022,138,Round of 32,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_138_1211_1272,2022,138,Round of 32,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_138_1242_1166,2022,138,Round of 32,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_138_1276_1397,2022,138,Round of 32,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_138_1314_1124,2022,138,Round of 32,fort worth TX,Fort Worth,TX,Dickies Arena,Fort Worth,TX,First and second rounds,32.7410656,-97.3684832,address,arena
+2022_138_1344_1350,2022,138,Round of 32,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2022_138_1389_1293,2022,138,Round of 32,indianapolis IN,Indianapolis,IN,Gainbridge Fieldhouse,Indianapolis,IN,First and second rounds,39.7639331,-86.1555024,address,arena
+2022_138_1417_1388,2022,138,Round of 32,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2022_139_1112_1395,2022,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_139_1181_1277,2022,139,Round of 32,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_139_1222_1228,2022,139,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_139_1235_1458,2022,139,Round of 32,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_139_1274_1120,2022,139,Round of 32,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2022_139_1345_1400,2022,139,Round of 32,milwaukee WI,Milwaukee,WI,Fiserv Forum,Milwaukee,WI,First and second rounds,43.0450096,-87.9174871,address,arena
+2022_139_1403_1323,2022,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2022_139_1437_1326,2022,139,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2022_143_1116_1211,2022,143,Sweet 16,san francisco CA,San Francisco,CA,Chase Center,San Francisco,CA,Regionals,37.7679001,-122.3874223,address,arena
+2022_143_1181_1403,2022,143,Sweet 16,san francisco CA,San Francisco,CA,Chase Center,San Francisco,CA,Regionals,37.7679001,-122.3874223,address,arena
+2022_143_1222_1112,2022,143,Sweet 16,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,Regionals,29.4246002,-98.4951405,address,arena
+2022_143_1437_1276,2022,143,Sweet 16,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,Regionals,29.4246002,-98.4951405,address,arena
+2022_144_1242_1344,2022,144,Sweet 16,chicago IL,Chicago,IL,United Center,Chicago,IL,Regionals,41.8806831,-87.6741851,address,arena
+2022_144_1274_1235,2022,144,Sweet 16,chicago IL,Chicago,IL,United Center,Chicago,IL,Regionals,41.8806831,-87.6741851,address,arena
+2022_144_1314_1417,2022,144,Sweet 16,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,Regionals,39.9527237,-75.1635262,address,arena
+2022_144_1389_1345,2022,144,Sweet 16,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,Regionals,39.9527237,-75.1635262,address,arena
+2022_145_1181_1116,2022,145,Elite Eight,san francisco CA,San Francisco,CA,Chase Center,San Francisco,CA,Regionals,37.7679001,-122.3874223,address,arena
+2022_145_1437_1222,2022,145,Elite Eight,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,Regionals,29.4246002,-98.4951405,address,arena
+2022_146_1242_1274,2022,146,Elite Eight,chicago IL,Chicago,IL,United Center,Chicago,IL,Regionals,41.8806831,-87.6741851,address,arena
+2022_146_1314_1389,2022,146,Elite Eight,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,Regionals,39.9527237,-75.1635262,address,arena
+2022_152_1242_1437,2022,152,Final Four,new orleans LA,New Orleans,LA,Caesars Superdome,New Orleans,LA,Final Four,29.9510489,-90.0823076,address,arena
+2022_152_1314_1181,2022,152,Final Four,new orleans LA,New Orleans,LA,Caesars Superdome,New Orleans,LA,Final Four,29.9510489,-90.0823076,address,arena
+2022_154_1242_1314,2022,154,Championship,new orleans LA,New Orleans,LA,Caesars Superdome,New Orleans,LA,Final Four,29.9510489,-90.0823076,address,arena
+2021_136_1179_1455,2021,136,First Four,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_136_1313_1111,2021,136,First Four,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_136_1411_1291,2021,136,First Four,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_136_1417_1277,2021,136,First Four,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_137_1116_1159,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1124_1216,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1196_1439,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1222_1156,2021,137,Round of 64,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_137_1228_1180,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1260_1210,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1317_1345,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1329_1251,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1331_1326,2021,137,Round of 64,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_137_1333_1397,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1353_1155,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1393_1361,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1403_1429,2021,137,Round of 64,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_137_1437_1457,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1452_1287,2021,137,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_137_1458_1314,2021,137,Round of 64,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_138_1101_1400,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1104_1233,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1160_1207,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1166_1364,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1199_1422,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1211_1313,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1234_1213,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1242_1186,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1261_1382,2021,138,Round of 64,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_138_1268_1163,2021,138,Round of 64,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_138_1276_1411,2021,138,Round of 64,west lafayette IN,West Lafayette,IN,NA,NA,NA,NA,40.4258686,-86.9080655,NA,city only
+2021_138_1325_1438,2021,138,Round of 64,bloomington IN,Bloomington,IN,NA,NA,NA,NA,39.1670396,-86.5342881,NA,city only
+2021_138_1328_1281,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1417_1140,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_138_1425_1179,2021,138,Round of 64,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1116_1403,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1124_1458,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1222_1353,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1260_1228,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1331_1196,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1333_1329,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1393_1452,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_139_1437_1317,2021,139,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1104_1268,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1166_1325,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1199_1160,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1211_1328,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1276_1261,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1332_1234,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1417_1101,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_140_1425_1242,2021,140,Round of 32,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_145_1116_1331,2021,145,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_145_1124_1437,2021,145,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_145_1222_1393,2021,145,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_145_1333_1260,2021,145,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_146_1211_1166,2021,146,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_146_1276_1199,2021,146,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_146_1417_1104,2021,146,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_146_1425_1332,2021,146,Sweet 16,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_147_1124_1116,2021,147,Elite Eight,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_147_1222_1333,2021,147,Elite Eight,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_148_1211_1425,2021,148,Elite Eight,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_148_1417_1276,2021,148,Elite Eight,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_152_1124_1222,2021,152,Final Four,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_152_1211_1417,2021,152,Final Four,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2021_154_1124_1211,2021,154,Championship,indianapolis IN,Indianapolis,IN,NA,NA,NA,NA,39.7683331,-86.1583502,NA,city only
+2019_134_1125_1396,2019,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2019_134_1192_1341,2019,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2019_135_1113_1385,2019,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2019_135_1295_1300,2019,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2019_136_1120_1308,2019,136,Round of 64,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_136_1124_1393,2019,136,Round of 64,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_136_1196_1305,2019,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_136_1199_1436,2019,136,Round of 64,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_136_1211_1192,2019,136,Round of 64,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_136_1242_1318,2019,136,Round of 64,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_136_1246_1101,2019,136,Round of 64,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_136_1261_1463,2019,136,Round of 64,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_136_1268_1125,2019,136,Round of 64,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_136_1276_1285,2019,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_136_1277_1133,2019,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_136_1278_1257,2019,136,Round of 64,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_136_1293_1266,2019,136,Round of 64,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_136_1345_1330,2019,136,Round of 64,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_136_1437_1388,2019,136,Round of 64,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_136_1459_1371,2019,136,Round of 64,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_137_1138_1113,2019,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_137_1181_1295,2019,137,Round of 64,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_137_1222_1209,2019,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_137_1234_1153,2019,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_137_1251_1280,2019,137,Round of 64,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_137_1314_1233,2019,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_137_1326_1235,2019,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_137_1328_1279,2019,137,Round of 64,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_137_1332_1458,2019,137,Round of 64,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_137_1397_1159,2019,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_137_1403_1297,2019,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_137_1414_1243,2019,137,Round of 64,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_137_1416_1433,2019,137,Round of 64,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_137_1438_1205,2019,137,Round of 64,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_137_1439_1387,2019,137,Round of 64,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_137_1449_1429,2019,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_138_1120_1242,2019,138,Round of 32,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_138_1199_1293,2019,138,Round of 32,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_138_1211_1124,2019,138,Round of 32,salt lake city UT,Salt Lake City,UT,Vivint Smart Home Arena,Salt Lake City,UT,First and second rounds,40.74208,-111.859934,address,arena
+2019_138_1246_1459,2019,138,Round of 32,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_138_1261_1268,2019,138,Round of 32,jacksonville FL,Jacksonville,FL,VyStar Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.3257439,-81.6449811,address,arena
+2019_138_1276_1196,2019,138,Round of 32,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_138_1277_1278,2019,138,Round of 32,des moines IA,Des Moines,IA,Wells Fargo Arena,Des Moines,IA,First and second rounds,41.5845122,-93.6251203,address,arena
+2019_138_1345_1437,2019,138,Round of 32,hartford CT,Hartford,CT,XL Center,Hartford,CT,First and second rounds,41.7661621,-72.6732726,address,arena
+2019_139_1181_1416,2019,139,Round of 32,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_139_1222_1326,2019,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_139_1314_1449,2019,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_139_1332_1414,2019,139,Round of 32,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_139_1397_1234,2019,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2019_139_1403_1138,2019,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2019_139_1438_1328,2019,139,Round of 32,columbia SC,Columbia,SC,Colonial Life Arena,Columbia,SC,First and second rounds,33.9947839,-81.0373546,address,arena
+2019_139_1439_1251,2019,139,Round of 32,san jose CA,San Jose,CA,SAP Center,San Jose,CA,First and second rounds,37.3328604,-121.9012247,address,arena
+2019_143_1211_1199,2019,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2019_143_1345_1397,2019,143,Sweet 16,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,Regionals,38.2576964,-85.7538599,address,arena
+2019_143_1403_1276,2019,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2019_143_1438_1332,2019,143,Sweet 16,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,Regionals,38.2576964,-85.7538599,address,arena
+2019_144_1120_1314,2019,144,Sweet 16,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2019_144_1181_1439,2019,144,Sweet 16,washington DC,Washington,DC,Capital One Arena,Washington,DC,Regionals,38.8981883,-77.0209378,address,arena
+2019_144_1246_1222,2019,144,Sweet 16,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2019_144_1277_1261,2019,144,Sweet 16,washington DC,Washington,DC,Capital One Arena,Washington,DC,Regionals,38.8981883,-77.0209378,address,arena
+2019_145_1403_1211,2019,145,Elite Eight,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2019_145_1438_1345,2019,145,Elite Eight,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,Regionals,38.2576964,-85.7538599,address,arena
+2019_146_1120_1246,2019,146,Elite Eight,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2019_146_1277_1181,2019,146,Elite Eight,washington DC,Washington,DC,Capital One Arena,Washington,DC,Regionals,38.8981883,-77.0209378,address,arena
+2019_152_1403_1277,2019,152,Final Four,minneapolis MN,Minneapolis,MN,U.S. Bank Stadium,Minneapolis,MN,Final Four,44.9751097,-93.2593387,address,arena
+2019_152_1438_1120,2019,152,Final Four,minneapolis MN,Minneapolis,MN,U.S. Bank Stadium,Minneapolis,MN,Final Four,44.9751097,-93.2593387,address,arena
+2019_154_1438_1403,2019,154,Championship,minneapolis MN,Minneapolis,MN,U.S. Bank Stadium,Minneapolis,MN,Final Four,44.9751097,-93.2593387,address,arena
+2018_134_1347_1254,2018,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2018_134_1382_1417,2018,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2018_135_1393_1113,2018,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2018_135_1411_1300,2018,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2018_136_1104_1439,2018,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_136_1138_1112,2018,136,Round of 64,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_136_1181_1233,2018,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_136_1196_1382,2018,136,Round of 64,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_136_1211_1422,2018,136,Round of 64,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_136_1222_1361,2018,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_136_1242_1335,2018,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_136_1246_1172,2018,136,Round of 64,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_136_1260_1274,2018,136,Round of 64,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_136_1276_1285,2018,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_136_1326_1355,2018,136,Round of 64,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_136_1348_1328,2018,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_136_1371_1301,2018,136,Round of 64,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_136_1397_1460,2018,136,Round of 64,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_136_1403_1372,2018,136,Round of 64,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_136_1437_1347,2018,136,Round of 64,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_137_1120_1158,2018,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_137_1139_1116,2018,137,Round of 64,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_137_1153_1209,2018,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_137_1155_1308,2018,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_137_1199_1281,2018,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_137_1243_1166,2018,137,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_137_1267_1455,2018,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_137_1277_1137,2018,137,Round of 64,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_137_1305_1400,2018,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_137_1314_1252,2018,137,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_137_1345_1168,2018,137,Round of 64,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_137_1393_1395,2018,137,Round of 64,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_137_1401_1344,2018,137,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_137_1420_1438,2018,137,Round of 64,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_137_1452_1293,2018,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_137_1462_1411,2018,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_138_1181_1348,2018,138,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_138_1211_1326,2018,138,Round of 32,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_138_1242_1371,2018,138,Round of 32,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_138_1246_1138,2018,138,Round of 32,boise ID,Boise,ID,ExtraMile Arena,Boise,ID,First and second rounds,43.6035694,-116.1989476,address,arena
+2018_138_1260_1397,2018,138,Round of 32,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_138_1276_1222,2018,138,Round of 32,wichita KS,Wichita,KS,Intrust Bank Arena,Wichita,KS,First and second rounds,37.6833852,-97.3319986,address,arena
+2018_138_1403_1196,2018,138,Round of 32,dallas TX,Dallas,TX,American Airlines Center,Dallas,TX,First and second rounds,32.7904894,-96.810283,address,arena
+2018_138_1437_1104,2018,138,Round of 32,pittsburgh PA,Pittsburgh,PA,PPG Paints Arena,Pittsburgh,PA,First and second rounds,40.4395912,-79.9895408,address,arena
+2018_139_1155_1120,2018,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_139_1199_1462,2018,139,Round of 32,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_139_1243_1420,2018,139,Round of 32,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_139_1305_1153,2018,139,Round of 32,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2018_139_1345_1139,2018,139,Round of 32,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_139_1393_1277,2018,139,Round of 32,detroit MI,Detroit,MI,Little Caesars Arena,Detroit,MI,First and second rounds,42.3409774,-83.0549545,address,arena
+2018_139_1401_1314,2018,139,Round of 32,charlotte NC,Charlotte,NC,Spectrum Center,Charlotte,NC,First and second rounds,35.225098,-80.8391541,address,arena
+2018_139_1452_1267,2018,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2018_143_1199_1211,2018,143,Sweet 16,los angeles CA,Los Angeles,CA,Crypto.com Arena,Los Angeles,CA,Regionals,34.0429979,-118.2671352,address,arena
+2018_143_1243_1246,2018,143,Sweet 16,atlanta GA,Atlanta,GA,State Farm Arena,Atlanta,GA,Regionals,33.7573698,-84.3963848,address,arena
+2018_143_1260_1305,2018,143,Sweet 16,atlanta GA,Atlanta,GA,State Farm Arena,Atlanta,GA,Regionals,33.7573698,-84.3963848,address,arena
+2018_143_1276_1401,2018,143,Sweet 16,los angeles CA,Los Angeles,CA,Crypto.com Arena,Los Angeles,CA,Regionals,34.0429979,-118.2671352,address,arena
+2018_144_1181_1393,2018,144,Sweet 16,omaha NE,Omaha,NE,CHI Health Center Omaha,Omaha,NE,Regionals,41.2636669,-95.9279385,address,arena
+2018_144_1242_1155,2018,144,Sweet 16,omaha NE,Omaha,NE,CHI Health Center Omaha,Omaha,NE,Regionals,41.2636669,-95.9279385,address,arena
+2018_144_1403_1345,2018,144,Sweet 16,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2018_144_1437_1452,2018,144,Sweet 16,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2018_145_1260_1243,2018,145,Elite Eight,atlanta GA,Atlanta,GA,State Farm Arena,Atlanta,GA,Regionals,33.7573698,-84.3963848,address,arena
+2018_145_1276_1199,2018,145,Elite Eight,los angeles CA,Los Angeles,CA,Crypto.com Arena,Los Angeles,CA,Regionals,34.0429979,-118.2671352,address,arena
+2018_146_1242_1181,2018,146,Elite Eight,omaha NE,Omaha,NE,CHI Health Center Omaha,Omaha,NE,Regionals,41.2636669,-95.9279385,address,arena
+2018_146_1437_1403,2018,146,Elite Eight,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2018_152_1276_1260,2018,152,Final Four,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2018_152_1437_1242,2018,152,Final Four,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2018_154_1437_1276,2018,154,Championship,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Final Four,29.4168923,-98.4788949,address,arena
+2017_134_1243_1448,2017,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2017_134_1291_1309,2017,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2017_135_1413_1300,2017,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2017_135_1425_1344,2017,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2017_136_1112_1315,2017,136,Round of 64,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_136_1139_1457,2017,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_136_1196_1190,2017,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_136_1199_1195,2017,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_136_1211_1355,2017,136,Round of 64,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_136_1235_1305,2017,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_136_1292_1278,2017,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_136_1321_1435,2017,136,Round of 64,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_136_1323_1343,2017,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_136_1345_1436,2017,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_136_1388_1433,2017,136,Round of 64,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_136_1437_1291,2017,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_136_1438_1423,2017,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_136_1452_1137,2017,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_136_1458_1439,2017,136,Round of 64,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_136_1462_1268,2017,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_137_1116_1371,2017,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_137_1124_1308,2017,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_137_1153_1243,2017,137,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_137_1181_1407,2017,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_137_1242_1413,2017,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_137_1246_1297,2017,137,Round of 64,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_137_1257_1240,2017,137,Round of 64,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_137_1276_1329,2017,137,Round of 64,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_137_1277_1274,2017,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_137_1314_1411,2017,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_137_1332_1233,2017,137,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_137_1348_1166,2017,137,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_137_1376_1266,2017,137,Round of 64,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_137_1417_1245,2017,137,Round of 64,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_137_1425_1374,2017,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_137_1455_1173,2017,137,Round of 64,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_138_1112_1388,2017,138,Round of 32,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_138_1139_1292,2017,138,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_138_1196_1438,2017,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_138_1211_1321,2017,138,Round of 32,salt lake city UT,Salt Lake City,UT,NA,NA,NA,NA,40.7596198,-111.886797,NA,city only
+2017_138_1345_1235,2017,138,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2017_138_1452_1323,2017,138,Round of 32,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_138_1458_1437,2017,138,Round of 32,buffalo NY,Buffalo,NY,KeyBank Center,Buffalo,NY,First and second rounds,42.8751467,-78.8766359,address,arena
+2017_138_1462_1199,2017,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2017_139_1124_1425,2017,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_139_1242_1277,2017,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2017_139_1246_1455,2017,139,Round of 32,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_139_1276_1257,2017,139,Round of 32,indianapolis IN,Indianapolis,IN,Bankers Life Fieldhouse,Indianapolis,IN,First and second rounds,39.7683331,-86.1583502,address,arena
+2017_139_1314_1116,2017,139,Round of 32,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_139_1332_1348,2017,139,Round of 32,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_139_1376_1181,2017,139,Round of 32,greenville SC,Greenville,SC,Bon Secours Wellness Arena,Greenville,SC,First and second rounds,34.852706,-82.3915606,address,arena
+2017_139_1417_1153,2017,139,Round of 32,sacramento CA,Sacramento,CA,Golden 1 Center,Sacramento,CA,First and second rounds,38.5801405,-121.4995008,address,arena
+2017_143_1211_1452,2017,143,Sweet 16,san jose CA,San Jose,CA,SAP Center,San Jose,CA,Regionals,37.3328604,-121.9012247,address,arena
+2017_143_1242_1345,2017,143,Sweet 16,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2017_143_1332_1276,2017,143,Sweet 16,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2017_143_1462_1112,2017,143,Sweet 16,san jose CA,San Jose,CA,SAP Center,San Jose,CA,Regionals,37.3328604,-121.9012247,address,arena
+2017_144_1196_1458,2017,144,Sweet 16,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2017_144_1246_1417,2017,144,Sweet 16,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2017_144_1314_1139,2017,144,Sweet 16,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2017_144_1376_1124,2017,144,Sweet 16,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2017_145_1211_1462,2017,145,Elite Eight,san jose CA,San Jose,CA,SAP Center,San Jose,CA,Regionals,37.3328604,-121.9012247,address,arena
+2017_145_1332_1242,2017,145,Elite Eight,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,Regionals,39.100105,-94.5781416,address,arena
+2017_146_1314_1246,2017,146,Elite Eight,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2017_146_1376_1196,2017,146,Elite Eight,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2017_152_1211_1376,2017,152,Final Four,glendale AZ,Glendale,AZ,University of Phoenix Stadium,Glendale,AZ,Final Four,33.52778,-112.26278,address,arena
+2017_152_1314_1332,2017,152,Final Four,glendale AZ,Glendale,AZ,University of Phoenix Stadium,Glendale,AZ,Final Four,33.52778,-112.26278,address,arena
+2017_154_1314_1211,2017,154,Championship,glendale AZ,Glendale,AZ,University of Phoenix Stadium,Glendale,AZ,Final Four,33.52778,-112.26278,address,arena
+2016_134_1195_1192,2016,134,First Four,dayton OH,Dayton,OH,NA,NA,NA,NA,39.7589478,-84.1916069,NA,city only
+2016_134_1455_1435,2016,134,First Four,dayton OH,Dayton,OH,NA,NA,NA,NA,39.7589478,-84.1916069,NA,city only
+2016_135_1221_1380,2016,135,First Four,dayton OH,Dayton,OH,NA,NA,NA,NA,39.7589478,-84.1916069,NA,city only
+2016_135_1276_1409,2016,135,First Four,dayton OH,Dayton,OH,NA,NA,NA,NA,39.7589478,-84.1916069,NA,city only
+2016_136_1114_1345,2016,136,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_136_1139_1403,2016,136,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_136_1163_1160,2016,136,Round of 64,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_136_1181_1423,2016,136,Round of 64,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_136_1211_1371,2016,136,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_136_1231_1151,2016,136,Round of 64,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_136_1235_1233,2016,136,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_136_1242_1122,2016,136,Round of 64,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_136_1246_1392,2016,136,Round of 64,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_136_1274_1138,2016,136,Round of 64,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_136_1314_1195,2016,136,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_136_1344_1425,2016,136,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_136_1428_1201,2016,136,Round of 64,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_136_1438_1214,2016,136,Round of 64,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_136_1455_1112,2016,136,Round of 64,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_136_1463_1124,2016,136,Round of 64,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_137_1218_1143,2016,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_137_1234_1396,2016,137,Round of 64,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_137_1268_1355,2016,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_137_1292_1277,2016,137,Round of 64,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_137_1320_1400,2016,137,Round of 64,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_137_1323_1276,2016,137,Round of 64,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_137_1328_1167,2016,137,Round of 64,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_137_1332_1221,2016,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_137_1372_1452,2016,137,Round of 64,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_137_1386_1153,2016,137,Round of 64,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_137_1393_1173,2016,137,Round of 64,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_137_1401_1453,2016,137,Round of 64,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_137_1433_1333,2016,137,Round of 64,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_137_1437_1421,2016,137,Round of 64,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_137_1458_1338,2016,137,Round of 64,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_137_1462_1451,2016,137,Round of 64,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_138_1181_1463,2016,138,Round of 32,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_138_1211_1428,2016,138,Round of 32,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_138_1231_1246,2016,138,Round of 32,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_138_1235_1114,2016,138,Round of 32,denver CO,Denver,CO,NA,NA,NA,NA,39.7392364,-104.984862,NA,city only
+2016_138_1242_1163,2016,138,Round of 32,des moines IA,Des Moines,IA,NA,NA,NA,NA,41.5868654,-93.6249494,NA,city only
+2016_138_1274_1455,2016,138,Round of 32,providence RI,Providence,RI,NA,NA,NA,NA,41.8239891,-71.4128343,NA,city only
+2016_138_1314_1344,2016,138,Round of 32,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_138_1438_1139,2016,138,Round of 32,raleigh NC,Raleigh,NC,NA,NA,NA,NA,35.7803977,-78.6390989,NA,city only
+2016_139_1268_1218,2016,139,Round of 32,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_139_1323_1372,2016,139,Round of 32,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_139_1328_1433,2016,139,Round of 32,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_139_1332_1386,2016,139,Round of 32,spokane WA,Spokane,WA,NA,NA,NA,NA,47.6571934,-117.42351,NA,city only
+2016_139_1393_1292,2016,139,Round of 32,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_139_1401_1320,2016,139,Round of 32,oklahoma city OK,Oklahoma City,OK,NA,NA,NA,NA,35.4729886,-97.5170536,NA,city only
+2016_139_1437_1234,2016,139,Round of 32,brooklyn NY,Brooklyn,NY,NA,NA,NA,NA,40.6526006,-73.9497211,NA,city only
+2016_139_1458_1462,2016,139,Round of 32,st. louis MO,St. Louis,MO,NA,NA,NA,NA,38.6254063,-90.190009,NA,city only
+2016_143_1242_1268,2016,143,Sweet 16,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2016_143_1328_1401,2016,143,Sweet 16,anaheim CA,Anaheim,CA,NA,NA,NA,NA,33.8347516,-117.911732,NA,city only
+2016_143_1332_1181,2016,143,Sweet 16,anaheim CA,Anaheim,CA,NA,NA,NA,NA,33.8347516,-117.911732,NA,city only
+2016_143_1437_1274,2016,143,Sweet 16,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2016_144_1314_1231,2016,144,Sweet 16,philadelphia PA,Philadelphia,PA,NA,NA,NA,NA,39.9527237,-75.1635262,NA,city only
+2016_144_1323_1458,2016,144,Sweet 16,philadelphia PA,Philadelphia,PA,NA,NA,NA,NA,39.9527237,-75.1635262,NA,city only
+2016_144_1393_1211,2016,144,Sweet 16,chicago IL,Chicago,IL,NA,NA,NA,NA,41.8755616,-87.6244212,NA,city only
+2016_144_1438_1235,2016,144,Sweet 16,chicago IL,Chicago,IL,NA,NA,NA,NA,41.8755616,-87.6244212,NA,city only
+2016_145_1328_1332,2016,145,Elite Eight,anaheim CA,Anaheim,CA,NA,NA,NA,NA,33.8347516,-117.911732,NA,city only
+2016_145_1437_1242,2016,145,Elite Eight,louisville KY,Louisville,KY,NA,NA,NA,NA,38.2542376,-85.759407,NA,city only
+2016_146_1314_1323,2016,146,Elite Eight,philadelphia PA,Philadelphia,PA,NA,NA,NA,NA,39.9527237,-75.1635262,NA,city only
+2016_146_1393_1438,2016,146,Elite Eight,chicago IL,Chicago,IL,NA,NA,NA,NA,41.8755616,-87.6244212,NA,city only
+2016_152_1314_1393,2016,152,Final Four,houston TX,Houston,TX,NA,NA,NA,NA,29.7589382,-95.3676974,NA,city only
+2016_152_1437_1328,2016,152,Final Four,houston TX,Houston,TX,NA,NA,NA,NA,29.7589382,-95.3676974,NA,city only
+2016_154_1437_1314,2016,154,Championship,houston TX,Houston,TX,NA,NA,NA,NA,29.7589382,-95.3676974,NA,city only
+2015_134_1214_1264,2015,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2015_134_1279_1140,2015,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2015_135_1173_1129,2015,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2015_135_1352_1316,2015,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2015_136_1112_1411,2015,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_136_1116_1459,2015,136,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_136_1139_1400,2015,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_136_1153_1345,2015,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_136_1207_1186,2015,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_136_1209_1124,2015,136,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_136_1246_1214,2015,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_136_1301_1261,2015,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_136_1314_1217,2015,136,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_136_1323_1318,2015,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_136_1326_1433,2015,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_136_1412_1235,2015,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_136_1417_1374,2015,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_136_1428_1372,2015,136,Round of 64,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_136_1437_1248,2015,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_136_1462_1279,2015,136,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_137_1173_1344,2015,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_137_1181_1352,2015,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_137_1211_1295,2015,137,Round of 64,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_137_1234_1172,2015,137,Round of 64,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_137_1242_1308,2015,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_137_1257_1414,2015,137,Round of 64,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_137_1268_1434,2015,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_137_1277_1208,2015,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_137_1320_1461,2015,137,Round of 64,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_137_1328_1107,2015,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_137_1332_1329,2015,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_137_1361_1385,2015,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_137_1438_1125,2015,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_137_1452_1138,2015,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_137_1455_1231,2015,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_137_1458_1157,2015,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_138_1112_1326,2015,138,Round of 32,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_138_1246_1153,2015,138,Round of 32,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_138_1301_1437,2015,138,Round of 32,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_138_1314_1116,2015,138,Round of 32,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_138_1323_1139,2015,138,Round of 32,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2015_138_1417_1412,2015,138,Round of 32,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2015_138_1428_1207,2015,138,Round of 32,portland OR,Portland,OR,Moda Center,Portland,OR,First and second rounds,45.5315787,-122.6668337,address,arena
+2015_138_1462_1209,2015,138,Round of 32,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2015_139_1181_1361,2015,139,Round of 32,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_139_1211_1234,2015,139,Round of 32,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_139_1257_1320,2015,139,Round of 32,seattle WA,Seattle,WA,KeyArena,Seattle,WA,First and second rounds,47.6038321,-122.330062,address,arena
+2015_139_1277_1438,2015,139,Round of 32,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2015_139_1328_1173,2015,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_139_1452_1268,2015,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2015_139_1455_1242,2015,139,Round of 32,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_139_1458_1332,2015,139,Round of 32,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2015_143_1112_1462,2015,143,Sweet 16,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2015_143_1246_1452,2015,143,Sweet 16,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,Regionals,41.49644,-81.6893,address,arena
+2015_143_1323_1455,2015,143,Sweet 16,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,Regionals,41.49644,-81.6893,address,arena
+2015_143_1458_1314,2015,143,Sweet 16,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2015_144_1181_1428,2015,144,Sweet 16,houston TX,Houston,TX,NRG Stadium,Houston,TX,Regionals,29.6848581,-95.4108015,address,arena
+2015_144_1211_1417,2015,144,Sweet 16,houston TX,Houston,TX,NRG Stadium,Houston,TX,Regionals,29.6848581,-95.4108015,address,arena
+2015_144_1257_1301,2015,144,Sweet 16,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2015_144_1277_1328,2015,144,Sweet 16,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2015_145_1246_1323,2015,145,Elite Eight,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,Regionals,41.49644,-81.6893,address,arena
+2015_145_1458_1112,2015,145,Elite Eight,los angeles CA,Los Angeles,CA,NA,NA,NA,NA,34.0536909,-118.242766,NA,city only
+2015_146_1181_1211,2015,146,Elite Eight,houston TX,Houston,TX,NRG Stadium,Houston,TX,Regionals,29.6848581,-95.4108015,address,arena
+2015_146_1277_1257,2015,146,Elite Eight,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2015_152_1181_1277,2015,152,Final Four,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena
+2015_152_1458_1246,2015,152,Final Four,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena
+2015_154_1181_1458,2015,154,Championship,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena
+2014_134_1107_1291,2014,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2014_134_1301_1462,2014,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2014_135_1142_1411,2014,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2014_135_1397_1234,2014,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2014_136_1163_1386,2014,136,Round of 64,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_136_1173_1326,2014,136,Round of 64,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_136_1196_1107,2014,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_136_1217_1153,2014,136,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_136_1257_1264,2014,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_136_1276_1459,2014,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_136_1277_1174,2014,136,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_136_1295_1328,2014,136,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_136_1332_1140,2014,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_136_1338_1160,2014,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_136_1361_1308,2014,136,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_136_1387_1301,2014,136,Round of 64,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_136_1393_1444,2014,136,Round of 64,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_136_1400_1113,2014,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_136_1437_1454,2014,136,Round of 64,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_136_1458_1110,2014,136,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_137_1112_1451,2014,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_137_1124_1304,2014,137,Round of 64,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_137_1166_1418,2014,137,Round of 64,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_137_1211_1329,2014,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_137_1235_1300,2014,137,Round of 64,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_137_1242_1184,2014,137,Round of 64,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_137_1246_1243,2014,137,Round of 64,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_137_1272_1203,2014,137,Round of 64,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_137_1273_1181,2014,137,Round of 64,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_137_1314_1344,2014,137,Round of 64,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_137_1372_1433,2014,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_137_1390_1307,2014,137,Round of 64,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_137_1397_1269,2014,137,Round of 64,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_137_1417_1409,2014,137,Round of 64,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_137_1438_1157,2014,137,Round of 64,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_137_1455_1142,2014,137,Round of 64,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_138_1163_1437,2014,138,Round of 32,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_138_1173_1393,2014,138,Round of 32,buffalo NY,Buffalo,NY,First Niagara Center,Buffalo,NY,First and second rounds,42.8864163,-78.8781493,address,arena
+2014_138_1196_1338,2014,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_138_1257_1387,2014,138,Round of 32,orlando FL,Orlando,FL,Amway Center,Orlando,FL,First and second rounds,28.5392739,-81.3840071,address,arena
+2014_138_1276_1400,2014,138,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_138_1277_1217,2014,138,Round of 32,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_138_1361_1295,2014,138,Round of 32,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2014_138_1458_1332,2014,138,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2014_139_1112_1211,2014,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_139_1124_1166,2014,139,Round of 32,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_139_1235_1314,2014,139,Round of 32,san antonio TX,San Antonio,TX,AT&T Center,San Antonio,TX,First and second rounds,29.4246002,-98.4951405,address,arena
+2014_139_1246_1455,2014,139,Round of 32,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_139_1390_1242,2014,139,Round of 32,st. louis MO,St. Louis,MO,Scottrade Center,St. Louis,MO,First and second rounds,38.6254063,-90.190009,address,arena
+2014_139_1397_1273,2014,139,Round of 32,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_139_1417_1372,2014,139,Round of 32,san diego CA,San Diego,CA,Viejas Arena,San Diego,CA,First and second rounds,32.7738109,-117.0745404,address,arena
+2014_139_1438_1272,2014,139,Round of 32,raleigh NC,Raleigh,NC,PNC Arena,Raleigh,NC,First and second rounds,35.7803977,-78.6390989,address,arena
+2014_143_1112_1361,2014,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2014_143_1173_1390,2014,143,Sweet 16,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2014_143_1196_1417,2014,143,Sweet 16,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2014_143_1458_1124,2014,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2014_144_1163_1235,2014,144,Sweet 16,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2014_144_1246_1257,2014,144,Sweet 16,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2014_144_1276_1397,2014,144,Sweet 16,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2014_144_1277_1438,2014,144,Sweet 16,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2014_145_1196_1173,2014,145,Elite Eight,memphis TN,Memphis,TN,FedExForum,Memphis,TN,Regionals,35.1382327,-90.0507689,address,arena
+2014_145_1458_1112,2014,145,Elite Eight,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2014_146_1163_1277,2014,146,Elite Eight,new york NY,New York,NY,Madison Square Garden,New York,NY,Regionals,40.7505129,-73.9935159,address,arena
+2014_146_1246_1276,2014,146,Elite Eight,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2014_152_1163_1196,2014,152,Final Four,arlington TX,Arlington,TX,AT&T Stadium,Arlington,TX,Final Four,32.7478503,-97.0928337,address,arena
+2014_152_1246_1458,2014,152,Final Four,arlington TX,Arlington,TX,AT&T Stadium,Arlington,TX,Final Four,32.7478503,-97.0928337,address,arena
+2014_154_1163_1246,2014,154,Championship,arlington TX,Arlington,TX,AT&T Stadium,Arlington,TX,Final Four,32.7478503,-97.0928337,address,arena
+2013_134_1299_1251,2013,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_134_1388_1292,2013,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_135_1241_1254,2013,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_135_1247_1129,2013,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_136_1112_1125,2013,136,Round of 64,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_136_1139_1137,2013,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_136_1143_1424,2013,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_136_1161_1281,2013,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_136_1211_1380,2013,136,Round of 64,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_136_1217_1307,2013,136,Round of 64,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_136_1257_1299,2013,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_136_1266_1172,2013,136,Round of 64,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_136_1272_1388,2013,136,Round of 64,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_136_1276_1355,2013,136,Round of 64,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_136_1277_1434,2013,136,Round of 64,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_136_1332_1329,2013,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_136_1387_1308,2013,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_136_1393_1285,2013,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_136_1433_1103,2013,136,Round of 64,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_136_1455_1338,2013,136,Round of 64,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_137_1166_1153,2013,137,Round of 64,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_137_1181_1107,2013,137,Round of 64,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_137_1195_1207,2013,137,Round of 64,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_137_1196_1322,2013,137,Round of 64,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_137_1228_1160,2013,137,Round of 64,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_137_1231_1241,2013,137,Round of 64,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_137_1235_1323,2013,137,Round of 64,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_137_1242_1443,2013,137,Round of 64,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_137_1247_1243,2013,137,Round of 64,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_137_1274_1334,2013,137,Round of 64,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_137_1278_1417,2013,137,Round of 64,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_137_1279_1458,2013,137,Round of 64,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_137_1314_1437,2013,137,Round of 64,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_137_1326_1233,2013,137,Round of 64,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_137_1361_1328,2013,137,Round of 64,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_137_1396_1301,2013,137,Round of 64,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_138_1112_1217,2013,138,Round of 32,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_138_1257_1161,2013,138,Round of 32,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_138_1266_1139,2013,138,Round of 32,lexington KY,Lexington,KY,Rupp Arena,Lexington,KY,First and second rounds,38.0494124,-84.5023586,address,arena
+2013_138_1276_1433,2013,138,Round of 32,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_138_1277_1272,2013,138,Round of 32,auburn hills MI,Auburn Hills,MI,The Palace of Auburn Hills,Auburn Hills,MI,First and second rounds,42.6875323,-83.2341028,address,arena
+2013_138_1332_1387,2013,138,Round of 32,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_138_1393_1143,2013,138,Round of 32,san jose CA,San Jose,CA,HP Pavilion,San Jose,CA,First and second rounds,37.368035,-121.877669,address,arena
+2013_138_1455_1211,2013,138,Round of 32,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,First and second rounds,40.774154,-111.923032,address,arena
+2013_139_1181_1166,2013,139,Round of 32,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_139_1195_1361,2013,139,Round of 32,philadelphia PA,Philadelphia,PA,Wells Fargo Center,Philadelphia,PA,First and second rounds,39.9527237,-75.1635262,address,arena
+2013_139_1196_1278,2013,139,Round of 32,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_139_1231_1396,2013,139,Round of 32,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_139_1242_1314,2013,139,Round of 32,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_139_1247_1279,2013,139,Round of 32,kansas city MO,Kansas City,MO,Sprint Center,Kansas City,MO,First and second rounds,39.100105,-94.5781416,address,arena
+2013_139_1274_1228,2013,139,Round of 32,austin TX,Austin,TX,Frank Erwin Center,Austin,TX,First and second rounds,30.2769192,-97.7322018,address,arena
+2013_139_1326_1235,2013,139,Round of 32,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2013_143_1266_1274,2013,143,Sweet 16,washington DC,Washington,DC,Verizon Center,Washington,DC,Regionals,38.89761,-77.02081,address,arena
+2013_143_1326_1112,2013,143,Sweet 16,los angeles CA,Los Angeles,CA,Staples Center,Los Angeles,CA,Regionals,34.04333,-118.26694,address,arena
+2013_143_1393_1231,2013,143,Sweet 16,washington DC,Washington,DC,Verizon Center,Washington,DC,Regionals,38.89761,-77.02081,address,arena
+2013_143_1455_1247,2013,143,Sweet 16,los angeles CA,Los Angeles,CA,Staples Center,Los Angeles,CA,Regionals,34.04333,-118.26694,address,arena
+2013_144_1181_1277,2013,144,Sweet 16,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2013_144_1196_1195,2013,144,Sweet 16,arlington TX,Arlington,TX,Cowboys Stadium,Arlington,TX,Regionals,32.74772,-97.09279,address,arena
+2013_144_1257_1332,2013,144,Sweet 16,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2013_144_1276_1242,2013,144,Sweet 16,arlington TX,Arlington,TX,Cowboys Stadium,Arlington,TX,Regionals,32.74772,-97.09279,address,arena
+2013_145_1393_1266,2013,145,Elite Eight,washington DC,Washington,DC,Verizon Center,Washington,DC,Regionals,38.89761,-77.02081,address,arena
+2013_145_1455_1326,2013,145,Elite Eight,los angeles CA,Los Angeles,CA,Staples Center,Los Angeles,CA,Regionals,34.04333,-118.26694,address,arena
+2013_146_1257_1181,2013,146,Elite Eight,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Regionals,39.7590621,-86.1638376,address,arena
+2013_146_1276_1196,2013,146,Elite Eight,arlington TX,Arlington,TX,Cowboys Stadium,Arlington,TX,Regionals,32.74772,-97.09279,address,arena
+2013_152_1257_1455,2013,152,Final Four,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Final Four,33.75761,-84.40076,address,arena
+2013_152_1276_1393,2013,152,Final Four,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Final Four,33.75761,-84.40076,address,arena
+2013_154_1257_1276,2013,154,Championship,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Final Four,33.75761,-84.40076,address,arena
+2012_134_1140_1233,2012,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2012_134_1443_1290,2012,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2012_135_1378_1143,2012,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2012_135_1436_1249,2012,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2012_136_1124_1355,2012,136,Round of 64,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_136_1160_1424,2012,136,Round of 64,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_136_1211_1452,2012,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_136_1231_1308,2012,136,Round of 64,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_136_1235_1163,2012,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_136_1243_1379,2012,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_136_1246_1443,2012,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_136_1257_1172,2012,136,Round of 64,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_136_1266_1140,2012,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_136_1293_1161,2012,136,Round of 64,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_136_1307_1253,2012,136,Round of 64,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_136_1326_1259,2012,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_136_1393_1421,2012,136,Round of 64,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_136_1433_1455,2012,136,Round of 64,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_136_1435_1217,2012,136,Round of 64,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_136_1458_1285,2012,136,Round of 64,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_137_1153_1400,2012,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_137_1166_1104,2012,137,Round of 64,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_137_1196_1438,2012,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_137_1199_1382,2012,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_137_1207_1125,2012,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_137_1242_1178,2012,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_137_1250_1181,2012,137,Round of 64,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_137_1277_1254,2012,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_137_1301_1361,2012,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_137_1313_1281,2012,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_137_1314_1436,2012,137,Round of 64,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_137_1325_1276,2012,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_137_1345_1388,2012,137,Round of 64,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_137_1378_1396,2012,137,Round of 64,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_137_1387_1272,2012,137,Round of 64,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_137_1462_1323,2012,137,Round of 64,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_138_1124_1160,2012,138,Round of 32,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_138_1231_1433,2012,138,Round of 32,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_138_1246_1235,2012,138,Round of 32,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_138_1257_1307,2012,138,Round of 32,portland OR,Portland,OR,Rose Garden,Portland,OR,First and second rounds,45.519326,-122.705112,address,arena
+2012_138_1266_1293,2012,138,Round of 32,louisville KY,Louisville,KY,KFC Yum! Center,Louisville,KY,First and second rounds,38.2576964,-85.7538599,address,arena
+2012_138_1326_1211,2012,138,Round of 32,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_138_1393_1243,2012,138,Round of 32,pittsburgh PA,Pittsburgh,PA,Consol Energy Center,Pittsburgh,PA,First and second rounds,40.4406968,-80.0025666,address,arena
+2012_138_1458_1435,2012,138,Round of 32,albuquerque NM,Albuquerque,NM,"University Arena (""The Pit"")",Albuquerque,NM,First and second rounds,35.0841034,-106.650985,address,arena
+2012_139_1153_1199,2012,139,Round of 32,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_139_1196_1313,2012,139,Round of 32,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_139_1242_1345,2012,139,Round of 32,omaha NE,Omaha,NE,CenturyLink Center Omaha,Omaha,NE,First and second rounds,41.2587459,-95.9383758,address,arena
+2012_139_1277_1387,2012,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_139_1301_1207,2012,139,Round of 32,columbus OH,Columbus,OH,Nationwide Arena,Columbus,OH,First and second rounds,39.9691873,-83.00608,address,arena
+2012_139_1314_1166,2012,139,Round of 32,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_139_1325_1378,2012,139,Round of 32,nashville TN,Nashville,TN,Bridgestone Arena,Nashville,TN,First and second rounds,36.1589806,-86.7783819,address,arena
+2012_139_1462_1250,2012,139,Round of 32,greensboro NC,Greensboro,NC,Greensboro Coliseum,Greensboro,NC,First and second rounds,36.04377,-79.844682,address,arena
+2012_143_1196_1266,2012,143,Sweet 16,phoenix AZ,Phoenix,AZ,US Airways Center,Phoenix,AZ,Regionals,33.4484367,-112.074141,address,arena
+2012_143_1257_1277,2012,143,Sweet 16,phoenix AZ,Phoenix,AZ,US Airways Center,Phoenix,AZ,Regionals,33.4484367,-112.074141,address,arena
+2012_143_1326_1153,2012,143,Sweet 16,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2012_143_1393_1458,2012,143,Sweet 16,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2012_144_1124_1462,2012,144,Sweet 16,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Regionals,33.75761,-84.40076,address,arena
+2012_144_1242_1301,2012,144,Sweet 16,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2012_144_1246_1231,2012,144,Sweet 16,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Regionals,33.75761,-84.40076,address,arena
+2012_144_1314_1325,2012,144,Sweet 16,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2012_145_1257_1196,2012,145,Elite Eight,phoenix AZ,Phoenix,AZ,US Airways Center,Phoenix,AZ,Regionals,33.4484367,-112.074141,address,arena
+2012_145_1326_1393,2012,145,Elite Eight,boston MA,Boston,MA,TD Garden,Boston,MA,Regionals,42.3662986,-71.0621622,address,arena
+2012_146_1242_1314,2012,146,Elite Eight,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2012_146_1246_1124,2012,146,Elite Eight,atlanta GA,Atlanta,GA,Georgia Dome,Atlanta,GA,Regionals,33.75761,-84.40076,address,arena
+2012_152_1242_1326,2012,152,Final Four,new orleans LA,New Orleans,LA,Mercedes-Benz Superdome,New Orleans,LA,Final Four,29.95076,-90.08146,address,arena
+2012_152_1246_1257,2012,152,Final Four,new orleans LA,New Orleans,LA,Mercedes-Benz Superdome,New Orleans,LA,Final Four,29.95076,-90.08146,address,arena
+2012_154_1246_1242,2012,154,Championship,new orleans LA,New Orleans,LA,Mercedes-Benz Superdome,New Orleans,LA,Final Four,29.95076,-90.08146,address,arena
+2011_134_1155_1412,2011,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2011_134_1421_1114,2011,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2011_135_1427_1106,2011,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2011_135_1433_1425,2011,135,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2011_136_1139_1330,2011,136,Round of 64,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_136_1140_1459,2011,136,Round of 64,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_136_1153_1281,2011,136,Round of 64,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_136_1163_1137,2011,136,Round of 64,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_136_1196_1364,2011,136,Round of 64,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_136_1211_1385,2011,136,Round of 64,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_136_1243_1429,2011,136,Round of 64,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_136_1246_1343,2011,136,Round of 64,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_136_1287_1257,2011,136,Round of 64,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_136_1338_1421,2011,136,Round of 64,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_136_1350_1435,2011,136,Round of 64,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_136_1361_1294,2011,136,Round of 64,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_136_1396_1336,2011,136,Round of 64,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_136_1417_1277,2011,136,Round of 64,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_136_1452_1155,2011,136,Round of 64,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_136_1458_1125,2011,136,Round of 64,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_137_1112_1272,2011,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_137_1181_1214,2011,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_137_1199_1401,2011,137,Round of 64,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_137_1206_1437,2011,137,Round of 64,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_137_1228_1424,2011,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_137_1242_1131,2011,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_137_1266_1462,2011,137,Round of 64,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_137_1276_1397,2011,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_137_1314_1254,2011,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_137_1323_1103,2011,137,Round of 64,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_137_1326_1427,2011,137,Round of 64,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_137_1345_1389,2011,137,Round of 64,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_137_1393_1232,2011,137,Round of 64,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_137_1400_1324,2011,137,Round of 64,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_137_1433_1207,2011,137,Round of 64,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_137_1449_1208,2011,137,Round of 64,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_138_1139_1338,2011,138,Round of 32,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_138_1140_1211,2011,138,Round of 32,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_138_1163_1153,2011,138,Round of 32,washington DC,Washington,DC,Verizon Center,Washington,DC,First and second rounds,38.89761,-77.02081,address,arena
+2011_138_1196_1417,2011,138,Round of 32,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_138_1246_1452,2011,138,Round of 32,tampa FL,Tampa,FL,Tampa Bay Times Forum,Tampa,FL,First and second rounds,27.980486,-82.537891,address,arena
+2011_138_1350_1287,2011,138,Round of 32,denver CO,Denver,CO,Pepsi Center,Denver,CO,First and second rounds,39.74866,-105.00745,address,arena
+2011_138_1361_1396,2011,138,Round of 32,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_138_1458_1243,2011,138,Round of 32,tucson AZ,Tucson,AZ,McKale Center,Tucson,AZ,First and second rounds,32.2304278,-110.9459943,address,arena
+2011_139_1112_1400,2011,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_139_1181_1276,2011,139,Round of 32,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_139_1199_1323,2011,139,Round of 32,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_139_1242_1228,2011,139,Round of 32,tulsa OK,Tulsa,OK,BOK Center,Tulsa,OK,First and second rounds,36.1526653,-95.9963745,address,arena
+2011_139_1266_1393,2011,139,Round of 32,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_139_1314_1449,2011,139,Round of 32,charlotte NC,Charlotte,NC,Time Warner Cable Arena,Charlotte,NC,First and second rounds,35.2272086,-80.8430827,address,arena
+2011_139_1326_1206,2011,139,Round of 32,cleveland OH,Cleveland,OH,Quicken Loans Arena,Cleveland,OH,First and second rounds,41.49644,-81.6893,address,arena
+2011_139_1433_1345,2011,139,Round of 32,chicago IL,Chicago,IL,United Center,Chicago,IL,First and second rounds,41.8806831,-87.6741851,address,arena
+2011_143_1112_1181,2011,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2011_143_1139_1458,2011,143,Sweet 16,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,Regionals,29.9461665,-90.0784417,address,arena
+2011_143_1163_1361,2011,143,Sweet 16,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2011_143_1196_1140,2011,143,Sweet 16,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,Regionals,29.9461665,-90.0784417,address,arena
+2011_144_1242_1350,2011,144,Sweet 16,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Regionals,29.4168923,-98.4788949,address,arena
+2011_144_1246_1326,2011,144,Sweet 16,newark NJ,Newark,NJ,Prudential Center,Newark,NJ,Regionals,40.7334302,-74.1711482,address,arena
+2011_144_1314_1266,2011,144,Sweet 16,newark NJ,Newark,NJ,Prudential Center,Newark,NJ,Regionals,40.7334302,-74.1711482,address,arena
+2011_144_1433_1199,2011,144,Sweet 16,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Regionals,29.4168923,-98.4788949,address,arena
+2011_145_1139_1196,2011,145,Elite Eight,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,Regionals,29.9461665,-90.0784417,address,arena
+2011_145_1163_1112,2011,145,Elite Eight,anaheim CA,Anaheim,CA,Honda Center,Anaheim,CA,Regionals,33.8078316,-117.876534,address,arena
+2011_146_1246_1314,2011,146,Elite Eight,newark NJ,Newark,NJ,Prudential Center,Newark,NJ,Regionals,40.7334302,-74.1711482,address,arena
+2011_146_1433_1242,2011,146,Elite Eight,san antonio TX,San Antonio,TX,Alamodome,San Antonio,TX,Regionals,29.4168923,-98.4788949,address,arena
+2011_152_1139_1433,2011,152,Final Four,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Final Four,29.68551,-95.41133,address,arena
+2011_152_1163_1246,2011,152,Final Four,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Final Four,29.68551,-95.41133,address,arena
+2011_154_1163_1139,2011,154,Championship,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Final Four,29.68551,-95.41133,address,arena
+2010_134_1115_1457,2010,134,First Four,dayton OH,Dayton,OH,University of Dayton Arena,Dayton,OH,First Four,39.7355245,-84.1998363,address,arena
+2010_136_1124_1358,2010,136,Round of 64,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_136_1139_1431,2010,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_136_1140_1196,2010,136,Round of 64,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_136_1242_1250,2010,136,Round of 64,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_136_1243_1317,2010,136,Round of 64,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_136_1246_1190,2010,136,Round of 64,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_136_1293_1435,2010,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_136_1307_1285,2010,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_136_1320_1424,2010,136,Round of 64,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_136_1325_1207,2010,136,Round of 64,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_136_1330_1323,2010,136,Round of 64,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_136_1388_1350,2010,136,Round of 64,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_136_1397_1361,2010,136,Round of 64,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_136_1437_1352,2010,136,Round of 64,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_136_1448_1400,2010,136,Round of 64,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_136_1449_1266,2010,136,Round of 64,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_137_1143_1257,2010,137,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_137_1165_1396,2010,137,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_137_1181_1115,2010,137,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_137_1210_1329,2010,137,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_137_1211_1199,2010,137,Round of 64,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_137_1268_1222,2010,137,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_137_1277_1308,2010,137,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_137_1281_1155,2010,137,Round of 64,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_137_1326_1364,2010,137,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_137_1338_1324,2010,137,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_137_1345_1373,2010,137,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_137_1393_1436,2010,137,Round of 64,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_137_1401_1429,2010,137,Round of 64,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_137_1452_1288,2010,137,Round of 64,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_137_1458_1459,2010,137,Round of 64,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_137_1462_1278,2010,137,Round of 64,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_138_1124_1330,2010,138,Round of 32,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_138_1139_1293,2010,138,Round of 32,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_138_1243_1140,2010,138,Round of 32,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_138_1246_1448,2010,138,Round of 32,new orleans LA,New Orleans,LA,New Orleans Arena,New Orleans,LA,First and second rounds,29.9461665,-90.0784417,address,arena
+2010_138_1320_1242,2010,138,Round of 32,oklahoma city OK,Oklahoma City,OK,Ford Center,Oklahoma City,OK,First and second rounds,35.46278,-97.51458,address,arena
+2010_138_1388_1437,2010,138,Round of 32,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_138_1397_1325,2010,138,Round of 32,providence RI,Providence,RI,Dunkin' Donuts Center,Providence,RI,First and second rounds,41.8239891,-71.4128343,address,arena
+2010_138_1449_1307,2010,138,Round of 32,san jose CA,San Jose,CA,HP Pavilion at San Jose,San Jose,CA,First and second rounds,37.3361663,-121.890591,address,arena
+2010_139_1165_1458,2010,139,Round of 32,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_139_1181_1143,2010,139,Round of 32,jacksonville FL,Jacksonville,FL,Jacksonville Veterans Memorial Arena,Jacksonville,FL,First and second rounds,30.32556,-81.64472,address,arena
+2010_139_1277_1268,2010,139,Round of 32,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_139_1326_1210,2010,139,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_139_1345_1401,2010,139,Round of 32,spokane WA,Spokane,WA,Spokane Veterans Memorial Arena,Spokane,WA,First and second rounds,47.6571934,-117.42351,address,arena
+2010_139_1393_1211,2010,139,Round of 32,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_139_1452_1281,2010,139,Round of 32,buffalo NY,Buffalo,NY,HSBC Arena,Buffalo,NY,First and second rounds,42.9889409,-78.6975124,address,arena
+2010_139_1462_1338,2010,139,Round of 32,milwaukee WI,Milwaukee,WI,Bradley Center,Milwaukee,WI,First and second rounds,43.0392485,-87.9134008,address,arena
+2010_143_1139_1393,2010,143,Sweet 16,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,Regionals,40.774154,-111.923032,address,arena
+2010_143_1243_1462,2010,143,Sweet 16,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,Regionals,40.774154,-111.923032,address,arena
+2010_143_1246_1165,2010,143,Sweet 16,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2010_143_1452_1449,2010,143,Sweet 16,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2010_144_1124_1388,2010,144,Sweet 16,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Regionals,29.68551,-95.41133,address,arena
+2010_144_1181_1345,2010,144,Sweet 16,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Regionals,29.68551,-95.41133,address,arena
+2010_144_1277_1320,2010,144,Sweet 16,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2010_144_1397_1326,2010,144,Sweet 16,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2010_145_1139_1243,2010,145,Elite Eight,salt lake city UT,Salt Lake City,UT,EnergySolutions Arena,Salt Lake City,UT,Regionals,40.774154,-111.923032,address,arena
+2010_145_1452_1246,2010,145,Elite Eight,syracuse NY,Syracuse,NY,Carrier Dome,Syracuse,NY,Regionals,43.03611,-76.13639,address,arena
+2010_146_1181_1124,2010,146,Elite Eight,houston TX,Houston,TX,Reliant Stadium,Houston,TX,Regionals,29.68551,-95.41133,address,arena
+2010_146_1277_1397,2010,146,Elite Eight,st. louis MO,St. Louis,MO,Edward Jones Dome,St. Louis,MO,Regionals,38.63283,-90.18844,address,arena
+2010_152_1139_1277,2010,152,Final Four,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena
+2010_152_1181_1452,2010,152,Final Four,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena
+2010_154_1181_1139,2010,154,Championship,indianapolis IN,Indianapolis,IN,Lucas Oil Stadium,Indianapolis,IN,Final Four,39.7590621,-86.1638376,address,arena

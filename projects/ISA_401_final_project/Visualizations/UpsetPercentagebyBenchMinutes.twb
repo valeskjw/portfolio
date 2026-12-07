@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='bench_depth_upset_summary' inline='true' name='federated.1f4l7961cenhja1b5k16m0qywb75' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='bench_depth_upset_summary' name='textscan.049vsit1f95k0y1gykv970kfey2y'>
+            <connection class='textscan' directory='C:/Users/nbb17/OneDrive/Documents/GitHub/ISA_401_final_project/data' filename='bench_depth_upset_summary.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.049vsit1f95k0y1gykv970kfey2y' name='bench_depth_upset_summary.csv' table='[bench_depth_upset_summary#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='bench_group' ordinal='0' />
+            <column datatype='real' name='average_bench_share' ordinal='1' />
+            <column datatype='real' name='upset_rate' ordinal='2' />
+            <column datatype='integer' name='number_of_games' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[bench_depth_upset_summary.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bench_group</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bench_group]</local-name>
+            <parent-name>[bench_depth_upset_summary.csv]</parent-name>
+            <remote-alias>bench_group</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>average_bench_share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[average_bench_share]</local-name>
+            <parent-name>[bench_depth_upset_summary.csv]</parent-name>
+            <remote-alias>average_bench_share</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>upset_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[upset_rate]</local-name>
+            <parent-name>[bench_depth_upset_summary.csv]</parent-name>
+            <remote-alias>upset_rate</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>number_of_games</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[number_of_games]</local-name>
+            <parent-name>[bench_depth_upset_summary.csv]</parent-name>
+            <remote-alias>number_of_games</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='bench_depth_upset_summary.csv' datatype='table' name='[__tableau_internal_object_id__].[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]' role='measure' type='quantitative' />
+      <column caption='Average Bench Share' datatype='real' name='[average_bench_share]' role='measure' type='quantitative' />
+      <column caption='Bench Group' datatype='integer' name='[bench_group]' role='measure' type='quantitative' />
+      <column caption='Number Of Games' datatype='integer' name='[number_of_games]' role='measure' type='quantitative' />
+      <column caption='Upset Rate' datatype='real' name='[upset_rate]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/nbb17/AppData/Local/Temp/TableauTemp/#TableauTemp_1mlxduv0xcsx0n13xslhm1tuf76c.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/04/2026 08:12:13 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>bench_group</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[bench_group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>bench_group</remote-alias>
+              <ordinal>0</ordinal>
+              <family>bench_depth_upset_summary.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>average_bench_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[average_bench_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>average_bench_share</remote-alias>
+              <ordinal>1</ordinal>
+              <family>bench_depth_upset_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>upset_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[upset_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>upset_rate</remote-alias>
+              <ordinal>2</ordinal>
+              <family>bench_depth_upset_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>number_of_games</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[number_of_games]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>number_of_games</remote-alias>
+              <ordinal>3</ordinal>
+              <family>bench_depth_upset_summary.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='bench_depth_upset_summary.csv' id='bench_depth_upset_summary.csv_087F6283918C4E5F886D8E713C711B88'>
+            <properties context=''>
+              <relation connection='textscan.049vsit1f95k0y1gykv970kfey2y' name='bench_depth_upset_summary.csv' table='[bench_depth_upset_summary#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='bench_group' ordinal='0' />
+                  <column datatype='real' name='average_bench_share' ordinal='1' />
+                  <column datatype='real' name='upset_rate' ordinal='2' />
+                  <column datatype='integer' name='number_of_games' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Upset Percentage by Team Depth'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='bench_depth_upset_summary' name='federated.1f4l7961cenhja1b5k16m0qywb75' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1f4l7961cenhja1b5k16m0qywb75'>
+            <column caption='Average Bench Share' datatype='real' name='[average_bench_share]' role='measure' type='quantitative' />
+            <column-instance column='[average_bench_share]' derivation='Avg' name='[avg:average_bench_share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[upset_rate]' derivation='Avg' name='[avg:upset_rate:qk]' pivot='key' type='quantitative' />
+            <column caption='Bench Group' datatype='integer' name='[bench_group]' role='measure' type='quantitative' />
+            <column-instance column='[bench_group]' derivation='None' name='[none:bench_group:qk]' pivot='key' type='quantitative' />
+            <column caption='Upset Rate' datatype='real' name='[upset_rate]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1f4l7961cenhja1b5k16m0qywb75].[avg:upset_rate:qk]' scope='rows' value='Upset Rate' />
+            <format attr='title' class='0' field='[federated.1f4l7961cenhja1b5k16m0qywb75].[avg:average_bench_share:qk]' scope='cols' value='Average Bench Minutes Share' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1f4l7961cenhja1b5k16m0qywb75].[avg:upset_rate:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <lod column='[federated.1f4l7961cenhja1b5k16m0qywb75].[none:bench_group:qk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1f4l7961cenhja1b5k16m0qywb75].[avg:upset_rate:qk]</rows>
+        <cols>[federated.1f4l7961cenhja1b5k16m0qywb75].[avg:average_bench_share:qk]</cols>
+      </table>
+      <simple-id uuid='{B0265335-6116-4D22-B6CE-C0371DC83EA7}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' maximized='true' name='Upset Percentage by Team Depth'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1f4l7961cenhja1b5k16m0qywb75].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{478218D2-F469-4015-8426-FB126D53356C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Upset Percentage by Team Depth' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

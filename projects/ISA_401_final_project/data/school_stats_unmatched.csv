@@ -1,0 +1,40 @@
+TeamID,KaggleName,ScorecardName,City,State,MatchMethod,CampusDiffMiles
+1276,Michigan,Michigan State University,East Lansing,MI,fuzzy name + state,49.373380973618445
+1345,Purdue,Purdue University-Main Campus,West Lafayette,IN,fuzzy name + state,0.6428562107697328
+1385,St John's,NA,NA,NA,unmatched,NA
+1397,Tennessee,The University of Tennessee-Knoxville,Knoxville,TN,fuzzy name + state,0.283023086889138
+1401,Texas A&M,Texas A&M University-College Station,College Station,TX,fuzzy name + state,1.074313744759378
+1161,Colorado St,Colorado State University-Fort Collins,Fort Collins,CO,fuzzy name + state,0.37704019624265306
+1307,New Mexico,University of New Mexico-Main Campus,Albuquerque,NM,fuzzy name + state,0.19105611164137132
+1301,NC State,North Carolina State University at Raleigh,Raleigh,NC,fuzzy name + state,0.9165944944479505
+1338,Pittsburgh,University of Pittsburgh-Pittsburgh Campus,Pittsburgh,PA,fuzzy name + state,0.48440557409459184
+1113,Arizona St,Arizona State University Campus Immersion,Tempe,AZ,fuzzy name + state,0.2582569446755248
+1281,Missouri,University of Missouri-Columbia,Columbia,MO,fuzzy name + state,0.6163479598960832
+1336,Penn St,Pennsylvania State University-Main Campus,University Park,PA,fuzzy name + state,1.2115650936826141
+1460,Wright St,Wright State University-Main Campus,Dayton,OH,fuzzy name + state,0.4958503467224444
+1308,New Mexico St,New Mexico State University-Main Campus,Las Cruces,NM,fuzzy name + state,0.7806603207145882
+1326,Ohio St,Ohio State University-Main Campus,Columbus,OH,fuzzy name + state,1.1903304493670308
+1329,Oklahoma St,Oklahoma State University-Main Campus,Stillwater,OK,fuzzy name + state,1.2202803696975528
+1261,LSU,Louisiana State University and Agricultural & Mechanical College,Baton Rouge,LA,fuzzy name + state,0.7198097802166994
+1325,Ohio,Ohio State University-Main Campus,Columbus,OH,fuzzy name + state,67.09085898631389
+1328,Oklahoma,University of Oklahoma-Norman Campus,Norman,OK,fuzzy name + state,0.9310331376571235
+1295,N Dakota St,University of North Dakota,Grand Forks,ND,fuzzy name + state,71.77211031339475
+1278,Minnesota,University of Minnesota-Twin Cities,Minneapolis,MN,fuzzy name + state,2.8922111888285538
+1438,Virginia,Virginia Polytechnic Institute and State University,Blacksburg,VA,fuzzy name + state,119.0455914503954
+1449,Washington,University of Washington-Seattle Campus,Seattle,WA,fuzzy name + state,0.23137186685602776
+1382,St Bonaventure,St Bonaventure University,Saint Bonaventure,NY,fuzzy name + state,0.19940066575261947
+1153,Cincinnati,University of Cincinnati-Main Campus,Cincinnati,OH,fuzzy name + state,0.3384537654714445
+1376,South Carolina,University of South Carolina-Columbia,Columbia,SC,fuzzy name + state,0.26976406715503776
+1218,Hawaii,University of Hawaii at Manoa,Honolulu,HI,fuzzy name + state,0.028684235439166105
+1386,St Joseph's PA,Saint Joseph's University - Philadelphia,Philadelphia,PA,fuzzy name + state,0.22122383215657396
+1210,Georgia Tech,University of Georgia,Athens,GA,fuzzy name + state,60.09585709348835
+1322,Northwestern LA,Northwestern State University of Louisiana,Natchitoches,LA,fuzzy name + state,0.24020638783842646
+1245,Kent,Kent State University at Kent,Kent,OH,fuzzy name + state,0.22113424600693601
+1275,Miami OH,Miami University-Oxford,Oxford,OH,fuzzy name + state,NA
+1283,Missouri St,Missouri State University-Springfield,Springfield,MO,fuzzy name + state,NA
+1408,Tulane,Tulane University of Louisiana,New Orleans,LA,fuzzy name + state,NA
+1380,Southern Univ,NA,NA,NA,unmatched,NA
+1309,New Orleans,NA,NA,NA,unmatched,NA
+1103,Akron,University of Akron Main Campus,Akron,OH,fuzzy name + state,0.019623428602207376
+1105,Alabama A&M,The University of Alabama,Tuscaloosa,AL,fuzzy name + state,NA
+1237,IUPUI,NA,NA,NA,unmatched,NA

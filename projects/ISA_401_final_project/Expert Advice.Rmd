@@ -1,0 +1,414 @@
+---
+title: "What the experts say matters (2016-2025)"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+Counts how often March Madness prediction articles from 2016 to 2025 (there was
+no 2020 tournament) mention the things experts say decide games. The keyword
+groups are built to line up with the stats in this project, so each group names
+the column that can confirm or contradict it. It fetches each article with
+`rvest`, saves the text, and counts keyword groups. This file is independent: it
+reads `data/expert_articles.csv` (columns `Season`, `URL`) and writes its own
+CSVs.
+
+| Output | Contents |
+|---|---|
+| `data/expert_articles.csv` | The article URLs, one row each, with the tournament `Season`. **Edit this file** to add or remove articles |
+| `data/expert_article_text.csv` | Fetched text per article, with HTTP status, title, publish date and word count (cached) |
+| `data/expert_keyword_counts.csv` | One row per article x keyword group |
+| `data/expert_keyword_summary.csv` | One row per keyword group, with the stat in your data that would test it |
+| `data/expert_top_phrases.csv` | Most common two- and three-word phrases (exploratory) |
+
+Be considerate when scraping: the code waits between requests and only fetches
+each URL once. Check each site's terms before sharing the raw text; keep it
+local and share only the counts.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+dir.create("data", showWarnings = FALSE)
+library(tidyverse)
+library(rvest)
+library(httr2)
+```
+
+```{r settings}
+library(tidyverse)   # safe to repeat; keeps this chunk working after an R restart
+
+# An article counts if it was published between Jan 1 and Apr 30 of its Season.
+# Articles with no readable date are kept but flagged, so check them by hand.
+window_start_md    <- "01-01"
+window_end_md      <- "04-30"
+min_words          <- 300        # shorter pages are usually paywalls or failed loads
+request_pause_secs <- 2
+browser_agent      <- "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+articles_file <- "data/expert_articles.csv"
+text_file     <- "data/expert_article_text.csv"
+counts_file   <- "data/expert_keyword_counts.csv"
+summary_file  <- "data/expert_keyword_summary.csv"
+phrases_file  <- "data/expert_top_phrases.csv"
+
+refresh_text  <- FALSE   # TRUE = fetch every article again
+```
+
+# The article list
+
+About 11 prediction pieces per tournament (upset picks, Cinderella guides,
+expert brackets, "what it takes to win" analysis, round previews) from CBS
+Sports, Sports Illustrated, Bleacher Report, Fox Sports and The Ringer. The CSV
+is the source of truth, so add your own URLs there.
+
+```{r article_list}
+if (!file.exists(articles_file)) stop("Missing ", articles_file, " (columns: Season, URL).")
+
+articles <- read_csv(articles_file, show_col_types = FALSE)
+if (!all(c("Season", "URL") %in% names(articles))) {
+  stop(articles_file, " needs the columns Season and URL (the older version only had a URL list).")
+}
+
+articles <- articles |>
+  distinct(URL, .keep_all = TRUE) |>
+  mutate(
+    Domain = str_match(URL, "^https?://(?:www\\.|amp\\.)?([^/]+)")[, 2],
+    Outlet = case_when(
+      str_detect(Domain, "cbssports")         ~ "CBS Sports",
+      str_detect(Domain, "espn")              ~ "ESPN",
+      str_detect(Domain, "foxsports|foxnews") ~ "Fox Sports",
+      str_detect(Domain, "si\\.com")          ~ "Sports Illustrated",
+      str_detect(Domain, "theringer")         ~ "The Ringer",
+      str_detect(Domain, "bleacherreport")    ~ "Bleacher Report",
+      TRUE                                    ~ Domain
+    )
+  )
+cat(nrow(articles), "article URLs\n")
+count(articles, Season)
+count(articles, Outlet, sort = TRUE)
+```
+
+# Fetch the article text
+
+Each page is fetched once and cached. Pages that fail, or return fewer than
+`min_words` words (paywalls, pages that need JavaScript), are kept in the file
+with their status so you can see what failed, and are retried on the next run.
+About 100 articles at a 2-second pause takes roughly 10 minutes the first time.
+
+```{r fetch_articles}
+text_cols <- c("URL", "HttpStatus", "Title", "Published", "Words", "Text")
+
+read_text_cache <- function() {
+  if (refresh_text || !file.exists(text_file) || file.size(text_file) < 50) {
+    return(tibble(URL = character(), HttpStatus = integer(), Title = character(),
+                  Published = as.Date(character()), Words = integer(), Text = character()))
+  }
+  read_csv(text_file, show_col_types = FALSE,
+           col_types = cols(Published = col_date(), .default = col_guess()))
+}
+
+fetch_article <- function(url) {
+  empty <- tibble(URL = url, HttpStatus = NA_integer_, Title = NA_character_,
+                  Published = as.Date(NA), Words = 0L, Text = NA_character_)
+
+  resp <- tryCatch(
+    httr2::request(url) |>
+      httr2::req_user_agent(browser_agent) |>
+      httr2::req_timeout(30) |>
+      httr2::req_error(is_error = \(r) FALSE) |>
+      httr2::req_perform(),
+    error = function(e) NULL
+  )
+  if (is.null(resp)) return(empty)
+  empty$HttpStatus <- httr2::resp_status(resp)
+  if (empty$HttpStatus != 200) return(empty)
+
+  page <- tryCatch(rvest::read_html(httr2::resp_body_string(resp)), error = function(e) NULL)
+  if (is.null(page)) return(empty)
+
+  title <- page |> rvest::html_element("meta[property='og:title']") |> rvest::html_attr("content")
+  if (is.na(title)) title <- page |> rvest::html_element("h1") |> rvest::html_text2()
+
+  published <- page |> rvest::html_element("meta[property='article:published_time']") |> rvest::html_attr("content")
+  if (is.na(published)) {
+    ld <- page |> rvest::html_elements("script[type='application/ld+json']") |> rvest::html_text2()
+    published <- str_match(paste(ld, collapse = " "), '"datePublished"\\s*:\\s*"([^"]+)"')[, 2]
+  }
+
+  paras <- page |> rvest::html_elements("article p") |> rvest::html_text2()
+  if (length(paras) < 5) paras <- page |> rvest::html_elements("p") |> rvest::html_text2()
+  paras <- paras[nchar(paras) >= 40]
+  text <- paste(paras, collapse = "\n")
+
+  empty |> mutate(Title = title,
+                  Published = suppressWarnings(as.Date(substr(published, 1, 10))),
+                  Words = str_count(text, "\\S+"),
+                  Text = text)
+}
+
+cache <- read_text_cache()
+good  <- cache |> filter(HttpStatus == 200, Words >= min_words) |> pull(URL)
+todo  <- setdiff(articles$URL, good)
+
+if (length(todo) > 0) {
+  message("Fetching ", length(todo), " article(s)")
+  for (u in todo) {
+    new <- fetch_article(u)
+    cache <- bind_rows(filter(cache, URL != u), new)
+    write_csv(cache, text_file)
+    message(sprintf("  %-4s %5s words  %s", new$HttpStatus, new$Words, str_trunc(u, 90)))
+    Sys.sleep(request_pause_secs)
+  }
+}
+
+article_text <- articles |>
+  left_join(cache, by = "URL") |>
+  mutate(
+    InWindow = is.na(Published) |
+      (Published >= as.Date(paste0(Season, "-", window_start_md)) &
+       Published <= as.Date(paste0(Season, "-", window_end_md))),
+    DateFlag = if_else(is.na(Published), "no date found", "ok"),
+    Usable   = coalesce(HttpStatus == 200 & Words >= min_words & InWindow, FALSE)
+  )
+
+article_text |>
+  group_by(Season) |>
+  summarise(listed = n(), usable = sum(Usable), .groups = "drop")
+
+article_text |>
+  group_by(Outlet) |>
+  summarise(listed = n(), usable = sum(Usable), words = sum(if_else(Usable, Words, 0L)), .groups = "drop") |>
+  arrange(desc(usable))
+
+cat("\nUsable articles:", sum(article_text$Usable), "of", nrow(article_text), "\n")
+article_text |> filter(!Usable) |> select(Season, Outlet, HttpStatus, Words, Published, URL) |> print(n = 60)
+```
+
+# Keyword groups
+
+Each group is one regular expression (case-insensitive). The groups are written
+to mirror the stats in this project, so every group with a `stat_to_test` can be
+checked against winning vs. losing underdogs. A few groups overlap on purpose (a
+sentence about "forcing turnovers" counts for `forcing_turnovers` and
+`scoring_defense`). `stat_to_test` is the column in your data that could confirm
+or contradict what the experts say.
+
+| Where the stat lives | Columns |
+|---|---|
+| `regular_stats.csv` | `WinPct`, `PPG`, `PAPG`, `AvgMargin` |
+| `detailed_stats.csv` | `FG_Pct`, `ThreeP_Pct`, `FT_Pct`, `RPG`, `ORPG`, `DRPG`, `APG`, `TurnoversPerGame`, `StealsPerGame`, `BlocksPerGame`, `FoulsPerGame`, four factors (`FF_*`) |
+| `team_ratings.csv` | `barthag`, `adj_o`, `adj_d`, `adj_t`, `wab`, strength-of-schedule columns |
+| `form_schedule_stats.csv` | `Last10WinPct`, `SOS`, `RPI` |
+| `travel_stats.csv` | `StraightLineMiles` |
+| `coach_stats.csv` | `YearsAtSchool` |
+| `school_stats.csv` | `UndergradEnrollment`, `IsPublic`, `AcceptanceRate`, `GraduationRate150` |
+| `player_stats_team.csv` | `Top2Avg`, `StarBPM`, `StarUsage`, `MaxUsage`, `Top5MinShare`, `BenchMinShare`, `RotationSize` |
+| `tournament_player_availability.csv` | `MissingPlayers`, `MissingMinutes` |
+
+```{r keyword_dictionary}
+keywords <- tribble(
+  ~concept, ~pattern, ~stat_to_test,
+
+  # ---- shooting (detailed_stats.csv) ----
+  "three_point_shooting",
+    "\\b(?:three[- ]?point(?:ers?)?|3[- ]?point(?:ers?)?|3[- ]?pt|threes|from (?:three|deep|beyond the arc)|beyond the arc|long[- ]range|perimeter shooting|3-pointers?)\\b",
+    "ThreeP_Pct (detailed_stats.csv)",
+  "shooting_efficiency",
+    "\\b(?:field[- ]goal (?:percentage|shooting)|shooting (?:percentage|efficiency)|efficient (?:shooting|scor\\w+)|effective field[- ]goal|eFG|shot[- ]making|shooting (?:slump|touch)|cold shooting|shoots? (?:the ball )?well|knock down shots)\\b",
+    "FG_Pct, FF_eFG_Pct (detailed_stats.csv)",
+  "free_throws",
+    "\\b(?:free[- ]throws?|foul shooting|at the line|to the line)\\b",
+    "FT_Pct, FF_FT_Rate (detailed_stats.csv)",
+
+  # ---- defense, takeaways and turnovers ----
+    "PAPG (regular_stats.csv), adj_d (team_ratings.csv), FF_Opp_eFG_Pct (detailed_stats.csv)",
+  "forcing_turnovers",
+    "\\b(?:forc(?:e|es|ed|ing) turnovers?|steals?|takeaways?|turnover margin|pressure defen[sc]e|(?:full|three[- ]quarter|half)[- ]court press|press(?:ing)? defen[sc]e|havoc|ball[- ]hawk\\w*|active hands|create(?:s|d)? turnovers?)\\b",
+    "StealsPerGame, FF_Opp_TOV_Pct (detailed_stats.csv)",
+  "ball_security",
+    "\\b(?:turnovers?|ball security|take care of the ball|protect(?:s|ing)? the ball|careless|sloppy|giveaways?|turnover[- ]prone|assist[- ]to[- ]turnover)\\b",
+    "TurnoversPerGame, FF_TOV_Pct (detailed_stats.csv)",
+  "rim_protection_blocks",
+    "\\b(?:blocks?|blocked shots?|shot[- ]block\\w*|rim protect\\w*|rim presence|shot[- ]alter\\w*)\\b",
+    "BlocksPerGame (detailed_stats.csv)",
+  "fouls_foul_trouble",
+    "\\b(?:fouls?|foul trouble|foul(?:ed|ing) out|free[- ]throw rate|gets? to the line|draw(?:s|ing)? fouls?)\\b",
+    "FoulsPerGame, FF_FT_Rate, FF_Opp_FT_Rate (detailed_stats.csv)",
+
+  # ---- rebounding, passing, pace ----
+  "rebounding",
+    "\\b(?:rebound(?:s|ing|ers?)?|boards|on the glass|offensive glass|second[- ]chance|crash(?:es|ing)? the (?:boards|glass))\\b",
+    "ORPG, DRPG, RPG, FF_ORB_Pct, FF_Opp_ORB_Pct (detailed_stats.csv)",
+  "ball_movement_assists",
+    "\\b(?:assists?|ball movement|passing|passers?|unselfish|shar(?:e|es|ed|ing) the ball|playmak\\w+)\\b",
+    "APG (detailed_stats.csv)",
+  "pace_tempo",
+    "\\b(?:pace|tempo|up[- ]tempo|possessions|transition (?:offense|game|points)|slow(?:ed)? (?:the )?game down|fast[- ]break)\\b",
+    "adj_t (team_ratings.csv, 2008-2023)",
+
+  # ---- record, margin, momentum, schedule, ratings ----
+  "scoring_margin_dominance",
+    "\\b(?:margin of victory|scoring margin|point differential|blowouts?|dominant|dominat\\w+|average margin|routed|won by (?:double[- ]digits|an average))\\b",
+    "AvgMargin (regular_stats.csv)",
+  "record_win_pct",
+    "\\b(?:overall record|regular[- ]season record|win percentage|\\d{2}-\\d{1,2} record|record of \\d+|\\d+ (?:wins|victories)|won \\d+ games|undefeated|unbeaten)\\b",
+    "WinPct, Wins, Losses (regular_stats.csv)",
+  "hot_momentum",
+    "\\b(?:red[- ]hot|playing hot|getting hot|heat(?:ed|ing) up|hot streak|hot hand|momentum|on a roll|win(?:ning)? streak|won \\d+ (?:straight|in a row)|peaking|hottest team|(?:are|is|been|were|was|looks?|looking|stay(?:s|ed)?|remain(?:s|ed)?) (?:\\w+ )?hot)\\b",
+    "Last10WinPct (form_schedule_stats.csv)",
+  "schedule_strength",
+    "\\b(?:strength of schedule|SOS|Quad ?1|Quadrant 1|quality wins|resume|RPI|wins above bubble|WAB|non[- ]?conference schedule|(?:tough|brutal|difficult|weak) schedule)\\b",
+    "SOS, RPI (form_schedule_stats.csv); wab, ov_elite_sos, nc_elite_sos (team_ratings.csv)",
+  "efficiency_metrics",
+    "\\b(?:KenPom|Torvik|BartTorvik|efficiency|adjusted (?:offensive|defensive)|net rating|NET rankings?|analytics|metrics|advanced stats|Sagarin|BPI)\\b",
+    "barthag, adj_o, adj_d (team_ratings.csv)",
+  "seed_bracket_position",
+    "\\b(?:seeds?|seeded|seeding|chalk|No\\. ?\\d{1,2}s?|\\d{1,2}[- ]seeds?|\\d{1,2}[- ]vs\\.? ?\\d{1,2}|\\d{1,2}[- ]over[- ]\\d{1,2}|\\d{1,2}-\\d{1,2} (?:upset|matchup|game))\\b",
+    "SeedDifference, WSeed, LSeed (tournament_games.csv)",
+
+  # ---- place and school ----
+  "travel_home_court",
+    "\\b(?:travel(?:s|ed|ing)?|road (?:game|team|trip)|closer to home|home[- ]court|home crowd|pro[- ]\\w+ crowd|fan ?base|short trip|playing in (?:its|their) (?:home )?state|regional site|quasi[- ]home)\\b",
+    "StraightLineMiles (travel_stats.csv)",
+
+  # ---- people ----
+  "coaching",
+    "\\b(?:coach(?:es|ing)?|head coach|bench boss|first[- ]year coach|veteran coach|longtime coach|Hall of Fame coach)\\b",
+    "YearsAtSchool (coach_stats.csv)",
+  "star_power",
+    "\\b(?:star power|NBA (?:draft )?(?:talent|prospects?|lottery)|lottery picks?|future pros?|first[- ]round picks?|superstar|player of the year|All[- ]Americans?|best player|top player|alpha)\\b",
+    "Top2Avg, StarBPM (player_stats_team.csv)",
+  "usage_go_to_scorer",
+    "\\b(?:usage|go[- ]to (?:guy|player|scorer|option)|ball[- ]dominant|takes? (?:the )?(?:big|last) shots?|(?:one|two)[- ]man (?:show|team)|hero[- ]ball|carries? the (?:offense|team)|volume scorer|shot creator)\\b",
+    "StarUsage, MaxUsage (player_stats_team.csv)",
+  "depth",
+    "\\b(?:depth|bench|rotation|deep team|deep roster|eight[- ]man|nine[- ]man|fresh legs)\\b",
+    "Top5MinShare, BenchMinShare, RotationSize (player_stats_team.csv)",
+  "injuries",
+    "\\b(?:injur(?:y|ies|ed)|out for the season|health|banged[- ]up|ankle|knee|questionable|suspended|suspension|sidelined|ruled out)\\b",
+    "MissingPlayers, MissingMinutes (tournament_player_availability.csv)",
+  "experience",
+    "\\b(?:experience[d]?|veterans?|upperclassmen|seniors?|battle[- ]tested|tournament[- ]tested|transfers?|portal)\\b",
+    "not in data (roster age or class not sourced)",
+
+  # ---- topic marker ----
+  "upsets_underdogs",
+    "\\b(?:upsets?|Cinderella|sleeper|underdogs?|bracket[- ]busters?|double[- ]digit seeds?)\\b",
+    "topic marker only (IsUpset, SeedDifference)"
+)
+```
+
+```{r count_keywords}
+usable <- article_text |> filter(Usable)
+if (nrow(usable) == 0) stop("No usable articles. See the table above for what failed.")
+
+keyword_counts <- usable |>
+  select(URL, Season, Outlet, Title, Words, Text) |>
+  crossing(keywords |> select(concept, pattern)) |>
+  mutate(Mentions = str_count(Text, paste0("(?i)", pattern))) |>
+  select(URL, Season, Outlet, Title, Words, concept, Mentions)
+
+write_csv(keyword_counts, counts_file)
+
+keyword_summary <- keyword_counts |>
+  group_by(concept) |>
+  summarise(
+    articles            = n(),
+    articles_mentioning = sum(Mentions > 0),
+    share_of_articles   = articles_mentioning / articles,
+    total_mentions      = sum(Mentions),
+    mentions_per_10k_words = total_mentions / sum(Words) * 10000,
+    outlets_mentioning  = n_distinct(Outlet[Mentions > 0]),
+    seasons_mentioning  = n_distinct(Season[Mentions > 0]),
+    .groups = "drop"
+  ) |>
+  left_join(select(keywords, concept, stat_to_test), by = "concept") |>
+  arrange(desc(share_of_articles), desc(mentions_per_10k_words))
+
+write_csv(keyword_summary, summary_file)
+print(keyword_summary, n = Inf)
+```
+
+```{r keyword_by_season}
+# Share of each season's usable articles that mention each group
+keyword_counts |>
+  group_by(Season, concept) |>
+  summarise(share = mean(Mentions > 0), .groups = "drop") |>
+  pivot_wider(names_from = Season, values_from = share) |>
+  mutate(across(where(is.numeric), \(x) round(x, 2)))
+```
+
+```{r keyword_by_outlet}
+# Share of each outlet's articles that mention each group (outlets with 3+ usable articles)
+big_outlets <- usable |> count(Outlet) |> filter(n >= 3) |> pull(Outlet)
+
+keyword_counts |>
+  filter(Outlet %in% big_outlets) |>
+  group_by(Outlet, concept) |>
+  summarise(share = mean(Mentions > 0), .groups = "drop") |>
+  pivot_wider(names_from = Outlet, values_from = share) |>
+  mutate(across(where(is.numeric), \(x) round(x, 2)))
+```
+
+```{r keyword_plot}
+keyword_summary |>
+  mutate(concept = fct_reorder(concept, share_of_articles)) |>
+  ggplot(aes(share_of_articles, concept)) +
+  geom_col(fill = "#2b6cb0") +
+  scale_x_continuous(labels = scales::percent) +
+  labs(title = "March Madness prediction articles, 2016-2025: what experts talk about",
+       x = "Share of articles mentioning the topic", y = NULL) +
+  theme_minimal()
+```
+
+# Common phrases (exploratory)
+
+The keyword groups above are chosen by hand. This lets the articles speak:
+the most common two- and three-word phrases, ranked by how many different
+articles use them (so one long article cannot dominate). Team names and common
+filler words are removed.
+
+```{r top_phrases}
+stop_words <- c("a","an","the","and","or","but","of","to","in","on","at","for","with","by","from","as",
+  "is","are","was","were","be","been","being","it","its","this","that","these","those","they","their",
+  "them","he","his","him","she","her","we","our","you","your","i","not","no","so","if","than","then",
+  "there","here","who","whom","which","what","when","where","how","why","can","could","will","would",
+  "should","may","might","must","has","have","had","do","does","did","just","also","more","most",
+  "other","some","any","all","each","both","very","into","out","up","down","over","under","about",
+  "after","before","while","through","against","between","only","even","still","too","much","many",
+  "one","two","three","four","said","says","get","gets","got","like","way","back","off","now","last","first")
+
+team_words <- if (file.exists("data/teams.csv")) {
+  read_csv("data/teams.csv", show_col_types = FALSE)$TeamName |>
+    str_to_lower() |> str_split("[^a-z]+") |> unlist() |> unique()
+} else character()
+team_words <- setdiff(team_words, stop_words)
+
+tokenize <- function(text) {
+  text |> str_to_lower() |> str_replace_all("[^a-z' ]", " ") |> str_squish() |> str_split(" ") |> unlist()
+}
+
+phrases <- usable |>
+  mutate(words = map(Text, tokenize)) |>
+  select(URL, Outlet, words) |>
+  mutate(grams = map(words, \(w) {
+    keep <- !(w %in% stop_words) & !(w %in% team_words) & nchar(w) > 2
+    # only join words that were next to each other in the original text
+    bi  <- paste(head(w, -1), tail(w, -1))
+    bi_ok <- head(keep, -1) & tail(keep, -1)
+    tri <- paste(head(w, -2), w[-c(1, length(w))], tail(w, -2))
+    tri_ok <- head(keep, -2) & keep[-c(1, length(w))] & tail(keep, -2)
+    unique(c(bi[bi_ok], tri[tri_ok]))
+  })) |>
+  select(URL, grams) |>
+  unnest(grams)
+
+top_phrases <- phrases |>
+  count(grams, name = "articles") |>
+  filter(articles >= 3) |>
+  arrange(desc(articles))
+
+write_csv(top_phrases, phrases_file)
+print(head(top_phrases, 40), n = 40)
+```

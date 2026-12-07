@@ -1,0 +1,174 @@
+---
+title: "Late-season form and strength of schedule"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+For every team and season: record in the **last 10 games before the
+tournament**, and **strength of schedule over the whole pre-tournament season**.
+Both come from Kaggle's game-by-game regular season results. This file reads
+`data/tournament_games.csv` (from `01 Basketball Stats.Rmd`) only to learn when
+each season's tournament starts. It saves its own CSV.
+
+| Output | Contents |
+|---|---|
+| `data/kaggle/MRegularSeasonCompactResults.csv` | Every regular season and conference tournament game (downloaded once) |
+| `data/form_schedule_stats.csv` | **One row per Season x TeamID** (all Division I teams) |
+
+Join key: `Season` + `TeamID`.
+
+| Column | Meaning |
+|---|---|
+| `Games`, `Wins`, `WinPct` | Full pre-tournament record |
+| `Last10Games`, `Last10Wins`, `Last10WinPct` | Record in the final 10 games before the tournament |
+| `Last10OppWinPct` | Average win percentage of the opponents in those 10 games |
+| `OWP` | Opponents' win percentage, averaged over every game (each opponent's record excludes the game against this team) |
+| `OOWP` | Opponents' opponents' win percentage |
+| `SOS` | Strength of schedule = (2 x OWP + OOWP) / 3, the NCAA's RPI definition |
+| `SOSRank` | Rank of `SOS` within the season (1 = toughest schedule) |
+| `RPI` | 0.25 x WinPct + 0.5 x OWP + 0.25 x OOWP (no home/away weighting) |
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+dir.create("data", showWarnings = FALSE)
+library(tidyverse)
+```
+
+```{r settings}
+library(tidyverse)   # safe to repeat; keeps this chunk working after an R restart
+
+games_file       <- "data/tournament_games.csv"
+form_file        <- "data/form_schedule_stats.csv"
+kaggle_mirror    <- "https://media.githubusercontent.com/media/KernelMcgregor/2026MMMLM/refs/heads/main/Data/"
+last_n_games     <- 10
+
+# Kaggle's regular season file includes conference tournament games.
+# TRUE  = they count toward the "last 10" (the most recent games before the bracket)
+# FALSE = the last 10 are taken from the regular season only
+# Strength of schedule always uses every game before the tournament.
+include_conference_tournament <- TRUE
+
+refresh_form <- FALSE   # TRUE = rebuild even if form_schedule_stats.csv exists
+```
+
+```{r load_inputs}
+if (!file.exists(games_file)) stop("Missing ", games_file, ". Run '01 Basketball Stats.Rmd' first.")
+tournament_games <- read_csv(games_file, show_col_types = FALSE)
+
+get_mirror_file <- function(name) {
+  local <- file.path("data/kaggle", name)
+  if (!file.exists(local)) {
+    dir.create("data/kaggle", showWarnings = FALSE, recursive = TRUE)
+    download.file(paste0(kaggle_mirror, name), local, mode = "wb", quiet = TRUE)
+  }
+  read_csv(local, show_col_types = FALSE)
+}
+```
+
+```{r build_form}
+form_cols <- c("Season", "TeamID", "Games", "Wins", "WinPct", "Last10Games", "Last10Wins",
+               "Last10WinPct", "Last10OppWinPct", "OWP", "OOWP", "SOS", "SOSRank", "RPI")
+
+form <- NULL
+if (!refresh_form && file.exists(form_file) && file.size(form_file) > 200) {
+  saved <- read_csv(form_file, show_col_types = FALSE)
+  if (all(form_cols %in% names(saved))) form <- saved
+}
+
+if (is.null(form)) {
+
+  results <- get_mirror_file("MRegularSeasonCompactResults.csv")
+
+  # Games before each season's first tournament day (the First Four counts as
+  # the start). Seasons with no tournament, such as 2020, drop out here.
+  tourney_start <- tournament_games |>
+    group_by(Season) |>
+    summarise(TourneyStartDay = min(DayNum), .groups = "drop")
+
+  games <- results |>
+    inner_join(tourney_start, by = "Season") |>
+    filter(DayNum < TourneyStartDay)
+
+  # Flag conference tournament games so they can be left out of the last 10.
+  conf_games <- get_mirror_file("MConferenceTourneyGames.csv") |>
+    distinct(Season, DayNum, WTeamID, LTeamID) |>
+    mutate(IsConf = TRUE)
+
+  games <- games |>
+    left_join(conf_games, by = c("Season", "DayNum", "WTeamID", "LTeamID")) |>
+    mutate(IsConf = coalesce(IsConf, FALSE))
+
+  # One row per team per game.
+  team_games <- bind_rows(
+    games |> transmute(Season, DayNum, TeamID = WTeamID, OppID = LTeamID, Win = 1L, IsConf),
+    games |> transmute(Season, DayNum, TeamID = LTeamID, OppID = WTeamID, Win = 0L, IsConf)
+  )
+
+  records <- team_games |>
+    group_by(Season, TeamID) |>
+    summarise(Games = n(), Wins = sum(Win), .groups = "drop") |>
+    mutate(WinPct = Wins / Games)
+
+  # The opponent's win percentage, leaving out the game against this team.
+  team_games <- team_games |>
+    left_join(transmute(records, Season, OppID = TeamID, OppGames = Games, OppWins = Wins),
+              by = c("Season", "OppID")) |>
+    mutate(OppWinPct = if_else(OppGames > 1, (OppWins - (1L - Win)) / (OppGames - 1), NA_real_))
+
+  owp <- team_games |>
+    group_by(Season, TeamID) |>
+    summarise(OWP = mean(OppWinPct, na.rm = TRUE), .groups = "drop")
+
+  # Opponents' opponents: the average OWP of each team's opponents.
+  oowp <- team_games |>
+    left_join(transmute(owp, Season, OppID = TeamID, OppOWP = OWP), by = c("Season", "OppID")) |>
+    group_by(Season, TeamID) |>
+    summarise(OOWP = mean(OppOWP, na.rm = TRUE), .groups = "drop")
+
+  last_games <- team_games |>
+    filter(include_conference_tournament | !IsConf) |>
+    group_by(Season, TeamID) |>
+    arrange(desc(DayNum), .by_group = TRUE) |>
+    slice_head(n = last_n_games) |>
+    summarise(Last10Games = n(), Last10Wins = sum(Win),
+              Last10OppWinPct = mean(OppWinPct, na.rm = TRUE), .groups = "drop")
+
+  form <- records |>
+    left_join(owp, by = c("Season", "TeamID")) |>
+    left_join(oowp, by = c("Season", "TeamID")) |>
+    left_join(last_games, by = c("Season", "TeamID")) |>
+    mutate(Last10WinPct = Last10Wins / Last10Games,
+           SOS = (2 * OWP + OOWP) / 3,
+           RPI = 0.25 * WinPct + 0.5 * OWP + 0.25 * OOWP) |>
+    group_by(Season) |>
+    mutate(SOSRank = min_rank(desc(SOS))) |>
+    ungroup() |>
+    select(all_of(form_cols))
+
+  write_csv(form, form_file)
+}
+```
+
+```{r key_checks}
+check <- function(label, n) cat(sprintf("%-58s %s\n", label, if (n == 0) "OK" else paste("PROBLEM:", n)))
+
+tourney_teams <- bind_rows(select(tournament_games, Season, TeamID = WTeamID),
+                           select(tournament_games, Season, TeamID = LTeamID)) |> distinct()
+
+check("duplicate Season + TeamID",                  sum(duplicated(form[c("Season", "TeamID")])))
+check("tournament team-seasons missing from file",   nrow(anti_join(tourney_teams, form, by = c("Season", "TeamID"))))
+check("teams with fewer than 10 last-N games",       sum(form$Last10Games < last_n_games, na.rm = TRUE))
+check("missing SOS",                                 sum(is.na(form$SOS)))
+
+cat("\nrows:", nrow(form), "| seasons:", min(form$Season), "-", max(form$Season), "\n")
+form |> summarise(across(c(WinPct, Last10WinPct, OWP, OOWP, SOS, RPI), list(mean = mean, sd = sd)))
+
+# A quick look at the toughest schedules among tournament teams
+form |>
+  semi_join(tourney_teams, by = c("Season", "TeamID")) |>
+  slice_max(SOS, n = 8) |>
+  select(Season, TeamID, WinPct, Last10WinPct, SOS, SOSRank)
+```

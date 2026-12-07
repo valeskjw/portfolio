@@ -1,0 +1,292 @@
+---
+title: "Travel Distance Correlation"
+author: "Nick Begany"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Average Travel Distance
+(Not useful, only uses upset data)
+
+```{r}
+ library(tidyverse)
+library(lubridate)
+library(janitor)
+
+# Import datasets
+upset_games <- read_csv("data/upset_games.csv") %>%
+  clean_names()
+
+teams <- read_csv("data/teams.csv") %>%
+  clean_names()
+
+travel_stats <- read_csv("data/travel_stats.csv") %>%
+  clean_names()
+
+# Combine travel data into one row per game
+game_travel <- travel_stats %>%
+  pivot_wider(
+    id_cols = c(game_id, season, day_num, round, venue, city, state),
+    names_from = result,
+    values_from = c(team_id, straight_line_miles)
+  ) %>%
+
+  # Identify which games resulted in an upset
+  left_join(
+    upset_games %>%
+      distinct(game_id) %>%
+      mutate(is_upset = TRUE),
+    by = "game_id"
+  ) %>%
+
+  mutate(
+    is_upset = replace_na(is_upset, FALSE),
+    avg_travel_distance = 
+      (straight_line_miles_W + straight_line_miles_L) / 2,
+    travel_distance_difference = 
+      straight_line_miles_W - straight_line_miles_L
+  )
+
+# Add team names
+game_travel <- game_travel %>%
+  left_join(
+    teams %>% select(team_id, team_name),
+    by = c("team_id_W" = "team_id")
+  ) %>%
+  rename(winning_team = team_name) %>%
+  left_join(
+    teams %>% select(team_id, team_name),
+    by = c("team_id_L" = "team_id")
+  ) %>%
+  rename(losing_team = team_name)
+
+glimpse(game_travel)
+```
+
+```{r}
+travel_summary <- game_travel %>%
+  group_by(is_upset) %>%
+  summarise(
+    total_games = n(),
+    avg_distance = mean(avg_travel_distance, na.rm = TRUE),
+    median_distance = median(avg_travel_distance, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+travel_summary
+```
+
+```{r}
+ggplot(game_travel, aes(x = is_upset,
+                        y = avg_travel_distance,
+                        fill = is_upset)) +
+  geom_boxplot() +
+  labs(
+    title = "Travel Distance and NCAA Tournament Upsets",
+    x = "Upset",
+    y = "Average Travel Distance (Miles)"
+  ) +
+  theme_minimal() +
+  scale_fill_manual(
+    values = c("FALSE" = "steelblue", "TRUE" = "tomato"),
+    labels = c("No Upset", "Upset")
+  )
+```
+
+```{r}
+cor.test(
+  as.numeric(game_travel$is_upset),
+  game_travel$avg_travel_distance
+)
+```
+
+```{r}
+model <- glm(
+  is_upset ~ avg_travel_distance,
+  data = game_travel,
+  family = "binomial"
+)
+
+summary(model)
+```
+
+
+## Travel Distance Between Winner and Loser
+(Not useful, only uses upset data)
+
+```{r}
+game_travel %>%
+  group_by(is_upset) %>%
+  summarise(
+    avg_distance_difference = mean(travel_distance_difference),
+    .groups = "drop"
+  )
+```
+
+
+## Upsets When Favorite Travels Further
+(Not useful, only uses upset data)
+
+```{r}
+travel_wide <- travel_stats %>%
+  clean_names() %>%
+  pivot_wider(
+    id_cols = c(game_id, season, day_num),
+    names_from = result,
+    values_from = straight_line_miles,
+    names_prefix = "miles_"
+  )
+
+glimpse(travel_wide)
+```
+
+```{r}
+upset_travel <- upset_games %>%
+  clean_names() %>%
+  inner_join(
+    travel_wide,
+    by = c("game_id", "season", "day_num")
+  )
+```
+
+```{r}
+upset_travel <- upset_travel %>%
+  mutate(
+    favorite_miles = miles_L,
+    underdog_miles = miles_W,
+    travel_difference = favorite_miles - underdog_miles
+  )
+```
+
+```{r}
+upset_travel %>%
+  summarise(
+    total_upsets = n(),
+    favorite_traveled_farther = sum(travel_difference > 0),
+    underdog_traveled_farther = sum(travel_difference < 0),
+    average_travel_difference = mean(travel_difference, na.rm = TRUE)
+  )
+```
+
+```{r}
+ggplot(upset_travel, aes(x = travel_difference)) +
+  geom_histogram(bins = 30, fill = "steelblue", color = "white") +
+  geom_vline(xintercept = 0, linetype = "dashed") +
+  labs(
+    title = "Travel Distance Difference in NCAA Upsets",
+    x = "Favorite Miles - Underdog Miles",
+    y = "Number of Upsets"
+  ) +
+  theme_minimal()
+```
+
+
+## Using All Game Data
+
+```{r}
+# Load packages
+library(tidyverse)
+library(lubridate)
+library(janitor)
+
+# 1. Import datasets
+tournament_games <- read_csv("data/tournament_games.csv") %>%
+  clean_names()
+
+travel_stats <- read_csv("data/travel_stats.csv") %>%
+  clean_names()
+
+# 2. Create winner and loser travel distance columns
+travel_wide <- travel_stats %>%
+  select(game_id, season, day_num, result, straight_line_miles) %>%
+  pivot_wider(
+    names_from = result,
+    values_from = straight_line_miles,
+    names_prefix = "miles_"
+  ) %>%
+  rename_with(tolower)
+```
+
+```{r}
+# 3. Join tournament games with travel distances
+game_analysis <- tournament_games %>%
+  inner_join(
+    travel_wide,
+    by = c("game_id", "season", "day_num")
+  )
+
+# 4. Identify favorites and underdogs
+game_analysis <- game_analysis %>%
+  filter(w_seed != l_seed) %>%
+  mutate(
+    favorite_miles = if_else(
+      w_seed < l_seed,
+      miles_w,
+      miles_l
+    ),
+    underdog_miles = if_else(
+      w_seed > l_seed,
+      miles_w,
+      miles_l
+    ),
+
+    # Positive means the favorite traveled farther
+    travel_difference = favorite_miles - underdog_miles,
+
+    # Identify all upsets based on seed
+    seed_upset = w_seed > l_seed
+  )
+
+# 5. Compare travel distances between upset and non-upset games
+travel_summary <- game_analysis %>%
+  group_by(seed_upset) %>%
+  summarise(
+    total_games = n(),
+    avg_favorite_miles = mean(favorite_miles, na.rm = TRUE),
+    avg_underdog_miles = mean(underdog_miles, na.rm = TRUE),
+    avg_travel_difference = mean(travel_difference, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+travel_summary
+```
+
+```{r}
+# 6. Visualize travel distance differences
+ggplot(game_analysis, aes(x = travel_difference,
+                          fill = seed_upset)) +
+  geom_histogram(bins = 30, color = "white") +
+  geom_vline(xintercept = 0, linetype = "dashed") +
+  labs(
+    title = "Travel Distance and NCAA Tournament Upsets",
+    x = "Favorite Travel Distance - Underdog Travel Distance (Miles)",
+    y = "Number of Games",
+    fill = "Upset"
+  ) +
+  theme_minimal()
+```
+
+```{r}
+# 7. Logistic regression
+travel_model <- glm(
+  seed_upset ~ travel_difference,
+  data = game_analysis,
+  family = "binomial"
+)
+
+summary(travel_model)
+```
+
+```{r}
+# 8. Calculate correlation
+cor.test(
+  as.numeric(game_analysis$seed_upset),
+  game_analysis$travel_difference
+)
+```
+
+

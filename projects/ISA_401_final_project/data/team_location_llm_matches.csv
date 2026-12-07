@@ -1,0 +1,60 @@
+kaggle_team,school_id,confidence,note
+St Francis PA,NA,high,No Saint Francis school appears in the candidate list.
+Mt St Mary's,141,high,Matches Mount St. Mary's.
+American Univ,5,high,Matches American University.
+McNeese St,128,high,Matches McNeese State.
+NE Omaha,282,high,"Matches Omaha, the University of Nebraska Omaha."
+UNC Wilmington,292,high,Matches UNCW.
+Connecticut,248,high,Matches UConn.
+Mississippi,277,high,Matches Ole Miss.
+St Mary's CA,186,high,Matches Saint Mary's College of California.
+Grambling,86,high,Matches Grambling State.
+S Dakota St,197,high,Matches South Dakota State.
+St Peter's,187,high,Matches Saint Peter's.
+Col Charleston,45,high,Matches College of Charleston.
+WKU,352,high,Matches Western Kentucky.
+FL Atlantic,72,high,Matches Florida Atlantic.
+TAM C. Christi,216,high,Matches Texas A&M–Corpus Christi.
+SE Missouri St,198,high,Matches Southeast Missouri State.
+F Dickinson,70,high,Matches Fairleigh Dickinson.
+TX Southern,218,high,Matches Texas Southern.
+N Kentucky,155,high,Matches Northern Kentucky.
+Kent,107,high,Matches Kent State.
+Miami FL,274,high,Matches the University of Miami in Florida.
+Kennesaw,106,high,Matches Kennesaw State.
+Jacksonville St,102,high,Matches Jacksonville State.
+CS Fullerton,31,high,Matches Cal State Fullerton.
+Hartford,NA,high,No Hartford school appears in the candidate list.
+Abilene Chr,1,high,Matches Abilene Christian.
+E Washington,65,high,Matches Eastern Washington.
+Prairie View,168,high,Matches Prairie View A&M.
+N Dakota St,151,high,Matches North Dakota State.
+NC Central,149,high,Matches North Carolina Central.
+St Louis,185,high,Matches Saint Louis.
+LIU Brooklyn,116,high,Matches LIU.
+SF Austin,206,high,Matches Stephen F. Austin.
+New Orleans,119,medium,Matches LSU New Orleans; the candidate uses the institution's full name.
+ETSU,66,high,Matches East Tennessee State.
+MTSU,133,high,Matches Middle Tennessee.
+Southern Univ,200,high,Matches Southern University.
+Ark Little Rock,235,high,Matches Little Rock.
+CS Bakersfield,29,high,Matches Bakersfield.
+St Joseph's PA,184,high,"Matches Saint Joseph's University in Philadelphia, PA."
+WI Green Bay,333,high,Matches University of Wisconsin–Green Bay.
+SUNY Albany,228,high,Matches University at Albany.
+Coastal Car,43,high,Matches Coastal Carolina University.
+W Michigan,353,high,Matches Western Michigan University.
+WI Milwaukee,335,high,Matches University of Wisconsin–Milwaukee.
+E Kentucky,63,high,Matches Eastern Kentucky University.
+G Washington,80,high,Matches George Washington University.
+Massachusetts,271,high,Matches University of Massachusetts Amherst.
+NC A&T,148,high,Matches North Carolina A&T State University.
+Northwestern LA,156,high,Matches Northwestern State University in Louisiana.
+MS Valley St,135,high,Matches Mississippi Valley State University.
+Loyola MD,123,high,Matches Loyola University Maryland.
+Detroit,252,high,Matches University of Detroit Mercy.
+UT San Antonio,326,high,Matches University of Texas at San Antonio.
+N Colorado,294,high,Matches University of Northern Colorado.
+Boston Univ,19,high,Matches Boston University.
+Ark Pine Bluff,236,high,Matches University of Arkansas–Pine Bluff.
+Sam Houston St,188,high,Matches Sam Houston State University.

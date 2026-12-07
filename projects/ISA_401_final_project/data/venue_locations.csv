@@ -1,0 +1,171 @@
+Season,round_group,venue,city,state,address,fallback_address,lat,lng,GeocodePrecision
+2025,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2025,First and second rounds,Amica Mutual Pavilion,Providence,RI,"Amica Mutual Pavilion, Providence, RI","Providence, RI",41.8236194,-71.4180896,address
+2025,First and second rounds,Rupp Arena,Lexington,KY,"Rupp Arena, Lexington, KY","Lexington, KY",38.0494124,-84.5023586,address
+2025,First and second rounds,Intrust Bank Arena,Wichita,KS,"Intrust Bank Arena, Wichita, KS","Wichita, KS",37.6833852,-97.3319986,address
+2025,First and second rounds,Ball Arena,Denver,CO,"Ball Arena, Denver, CO","Denver, CO",39.7486838,-105.007544,address
+2025,First and second rounds,Rocket Arena,Cleveland,OH,"Rocket Arena, Cleveland, OH","Cleveland, OH",41.4966862,-81.6885754,address
+2025,First and second rounds,Fiserv Forum,Milwaukee,,"Fiserv Forum, Milwaukee, ","Milwaukee, ",43.0450096,-87.9174871,address
+2025,Final Four,Alamodome,San Antonio,TX,"Alamodome, San Antonio, TX","San Antonio, TX",29.4168923,-98.4788949,address
+2024,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2024,First and second rounds,Spectrum Center,Charlotte,NC,"Spectrum Center, Charlotte, NC","Charlotte, NC",35.225098,-80.8391541,address
+2024,First and second rounds,CHI Health Center,Omaha,NE,"CHI Health Center, Omaha, NE","Omaha, NE",41.2636669,-95.9279385,address
+2024,First and second rounds,PPG Paints Arena,Pittsburgh,PA,"PPG Paints Arena, Pittsburgh, PA","Pittsburgh, PA",40.4395912,-79.9895408,address
+2024,First and second rounds,Delta Center,Salt Lake City,UT,"Delta Center, Salt Lake City, UT","Salt Lake City, UT",40.7683274,-111.9010551,address
+2024,First and second rounds,Barclays Center,Brooklyn,NY,"Barclays Center, Brooklyn, NY","Brooklyn, NY",40.6825106,-73.9752519,address
+2024,Regionals,,Boston,,", Boston, ","Boston, ",42.3588336,-71.0578303,address
+2024,Regionals,,Dallas,,", Dallas, ","Dallas, ",32.7762719,-96.7968559,address
+2024,Regionals,,Detroit,,", Detroit, ","Detroit, ",42.3315509,-83.046640300000007,address
+2024,Regionals,,Los Angeles,,", Los Angeles, ","Los Angeles, ",34.0536909,-118.242766,address
+2024,Final Four,State Farm Stadium,Glendale,AZ,"State Farm Stadium, Glendale, AZ","Glendale, AZ",33.5277957,-112.2626719,address
+2023,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2023,First and second rounds,Amway Center,Orlando,FL,"Amway Center, Orlando, FL","Orlando, FL",28.5392739,-81.3840071,address
+2023,First and second rounds,Legacy Arena,Birmingham,AL,"Legacy Arena, Birmingham, AL","Birmingham, AL",33.5237958,-86.8128958,address
+2023,First and second rounds,Wells Fargo Arena,Des Moines,IA,"Wells Fargo Arena, Des Moines, IA","Des Moines, IA",41.5845122,-93.6251203,address
+2023,First and second rounds,Golden 1 Center,Sacramento,CA,"Golden 1 Center, Sacramento, CA","Sacramento, CA",38.5801405,-121.4995008,address
+2023,First and second rounds,MVP Arena,Albany,NY,"MVP Arena, Albany, NY","Albany, NY",42.6486276,-73.754719,address
+2023,Regionals,,New York,,", New York, ","New York, ",43.1561681,-75.8449946,address
+2023,Regionals,,Las Vegas,,", Las Vegas, ","Las Vegas, ",36.1674263,-115.1484131,address
+2023,Regionals,,Louisville,,", Louisville, ","Louisville, ",38.2542376,-85.759407,address
+2023,Regionals,,Kansas City,,", Kansas City, ","Kansas City, ",39.100105,-94.5781416,address
+2023,Final Four,NRG Stadium,Houston,TX,"NRG Stadium, Houston, TX","Houston, TX",29.6848581,-95.4108015,address
+2022,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2022,First and second rounds,Dickies Arena,Fort Worth,TX,"Dickies Arena, Fort Worth, TX","Fort Worth, TX",32.7410656,-97.3684832,address
+2022,First and second rounds,Gainbridge Fieldhouse,Indianapolis,IN,"Gainbridge Fieldhouse, Indianapolis, IN","Indianapolis, IN",39.7639331,-86.1555024,address
+2022,First and second rounds,KeyBank Center,Buffalo,NY,"KeyBank Center, Buffalo, NY","Buffalo, NY",42.8751467,-78.8766359,address
+2022,First and second rounds,Moda Center,Portland,OR,"Moda Center, Portland, OR","Portland, OR",45.5315787,-122.6668337,address
+2022,First and second rounds,Bon Secours Wellness Arena,Greenville,SC,"Bon Secours Wellness Arena, Greenville, SC","Greenville, SC",34.852706,-82.3915606,address
+2022,First and second rounds,Fiserv Forum,Milwaukee,WI,"Fiserv Forum, Milwaukee, WI","Milwaukee, WI",43.0450096,-87.9174871,address
+2022,First and second rounds,PPG Paints Arena,Pittsburgh,PA,"PPG Paints Arena, Pittsburgh, PA","Pittsburgh, PA",40.4395912,-79.9895408,address
+2022,First and second rounds,Viejas Arena,San Diego,CA,"Viejas Arena, San Diego, CA","San Diego, CA",32.7738109,-117.0745404,address
+2022,Regionals,Chase Center,San Francisco,CA,"Chase Center, San Francisco, CA","San Francisco, CA",37.7679001,-122.3874223,address
+2022,Regionals,AT&T Center,San Antonio,TX,"AT&T Center, San Antonio, TX","San Antonio, TX",29.4246002,-98.4951405,address
+2022,Regionals,Wells Fargo Center,Philadelphia,PA,"Wells Fargo Center, Philadelphia, PA","Philadelphia, PA",39.9527237,-75.1635262,address
+2022,Regionals,United Center,Chicago,IL,"United Center, Chicago, IL","Chicago, IL",41.8806831,-87.6741851,address
+2022,Final Four,Caesars Superdome,New Orleans,LA,"Caesars Superdome, New Orleans, LA","New Orleans, LA",29.9510489,-90.0823076,address
+2019,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2019,First and second rounds,XL Center,Hartford,CT,"XL Center, Hartford, CT","Hartford, CT",41.7661621,-72.6732726,address
+2019,First and second rounds,Wells Fargo Arena,Des Moines,IA,"Wells Fargo Arena, Des Moines, IA","Des Moines, IA",41.5845122,-93.6251203,address
+2019,First and second rounds,VyStar Veterans Memorial Arena,Jacksonville,FL,"VyStar Veterans Memorial Arena, Jacksonville, FL","Jacksonville, FL",30.3257439,-81.6449811,address
+2019,First and second rounds,Vivint Smart Home Arena,Salt Lake City,UT,"Vivint Smart Home Arena, Salt Lake City, UT","Salt Lake City, UT",40.74208,-111.859934,address
+2019,First and second rounds,Colonial Life Arena,Columbia,SC,"Colonial Life Arena, Columbia, SC","Columbia, SC",33.9947839,-81.0373546,address
+2019,First and second rounds,Nationwide Arena,Columbus,OH,"Nationwide Arena, Columbus, OH","Columbus, OH",39.9691873,-83.00608,address
+2019,First and second rounds,BOK Center,Tulsa,OK,"BOK Center, Tulsa, OK","Tulsa, OK",36.1526653,-95.9963745,address
+2019,First and second rounds,SAP Center,San Jose,CA,"SAP Center, San Jose, CA","San Jose, CA",37.3328604,-121.9012247,address
+2019,Regionals,Honda Center,Anaheim,CA,"Honda Center, Anaheim, CA","Anaheim, CA",33.8078316,-117.876534,address
+2019,Regionals,KFC Yum! Center,Louisville,KY,"KFC Yum! Center, Louisville, KY","Louisville, KY",38.2576964,-85.7538599,address
+2019,Regionals,Capital One Arena,Washington,DC,"Capital One Arena, Washington, DC","Washington, DC",38.8981883,-77.0209378,address
+2019,Regionals,Sprint Center,Kansas City,MO,"Sprint Center, Kansas City, MO","Kansas City, MO",39.100105,-94.5781416,address
+2019,Final Four,U.S. Bank Stadium,Minneapolis,MN,"U.S. Bank Stadium, Minneapolis, MN","Minneapolis, MN",44.9751097,-93.2593387,address
+2018,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2018,First and second rounds,PPG Paints Arena,Pittsburgh,PA,"PPG Paints Arena, Pittsburgh, PA","Pittsburgh, PA",40.4395912,-79.9895408,address
+2018,First and second rounds,Intrust Bank Arena,Wichita,KS,"Intrust Bank Arena, Wichita, KS","Wichita, KS",37.6833852,-97.3319986,address
+2018,First and second rounds,American Airlines Center,Dallas,TX,"American Airlines Center, Dallas, TX","Dallas, TX",32.7904894,-96.810283,address
+2018,First and second rounds,ExtraMile Arena,Boise,ID,"ExtraMile Arena, Boise, ID","Boise, ID",43.6035694,-116.1989476,address
+2018,First and second rounds,Spectrum Center,Charlotte,NC,"Spectrum Center, Charlotte, NC","Charlotte, NC",35.225098,-80.8391541,address
+2018,First and second rounds,Little Caesars Arena,Detroit,MI,"Little Caesars Arena, Detroit, MI","Detroit, MI",42.3409774,-83.0549545,address
+2018,First and second rounds,Bridgestone Arena,Nashville,TN,"Bridgestone Arena, Nashville, TN","Nashville, TN",36.1589806,-86.7783819,address
+2018,First and second rounds,Viejas Arena,San Diego,CA,"Viejas Arena, San Diego, CA","San Diego, CA",32.7738109,-117.0745404,address
+2018,Regionals,Crypto.com Arena,Los Angeles,CA,"Crypto.com Arena, Los Angeles, CA","Los Angeles, CA",34.0429979,-118.2671352,address
+2018,Regionals,State Farm Arena,Atlanta,GA,"State Farm Arena, Atlanta, GA","Atlanta, GA",33.7573698,-84.3963848,address
+2018,Regionals,TD Garden,Boston,MA,"TD Garden, Boston, MA","Boston, MA",42.3662986,-71.0621622,address
+2018,Regionals,CHI Health Center Omaha,Omaha,NE,"CHI Health Center Omaha, Omaha, NE","Omaha, NE",41.2636669,-95.9279385,address
+2018,Final Four,Alamodome,San Antonio,TX,"Alamodome, San Antonio, TX","San Antonio, TX",29.4168923,-98.4788949,address
+2017,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2017,First and second rounds,Amway Center,Orlando,FL,"Amway Center, Orlando, FL","Orlando, FL",28.5392739,-81.3840071,address
+2017,First and second rounds,Bradley Center,Milwaukee,WI,"Bradley Center, Milwaukee, WI","Milwaukee, WI",43.0392485,-87.9134008,address
+2017,First and second rounds,KeyBank Center,Buffalo,NY,"KeyBank Center, Buffalo, NY","Buffalo, NY",42.8751467,-78.8766359,address
+2017,First and second rounds,Vivint Arena,Salt Lake City,,"Vivint Arena, Salt Lake City, ","Salt Lake City, ",40.774154,-111.923032,address
+2017,First and second rounds,Bankers Life Fieldhouse,Indianapolis,IN,"Bankers Life Fieldhouse, Indianapolis, IN","Indianapolis, IN",39.7683331,-86.1583502,address
+2017,First and second rounds,BOK Center,Tulsa,OK,"BOK Center, Tulsa, OK","Tulsa, OK",36.1526653,-95.9963745,address
+2017,First and second rounds,Bon Secours Wellness Arena,Greenville,SC,"Bon Secours Wellness Arena, Greenville, SC","Greenville, SC",34.852706,-82.3915606,address
+2017,First and second rounds,Golden 1 Center,Sacramento,CA,"Golden 1 Center, Sacramento, CA","Sacramento, CA",38.5801405,-121.4995008,address
+2017,Regionals,Sprint Center,Kansas City,MO,"Sprint Center, Kansas City, MO","Kansas City, MO",39.100105,-94.5781416,address
+2017,Regionals,SAP Center,San Jose,CA,"SAP Center, San Jose, CA","San Jose, CA",37.3328604,-121.9012247,address
+2017,Regionals,Madison Square Garden,New York,NY,"Madison Square Garden, New York, NY","New York, NY",40.7505129,-73.9935159,address
+2017,Regionals,FedExForum,Memphis,TN,"FedExForum, Memphis, TN","Memphis, TN",35.1382327,-90.0507689,address
+2017,Final Four,University of Phoenix Stadium,Glendale,AZ,"University of Phoenix Stadium, Glendale, AZ","Glendale, AZ",33.52778,-112.26278,address
+2015,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2015,First and second rounds,Jacksonville Veterans Memorial Arena,Jacksonville,FL,"Jacksonville Veterans Memorial Arena, Jacksonville, FL","Jacksonville, FL",30.32556,-81.64472,address
+2015,First and second rounds,KFC Yum! Center,Louisville,KY,"KFC Yum! Center, Louisville, KY","Louisville, KY",38.2576964,-85.7538599,address
+2015,First and second rounds,Consol Energy Center,Pittsburgh,PA,"Consol Energy Center, Pittsburgh, PA","Pittsburgh, PA",40.4406968,-80.0025666,address
+2015,First and second rounds,Moda Center,Portland,OR,"Moda Center, Portland, OR","Portland, OR",45.5315787,-122.6668337,address
+2015,First and second rounds,Time Warner Cable Arena,Charlotte,NC,"Time Warner Cable Arena, Charlotte, NC","Charlotte, NC",35.2272086,-80.8430827,address
+2015,First and second rounds,Nationwide Arena,Columbus,OH,"Nationwide Arena, Columbus, OH","Columbus, OH",39.9691873,-83.00608,address
+2015,First and second rounds,CenturyLink Center Omaha,Omaha,NE,"CenturyLink Center Omaha, Omaha, NE","Omaha, NE",41.2587459,-95.9383758,address
+2015,First and second rounds,KeyArena,Seattle,WA,"KeyArena, Seattle, WA","Seattle, WA",47.6038321,-122.330062,address
+2015,Regionals,Quicken Loans Arena,Cleveland,OH,"Quicken Loans Arena, Cleveland, OH","Cleveland, OH",41.49644,-81.6893,address
+2015,Regionals,Staples Center,Los Angeles,,"Staples Center, Los Angeles, ","Los Angeles, ",34.04333,-118.26694,address
+2015,Regionals,Carrier Dome,Syracuse,NY,"Carrier Dome, Syracuse, NY","Syracuse, NY",43.03611,-76.13639,address
+2015,Regionals,NRG Stadium,Houston,TX,"NRG Stadium, Houston, TX","Houston, TX",29.6848581,-95.4108015,address
+2015,Final Four,Lucas Oil Stadium,Indianapolis,IN,"Lucas Oil Stadium, Indianapolis, IN","Indianapolis, IN",39.7590621,-86.1638376,address
+2014,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2014,First and second rounds,First Niagara Center,Buffalo,NY,"First Niagara Center, Buffalo, NY","Buffalo, NY",42.8864163,-78.8781493,address
+2014,First and second rounds,Bradley Center,Milwaukee,WI,"Bradley Center, Milwaukee, WI","Milwaukee, WI",43.0392485,-87.9134008,address
+2014,First and second rounds,Amway Center,Orlando,FL,"Amway Center, Orlando, FL","Orlando, FL",28.5392739,-81.3840071,address
+2014,First and second rounds,Spokane Veterans Memorial Arena,Spokane,WA,"Spokane Veterans Memorial Arena, Spokane, WA","Spokane, WA",47.6571934,-117.42351,address
+2014,First and second rounds,PNC Arena,Raleigh,NC,"PNC Arena, Raleigh, NC","Raleigh, NC",35.7803977,-78.6390989,address
+2014,First and second rounds,AT&T Center,San Antonio,TX,"AT&T Center, San Antonio, TX","San Antonio, TX",29.4246002,-98.4951405,address
+2014,First and second rounds,Viejas Arena,San Diego,CA,"Viejas Arena, San Diego, CA","San Diego, CA",32.7738109,-117.0745404,address
+2014,First and second rounds,Scottrade Center,St. Louis,MO,"Scottrade Center, St. Louis, MO","St. Louis, MO",38.6254063,-90.190009,address
+2014,Regionals,FedExForum,Memphis,TN,"FedExForum, Memphis, TN","Memphis, TN",35.1382327,-90.0507689,address
+2014,Regionals,Honda Center,Anaheim,CA,"Honda Center, Anaheim, CA","Anaheim, CA",33.8078316,-117.876534,address
+2014,Regionals,Madison Square Garden,New York,NY,"Madison Square Garden, New York, NY","New York, NY",40.7505129,-73.9935159,address
+2014,Regionals,Lucas Oil Stadium,Indianapolis,IN,"Lucas Oil Stadium, Indianapolis, IN","Indianapolis, IN",39.7590621,-86.1638376,address
+2014,Final Four,AT&T Stadium,Arlington,TX,"AT&T Stadium, Arlington, TX","Arlington, TX",32.7478503,-97.0928337,address
+2013,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2013,First and second rounds,The Palace of Auburn Hills,Auburn Hills,MI,"The Palace of Auburn Hills, Auburn Hills, MI","Auburn Hills, MI",42.6875323,-83.2341028,address
+2013,First and second rounds,Rupp Arena,Lexington,KY,"Rupp Arena, Lexington, KY","Lexington, KY",38.0494124,-84.5023586,address
+2013,First and second rounds,EnergySolutions Arena,Salt Lake City,UT,"EnergySolutions Arena, Salt Lake City, UT","Salt Lake City, UT",40.774154,-111.923032,address
+2013,First and second rounds,HP Pavilion,San Jose,CA,"HP Pavilion, San Jose, CA","San Jose, CA",37.368035,-121.877669,address
+2013,First and second rounds,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2013,First and second rounds,Frank Erwin Center,Austin,TX,"Frank Erwin Center, Austin, TX","Austin, TX",30.2769192,-97.7322018,address
+2013,First and second rounds,Sprint Center,Kansas City,MO,"Sprint Center, Kansas City, MO","Kansas City, MO",39.100105,-94.5781416,address
+2013,First and second rounds,Wells Fargo Center,Philadelphia,PA,"Wells Fargo Center, Philadelphia, PA","Philadelphia, PA",39.9527237,-75.1635262,address
+2013,Regionals,Verizon Center,Washington,DC,"Verizon Center, Washington, DC","Washington, DC",38.89761,-77.02081,address
+2013,Regionals,Staples Center,Los Angeles,CA,"Staples Center, Los Angeles, CA","Los Angeles, CA",34.04333,-118.26694,address
+2013,Regionals,Lucas Oil Stadium,Indianapolis,IN,"Lucas Oil Stadium, Indianapolis, IN","Indianapolis, IN",39.7590621,-86.1638376,address
+2013,Regionals,Cowboys Stadium,Arlington,TX,"Cowboys Stadium, Arlington, TX","Arlington, TX",32.74772,-97.09279,address
+2013,Final Four,Georgia Dome,Atlanta,GA,"Georgia Dome, Atlanta, GA","Atlanta, GA",33.75761,-84.40076,address
+2012,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2012,First and second rounds,Rose Garden,Portland,OR,"Rose Garden, Portland, OR","Portland, OR",45.519326,-122.705112,address
+2012,First and second rounds,"University Arena (""The Pit"")",Albuquerque,NM,"University Arena (""The Pit""), Albuquerque, NM","Albuquerque, NM",35.0841034,-106.650985,address
+2012,First and second rounds,Consol Energy Center,Pittsburgh,PA,"Consol Energy Center, Pittsburgh, PA","Pittsburgh, PA",40.4406968,-80.0025666,address
+2012,First and second rounds,KFC Yum! Center,Louisville,KY,"KFC Yum! Center, Louisville, KY","Louisville, KY",38.2576964,-85.7538599,address
+2012,First and second rounds,Nationwide Arena,Columbus,OH,"Nationwide Arena, Columbus, OH","Columbus, OH",39.9691873,-83.00608,address
+2012,First and second rounds,CenturyLink Center Omaha,Omaha,NE,"CenturyLink Center Omaha, Omaha, NE","Omaha, NE",41.2587459,-95.9383758,address
+2012,First and second rounds,Bridgestone Arena,Nashville,TN,"Bridgestone Arena, Nashville, TN","Nashville, TN",36.1589806,-86.7783819,address
+2012,First and second rounds,Greensboro Coliseum,Greensboro,NC,"Greensboro Coliseum, Greensboro, NC","Greensboro, NC",36.04377,-79.844682,address
+2012,Regionals,TD Garden,Boston,MA,"TD Garden, Boston, MA","Boston, MA",42.3662986,-71.0621622,address
+2012,Regionals,US Airways Center,Phoenix,AZ,"US Airways Center, Phoenix, AZ","Phoenix, AZ",33.4484367,-112.074141,address
+2012,Regionals,Edward Jones Dome,St. Louis,MO,"Edward Jones Dome, St. Louis, MO","St. Louis, MO",38.63283,-90.18844,address
+2012,Regionals,Georgia Dome,Atlanta,GA,"Georgia Dome, Atlanta, GA","Atlanta, GA",33.75761,-84.40076,address
+2012,Final Four,Mercedes-Benz Superdome,New Orleans,LA,"Mercedes-Benz Superdome, New Orleans, LA","New Orleans, LA",29.95076,-90.08146,address
+2011,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2011,First and second rounds,Verizon Center,Washington,DC,"Verizon Center, Washington, DC","Washington, DC",38.89761,-77.02081,address
+2011,First and second rounds,McKale Center,Tucson,AZ,"McKale Center, Tucson, AZ","Tucson, AZ",32.2304278,-110.9459943,address
+2011,First and second rounds,Pepsi Center,Denver,CO,"Pepsi Center, Denver, CO","Denver, CO",39.74866,-105.00745,address
+2011,First and second rounds,Tampa Bay Times Forum,Tampa,FL,"Tampa Bay Times Forum, Tampa, FL","Tampa, FL",27.980486,-82.537891,address
+2011,First and second rounds,Quicken Loans Arena,Cleveland,OH,"Quicken Loans Arena, Cleveland, OH","Cleveland, OH",41.49644,-81.6893,address
+2011,First and second rounds,Time Warner Cable Arena,Charlotte,NC,"Time Warner Cable Arena, Charlotte, NC","Charlotte, NC",35.2272086,-80.8430827,address
+2011,First and second rounds,United Center,Chicago,IL,"United Center, Chicago, IL","Chicago, IL",41.8806831,-87.6741851,address
+2011,First and second rounds,BOK Center,Tulsa,OK,"BOK Center, Tulsa, OK","Tulsa, OK",36.1526653,-95.9963745,address
+2011,Regionals,Honda Center,Anaheim,CA,"Honda Center, Anaheim, CA","Anaheim, CA",33.8078316,-117.876534,address
+2011,Regionals,New Orleans Arena,New Orleans,LA,"New Orleans Arena, New Orleans, LA","New Orleans, LA",29.9461665,-90.0784417,address
+2011,Regionals,Alamodome,San Antonio,TX,"Alamodome, San Antonio, TX","San Antonio, TX",29.4168923,-98.4788949,address
+2011,Regionals,Prudential Center,Newark,NJ,"Prudential Center, Newark, NJ","Newark, NJ",40.7334302,-74.1711482,address
+2011,Final Four,Reliant Stadium,Houston,TX,"Reliant Stadium, Houston, TX","Houston, TX",29.68551,-95.41133,address
+2010,First Four,University of Dayton Arena,Dayton,OH,"University of Dayton Arena, Dayton, OH","Dayton, OH",39.7355245,-84.1998363,address
+2010,First and second rounds,Dunkin' Donuts Center,Providence,RI,"Dunkin' Donuts Center, Providence, RI","Providence, RI",41.8239891,-71.4128343,address
+2010,First and second rounds,New Orleans Arena,New Orleans,LA,"New Orleans Arena, New Orleans, LA","New Orleans, LA",29.9461665,-90.0784417,address
+2010,First and second rounds,Ford Center,Oklahoma City,OK,"Ford Center, Oklahoma City, OK","Oklahoma City, OK",35.46278,-97.51458,address
+2010,First and second rounds,HP Pavilion at San Jose,San Jose,CA,"HP Pavilion at San Jose, San Jose, CA","San Jose, CA",37.3361663,-121.890591,address
+2010,First and second rounds,HSBC Arena,Buffalo,NY,"HSBC Arena, Buffalo, NY","Buffalo, NY",42.9889409,-78.6975124,address
+2010,First and second rounds,Jacksonville Veterans Memorial Arena,Jacksonville,FL,"Jacksonville Veterans Memorial Arena, Jacksonville, FL","Jacksonville, FL",30.32556,-81.64472,address
+2010,First and second rounds,Bradley Center,Milwaukee,WI,"Bradley Center, Milwaukee, WI","Milwaukee, WI",43.0392485,-87.9134008,address
+2010,First and second rounds,Spokane Veterans Memorial Arena,Spokane,WA,"Spokane Veterans Memorial Arena, Spokane, WA","Spokane, WA",47.6571934,-117.42351,address
+2010,Regionals,Carrier Dome,Syracuse,NY,"Carrier Dome, Syracuse, NY","Syracuse, NY",43.03611,-76.13639,address
+2010,Regionals,EnergySolutions Arena,Salt Lake City,UT,"EnergySolutions Arena, Salt Lake City, UT","Salt Lake City, UT",40.774154,-111.923032,address
+2010,Regionals,Edward Jones Dome,St. Louis,MO,"Edward Jones Dome, St. Louis, MO","St. Louis, MO",38.63283,-90.18844,address
+2010,Regionals,Reliant Stadium,Houston,TX,"Reliant Stadium, Houston, TX","Houston, TX",29.68551,-95.41133,address
+2010,Final Four,Lucas Oil Stadium,Indianapolis,IN,"Lucas Oil Stadium, Indianapolis, IN","Indianapolis, IN",39.7590621,-86.1638376,address

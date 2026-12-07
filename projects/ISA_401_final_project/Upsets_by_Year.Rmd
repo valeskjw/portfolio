@@ -1,0 +1,28 @@
+---
+title: "Upsets by Year"
+author: "Nick Begany"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+library(lubridate)
+library(janitor)
+
+upset_games <- read_csv("data/upset_games.csv") %>%
+  clean_names()
+
+upsets_by_year <- upset_games %>%
+  filter(is_upset == TRUE) %>%
+  group_by(season) %>%
+  summarise(number_of_upsets = n()) %>%
+  arrange(season)
+
+upsets_by_year
+```
+

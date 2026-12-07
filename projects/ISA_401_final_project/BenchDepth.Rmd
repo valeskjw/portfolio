@@ -1,0 +1,140 @@
+---
+title: "Bench Depth"
+author: "Nick Begany"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+library(janitor)
+
+# Load data
+tournament_games <- read_csv("data/tournament_games.csv") %>%
+  clean_names()
+
+player_stats_team <- read_csv("data/player_stats_team.csv") %>%
+  clean_names()
+
+
+# Identify the underdog in each game
+underdog_games <- tournament_games %>%
+  mutate(
+    underdog_team_id = case_when(
+      w_seed > l_seed ~ w_team_id,
+      l_seed > w_seed ~ l_team_id,
+      TRUE ~ NA_integer_
+    ),
+    seed_difference = abs(w_seed - l_seed),
+    is_upset = as.integer(is_upset)
+  ) %>%
+  filter(!is.na(underdog_team_id))
+
+
+# Join the underdog's team-depth statistics
+depth_analysis <- underdog_games %>%
+  left_join(
+    player_stats_team,
+    by = c("season", "underdog_team_id" = "team_id")
+  ) %>%
+  filter(
+    !is.na(bench_min_share),
+    !is.na(rotation_size),
+    !is.na(is_upset)
+  )
+
+
+# Check the data
+nrow(depth_analysis)
+
+table(depth_analysis$is_upset)
+
+
+# ----------------------------------
+# VISUALIZATION 1: Bench Minutes Share
+# ----------------------------------
+
+# Group teams into 10 groups based on bench usage
+bench_summary <- depth_analysis %>%
+  mutate(
+    bench_group = ntile(bench_min_share, 10)
+  ) %>%
+  group_by(bench_group) %>%
+  summarise(
+    average_bench_share = mean(bench_min_share),
+    upset_rate = mean(is_upset),
+    number_of_games = n(),
+    .groups = "drop"
+  )
+
+
+# Create scatterplot
+ggplot(bench_summary,
+       aes(x = average_bench_share, y = upset_rate)) +
+  geom_point(size = 3) +
+  geom_line() +
+  geom_smooth(method = "lm", se = TRUE) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(
+    title = "Team Bench Usage vs. Upset Rate",
+    x = "Average Bench Minutes Share",
+    y = "Upset Rate",
+    caption = "Each point represents one group of teams based on bench usage"
+  ) +
+  theme_minimal()
+
+
+# ----------------------------------
+# REGRESSION 1: Bench Minutes Share
+# ----------------------------------
+
+# Convert bench share to 10 percentage point units
+depth_analysis <- depth_analysis %>%
+  mutate(
+    bench_share_10 = bench_min_share * 10
+  )
+
+bench_model <- glm(
+  is_upset ~ bench_share_10 + seed_difference,
+  data = depth_analysis,
+  family = binomial
+)
+
+summary(bench_model)
+
+# Odds ratios
+exp(coef(bench_model))
+
+
+# ----------------------------------
+# REGRESSION 2: Rotation Size
+# ----------------------------------
+
+rotation_model <- glm(
+  is_upset ~ rotation_size + seed_difference,
+  data = depth_analysis,
+  family = binomial
+)
+
+summary(rotation_model)
+
+# Odds ratios
+exp(coef(rotation_model))
+
+```
+
+
+```{r}
+# ----------------------------------
+# Export data for Tableau
+# ----------------------------------
+
+write_csv(depth_analysis, "team_depth_upset_analysis.csv")
+
+write_csv(bench_summary, "bench_depth_upset_summary.csv")
+```
+

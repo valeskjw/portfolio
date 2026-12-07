@@ -1,0 +1,567 @@
+---
+title: "Travel distance (campus to game site)"
+output: 
+  html_document:
+    toc: true 
+    toc_float: true
+    number_sections: true
+    code_folding: show
+    code_download: true
+---
+
+Straight-line distance from each team's campus to the site of each tournament
+game (2010 on). This file does not run the other files. It reads their saved
+CSVs: `data/tournament_games.csv` and `data/teams.csv` (from
+`01 Basketball Stats.Rmd`) and `data/school_stats.csv` (from
+`school_stats.Rmd`, which supplies each campus's coordinates from the College
+Scorecard API). Slow steps are read from saved CSVs when those exist and are not
+empty.
+
+| Output | Contents |
+|---|---|
+| `data/geocode_cache.csv` | Every geocoded address (each is requested only once) |
+| `data/tournament_sites.csv`, `data/tournament_site_passages.csv` | Tournament sites per season, extracted by OpenAI from Wikipedia, and the text it read |
+| `data/venue_locations.csv` | The sites with coordinates |
+| `data/game_venues.csv` | `GameID` to venue |
+| `data/travel_stats.csv` | **One row per `GameID` x `TeamID`** with `StraightLineMiles` |
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+dir.create("data", showWarnings = FALSE)
+```
+
+```{r settings}
+location_first_season <- 2010   # tournament seasons with known game cities
+llm_model <- "gpt-5.6-luna"     # same model string used for the site extraction
+geocode_cache_file    <- "data/geocode_cache.csv"
+
+# "auto" picks the first provider whose key is set, in this order:
+#   GEOAPIFY_API_KEY -> geoapify, GOOGLE_MAPS_API_KEY -> google,
+# and otherwise Nominatim (OpenStreetMap, free, no key, slow).
+geocode_provider <- "auto"
+
+# Nominatim's usage policy requires an identifying user agent.
+nominatim_user_agent <- "ISA401 final project (your_email@miamioh.edu)"
+
+school_stats_file   <- "data/school_stats.csv"      # campus coordinates (Scorecard)
+team_locations_file <- "data/team_locations.csv"    # older geocoded campuses, used only as a fallback
+```
+
+```{r packages}
+required_packages <- c("tidyverse", "janitor", "rvest", "httr2", "ellmer")
+
+missing_packages <- required_packages[
+  !vapply(required_packages, requireNamespace, logical(1), quietly = TRUE)
+]
+
+if (length(missing_packages) > 0) {
+  install.packages(missing_packages)
+}
+
+library(tidyverse)
+library(janitor)
+```
+
+```{r helpers}
+# Read a CSV only if it exists, has rows, and (optionally) has the columns
+# named in required_cols. Otherwise return NULL so the caller rebuilds it.
+read_if_filled <- function(path, required_cols = NULL) {
+
+  if (!file.exists(path) || file.size(path) == 0) return(NULL)
+
+  df <- suppressWarnings(read_csv(path, show_col_types = FALSE))
+
+  if (nrow(df) == 0) return(NULL)
+
+  if (!is.null(required_cols) && !all(required_cols %in% names(df))) {
+    message(basename(path), " is missing expected columns and will be rebuilt.")
+    return(NULL)
+  }
+
+  df
+}
+
+normalize_team_name <- function(x) {
+  x |>
+    str_to_lower() |>
+    str_replace_all("&", "and") |>
+    str_replace_all("[^a-z0-9]", "")
+}
+```
+
+```{r load_inputs}
+required_inputs <- c("data/tournament_games.csv", "data/teams.csv", school_stats_file)
+missing_inputs <- required_inputs[!file.exists(required_inputs)]
+
+if (length(missing_inputs) > 0) {
+  stop(
+    "Missing: ", paste(missing_inputs, collapse = ", "),
+    ". Run 01 Basketball Stats.Rmd and school_stats.Rmd first."
+  )
+}
+
+tournament_games <- read_csv("data/tournament_games.csv", show_col_types = FALSE)
+teams <- read_csv("data/teams.csv", show_col_types = FALSE)
+school_stats <- read_csv(school_stats_file, show_col_types = FALSE)
+
+cat("Tournament games:", nrow(tournament_games),
+    "| seasons", min(tournament_games$Season), "-", max(tournament_games$Season),
+    "| teams:", nrow(teams), "\n")
+```
+
+```{r geocode_helpers}
+# Geocoding with interchangeable providers and a disk cache, so each address
+# is requested once. geocode_addresses() is reused for the tournament venues
+# later.
+#   geoapify  - free key (GEOAPIFY_API_KEY), up to 5 requests per second
+#   google    - Google Geocoding API (needs GOOGLE_MAPS_API_KEY and billing)
+#   nominatim - OpenStreetMap, free, no key, about 1 request per second
+geoapify_key <- Sys.getenv("GEOAPIFY_API_KEY")
+google_key   <- Sys.getenv("GOOGLE_MAPS_API_KEY")
+
+active_geocoder <- case_when(
+  geocode_provider != "auto" ~ geocode_provider,
+  geoapify_key != ""         ~ "geoapify",
+  google_key != ""           ~ "google",
+  TRUE                       ~ "nominatim"
+)
+message("Geocoding provider: ", active_geocoder)
+
+na_geocode <- function(status) {
+  tibble(lat = NA_real_, lng = NA_real_, formatted_address = NA_character_,
+         status = status)
+}
+
+geocode_google <- function(address) {
+  resp <- httr2::request("https://maps.googleapis.com/maps/api/geocode/json") |>
+    httr2::req_url_query(address = address, components = "country:US", key = google_key) |>
+    httr2::req_retry(max_tries = 3) |>
+    httr2::req_perform() |>
+    httr2::resp_body_json()
+
+  if (!identical(resp$status, "OK")) return(na_geocode(resp$status))
+
+  top <- resp$results[[1]]
+  tibble(
+    lat = top$geometry$location$lat,
+    lng = top$geometry$location$lng,
+    formatted_address = top$formatted_address,
+    status = "OK"
+  )
+}
+
+geocode_nominatim <- function(address) {
+  Sys.sleep(1.1)  # the public server allows at most 1 request per second
+
+  resp <- httr2::request("https://nominatim.openstreetmap.org/search") |>
+    httr2::req_user_agent(nominatim_user_agent) |>
+    httr2::req_url_query(
+      q = address, format = "jsonv2", limit = 1, countrycodes = "us"
+    ) |>
+    httr2::req_retry(max_tries = 3) |>
+    httr2::req_perform() |>
+    httr2::resp_body_json()
+
+  if (length(resp) == 0) return(na_geocode("ZERO_RESULTS"))
+
+  tibble(
+    lat = as.numeric(resp[[1]]$lat),
+    lng = as.numeric(resp[[1]]$lon),
+    formatted_address = resp[[1]]$display_name,
+    status = "OK"
+  )
+}
+
+geocode_geoapify <- function(address) {
+  Sys.sleep(0.3)  # free plan allows 5 requests per second; stay under it
+
+  resp <- httr2::request("https://api.geoapify.com/v1/geocode/search") |>
+    httr2::req_url_query(
+      text = address, format = "json", limit = 1,
+      filter = "countrycode:us", apiKey = geoapify_key
+    ) |>
+    httr2::req_retry(max_tries = 3) |>
+    httr2::req_perform() |>
+    httr2::resp_body_json()
+
+  if (length(resp$results) == 0) return(na_geocode("ZERO_RESULTS"))
+
+  top <- resp$results[[1]]
+  tibble(
+    lat = as.numeric(top$lat),
+    lng = as.numeric(top$lon),
+    formatted_address = top$formatted,
+    status = "OK"
+  )
+}
+
+geocode_one <- function(address) {
+  tryCatch(
+    switch(
+      active_geocoder,
+      geoapify  = geocode_geoapify(address),
+      google    = geocode_google(address),
+      nominatim = geocode_nominatim(address),
+      stop("Unknown geocode_provider: ", active_geocoder)
+    ),
+    error = function(e) na_geocode(paste("ERROR:", conditionMessage(e)))
+  )
+}
+
+# Geocode a vector of addresses. Cached by (provider, address). Real answers
+# (OK or ZERO_RESULTS) are cached; errors are retried on the next run.
+geocode_lookup <- function(addresses, cache_file = geocode_cache_file) {
+
+  empty_cache <- tibble(
+    provider = character(), address = character(), lat = numeric(),
+    lng = numeric(), formatted_address = character(), status = character()
+  )
+
+  cache <- if (file.exists(cache_file)) {
+    read_csv(cache_file, show_col_types = FALSE,
+             col_types = cols(.default = col_character(),
+                              lat = col_double(), lng = col_double()))
+  } else {
+    empty_cache
+  }
+
+  done <- cache$address[cache$provider == active_geocoder]
+  todo <- setdiff(unique(na.omit(addresses)), done)
+
+  new <- empty_cache
+  if (length(todo) > 0) {
+    message("Geocoding ", length(todo), " new address(es) with ", active_geocoder)
+
+    # Work in batches of 25 and save the cache after each one, so an
+    # interrupted run keeps its progress and the next run resumes.
+    batches <- split(todo, ceiling(seq_along(todo) / 25))
+    done_n <- 0
+
+    for (b in batches) {
+      res <- map_dfr(
+        b,
+        \(a) bind_cols(tibble(provider = active_geocoder, address = a), geocode_one(a))
+      )
+
+      # If the whole first batch failed, the key or connection is wrong:
+      # stop now instead of failing for every address.
+      if (done_n == 0 && all(!res$status %in% c("OK", "ZERO_RESULTS"))) {
+        stop("Every request in the first batch failed (", res$status[1],
+             "). Check the API key and your connection.")
+      }
+
+      new <- bind_rows(new, res)
+      cache <- bind_rows(cache, filter(res, status %in% c("OK", "ZERO_RESULTS")))
+      write_csv(cache, cache_file)
+
+      done_n <- done_n + length(b)
+      message("  geocoded ", done_n, " of ", length(todo))
+    }
+
+    errors <- filter(new, !status %in% c("OK", "ZERO_RESULTS"))
+    if (nrow(errors) > 0) {
+      warning(nrow(errors), " address(es) failed, e.g. ", errors$status[1])
+    }
+  }
+
+  lookup <- bind_rows(cache, filter(new, !status %in% c("OK", "ZERO_RESULTS"))) |>
+    filter(provider == active_geocoder) |>
+    distinct(address, .keep_all = TRUE)
+
+  tibble(address = addresses) |>
+    left_join(select(lookup, -provider), by = "address")
+}
+
+# Geocode `addresses`; anything that fails is retried with `fallback`
+# (for example just "City, State"). `precision` records which one was used.
+geocode_addresses <- function(addresses, fallback = NULL) {
+  first <- geocode_lookup(addresses) |> mutate(precision = "address")
+
+  if (!is.null(fallback)) {
+    failed <- is.na(first$lat)
+    if (any(failed)) {
+      second <- geocode_lookup(fallback[failed]) |> mutate(precision = "city only")
+      first[failed, ] <- second |> mutate(address = addresses[failed])
+    }
+  }
+
+  first |> mutate(precision = if_else(is.na(lat), NA_character_, precision))
+}
+
+state_in_address <- function(formatted_address, state_abb) {
+  full <- state.name[match(state_abb, state.abb)]
+  full <- if_else(state_abb == "DC", "District of Columbia", full)
+  str_detect(coalesce(formatted_address, ""), paste0("\\b", state_abb, "\\b")) |
+    map2_lgl(coalesce(formatted_address, ""), coalesce(full, "~~none~~"),
+             ~ str_detect(.x, fixed(.y)))
+}
+
+haversine_miles <- function(lat1, lng1, lat2, lng2) {
+  to_rad <- pi / 180
+  a <- sin((lat2 - lat1) * to_rad / 2)^2 +
+    cos(lat1 * to_rad) * cos(lat2 * to_rad) * sin((lng2 - lng1) * to_rad / 2)^2
+  3958.8 * 2 * asin(pmin(1, sqrt(a)))
+}
+```
+
+```{r venue_settings}
+sites_file          <- "data/tournament_sites.csv"          # one row per site per season (LLM extraction)
+site_passages_file  <- "data/tournament_site_passages.csv"  # raw Wikipedia text the LLM saw (for checking)
+sites_manual_file   <- "data/tournament_sites_manual.csv"   # optional hand-fixes, same columns as sites
+venue_coords_file   <- "data/venue_locations.csv"           # sites + lat/lng
+game_venues_file    <- "data/game_venues.csv"               # GameID -> venue
+travel_stats_file   <- "data/travel_stats.csv"              # final: one row per GameID x TeamID
+refresh_sites       <- FALSE   # TRUE = re-run the LLM for every season
+kaggle_mirror       <- "https://media.githubusercontent.com/media/KernelMcgregor/2026MMMLM/refs/heads/main/Data/"
+```
+
+```{r extract_sites}
+# LLM structured extraction of tournament sites from each season's Wikipedia page.
+# Seasons already in data/tournament_sites.csv are skipped, so only new/missing
+# seasons cost an API call.
+
+type_site <- ellmer::type_object(
+  round_group = ellmer::type_string("Which rounds were played here: 'First Four', 'First and second rounds', 'Regionals', or 'Final Four'"),
+  venue  = ellmer::type_string("Arena or stadium name"),
+  city   = ellmer::type_string("City"),
+  state  = ellmer::type_string("Two-letter state abbreviation"),
+  region = ellmer::type_string("Region name, only if stated", required = FALSE),
+  dates  = ellmer::type_string("Dates exactly as written", required = FALSE)
+)
+type_sites <- ellmer::type_array(items = type_site)
+
+get_site_passage <- function(season) {
+  url  <- paste0("https://en.wikipedia.org/wiki/", season, "_NCAA_Division_I_men%27s_basketball_tournament")
+  page <- rvest::read_html(url)
+  txt  <- page |> rvest::html_element("#mw-content-text") |> rvest::html_text2()
+  start <- stringr::str_locate(txt, "(?i)sites (that )?(were )?selected")[1, "start"]
+  if (is.na(start)) return(NA_character_)
+  # The Final Four / Finals site is often only in the infobox, so include it.
+  info <- page |> rvest::html_element(".infobox") |> rvest::html_text2()
+  paste0(stringr::str_sub(txt, start, start + 2500),
+         "\n\nInfobox:\n", stringr::str_sub(info, 1, 800))
+}
+
+extract_sites <- function(season) {
+  passage <- tryCatch(get_site_passage(season), error = function(e) NA_character_)
+  if (is.na(passage)) return(list(sites = NULL, passage = NA_character_))
+  chat <- ellmer::chat_openai(
+    model = llm_model,
+    system_prompt = paste("Extract tournament sites using ONLY the text provided.",
+                          "Do not use outside knowledge. Leave a field empty if it is not stated.",
+                          "Include the Final Four site if the text names it.")
+  )
+  sites <- tryCatch(chat$chat_structured(passage, type = type_sites), error = function(e) NULL)
+  if (!is.null(sites)) sites <- mutate(sites, Season = season, .before = 1)
+  list(sites = sites, passage = passage)
+}
+
+site_cols <- c("Season", "round_group", "venue", "city", "state")
+tournament_sites <- if (refresh_sites) NULL else read_if_filled(sites_file, site_cols)
+passages <- if (refresh_sites || !file.exists(site_passages_file)) {
+  tibble(Season = integer(), passage = character())
+} else read_csv(site_passages_file, show_col_types = FALSE)
+
+seasons_needed <- tournament_games |>
+  filter(Season >= location_first_season) |>
+  distinct(Season) |> pull(Season)
+seasons_todo <- setdiff(seasons_needed, tournament_sites$Season)
+
+if (length(seasons_todo) > 0) {
+  message("Extracting sites for: ", paste(seasons_todo, collapse = ", "))
+  for (s in seasons_todo) {
+    res <- extract_sites(s)
+    if (is.null(res$sites) || nrow(res$sites) == 0) {
+      message("  ", s, ": nothing extracted (add rows to ", sites_manual_file, ")")
+      next
+    }
+    tournament_sites <- bind_rows(tournament_sites, res$sites)
+    passages <- bind_rows(filter(passages, Season != s), tibble(Season = s, passage = res$passage))
+    write_csv(tournament_sites, sites_file)      # saved after every season
+    write_csv(passages, site_passages_file)
+  }
+}
+
+# Hand-fixes win over the LLM for the same Season + venue.
+if (file.exists(sites_manual_file)) {
+  manual <- read_csv(sites_manual_file, show_col_types = FALSE)
+  tournament_sites <- bind_rows(manual, anti_join(tournament_sites, manual, by = c("Season", "venue")))
+}
+
+# Sanity check: a normal tournament has 1 First Four site (2011+), 8 first/second
+# round sites, 4 regional sites and 1 Final Four site.
+tournament_sites |>
+  count(Season, round_group) |>
+  pivot_wider(names_from = round_group, values_from = n, values_fill = 0) |>
+  print(n = Inf)
+```
+
+```{r geocode_venues}
+# Venue coordinates. Falls back to city-level when the arena itself can't be found.
+venue_locations <- read_if_filled(venue_coords_file, c(site_cols, "lat", "lng"))
+
+if (is.null(venue_locations) || nrow(anti_join(tournament_sites, venue_locations, by = c("Season", "venue"))) > 0) {
+  venue_locations <- tournament_sites |>
+    distinct(Season, round_group, venue, city, state) |>
+    mutate(address = paste(venue, city, state, sep = ", "),
+           fallback_address = paste(city, state, sep = ", "))
+  geo <- geocode_addresses(venue_locations$address, venue_locations$fallback_address)
+  venue_locations <- venue_locations |>
+    mutate(lat = geo$lat, lng = geo$lng, GeocodePrecision = geo$precision)
+  write_csv(venue_locations, venue_coords_file)
+}
+
+message(sum(is.na(venue_locations$lat)), " of ", nrow(venue_locations), " venues without coordinates")
+```
+
+```{r link_games_to_venues}
+# Kaggle's MGameCities.csv records which city each tournament game was played in.
+# City + State is then matched to the extracted sites for that season.
+get_mirror_file <- function(name) {
+  local <- file.path("data/kaggle", name)
+  if (!file.exists(local)) {
+    dir.create("data/kaggle", showWarnings = FALSE, recursive = TRUE)
+    tryCatch(download.file(paste0(kaggle_mirror, name), local, mode = "wb", quiet = TRUE),
+             error = function(e) NULL, warning = function(w) NULL)
+  }
+  if (file.exists(local) && file.size(local) > 200) read_csv(local, show_col_types = FALSE) else NULL
+}
+
+game_cities <- get_mirror_file("MGameCities.csv")
+cities      <- get_mirror_file("Cities.csv")
+
+if (is.null(game_cities) || is.null(cities)) {
+  stop("MGameCities.csv / Cities.csv are not in the Kaggle mirror. Download them from ",
+       "https://www.kaggle.com/competitions/march-machine-learning-mania-2026/data ",
+       "and put them in data/kaggle/, then re-run this chunk.")
+}
+
+city_key <- function(city, state) paste(str_to_lower(str_squish(city)), str_to_upper(state))
+
+game_venues <- game_cities |>
+  filter(CRType == "NCAA") |>
+  left_join(cities, by = "CityID") |>
+  mutate(GameID = paste(Season, DayNum, WTeamID, LTeamID, sep = "_"),
+         city_key = city_key(City, State)) |>
+  select(GameID, Season, city_key, KaggleCity = City, KaggleState = State)
+
+venue_lookup <- venue_locations |>
+  mutate(city_key = city_key(city, state)) |>
+  distinct(Season, city_key, .keep_all = TRUE) |>
+  select(Season, city_key, venue, city, state, round_group, venue_lat = lat, venue_lng = lng, GeocodePrecision)
+
+game_venues <- tournament_games |>
+  filter(Season >= location_first_season) |>
+  select(GameID, Season, DayNum, Round) |>
+  left_join(select(game_venues, GameID, city_key, KaggleCity, KaggleState), by = "GameID") |>
+  left_join(venue_lookup, by = c("Season", "city_key"))
+
+# Games whose arena was not extracted (missing seasons, incomplete site lists)
+# fall back to the city Kaggle recorded for the game, geocoded as "City, ST".
+# City-level coordinates are within a few miles of the arena.
+missing_city <- game_venues |>
+  filter(is.na(venue_lat), !is.na(KaggleCity)) |>
+  distinct(KaggleCity, KaggleState) |>
+  mutate(address = paste(KaggleCity, KaggleState, sep = ", "))
+
+if (nrow(missing_city) > 0) {
+  geo <- geocode_addresses(missing_city$address)
+  missing_city <- bind_cols(missing_city, tibble(city_lat = geo$lat, city_lng = geo$lng))
+  game_venues <- game_venues |>
+    left_join(select(missing_city, KaggleCity, KaggleState, city_lat, city_lng),
+              by = c("KaggleCity", "KaggleState")) |>
+    mutate(VenueSource = case_when(!is.na(venue_lat) ~ "arena",
+                                   !is.na(city_lat)  ~ "city only",
+                                   TRUE ~ NA_character_),
+           venue_lat = coalesce(venue_lat, city_lat),
+           venue_lng = coalesce(venue_lng, city_lng)) |>
+    select(-city_lat, -city_lng)
+} else {
+  game_venues <- mutate(game_venues, VenueSource = "arena")
+}
+
+write_csv(game_venues, game_venues_file)
+message(sum(is.na(game_venues$venue_lat)), " of ", nrow(game_venues), " games without venue coordinates")
+```
+
+```{r build_travel_stats}
+# One row per GameID x TeamID (winner and loser): campus -> game site.
+#
+# Campus coordinates come from the College Scorecard match in school_stats.csv.
+# A Scorecard match that was flagged for review (inexact name, or more than 30
+# miles from the older geocoded campus) is replaced by the geocoded address
+# when there is one. CampusSource records which was used.
+fallback <- read_if_filled(team_locations_file, c("TeamID", "lat", "lng", "GeocodePrecision"))
+if (is.null(fallback)) {
+  fallback <- tibble(TeamID = integer(), FbLat = numeric(), FbLng = numeric(), FbPrecision = character())
+} else {
+  fallback <- fallback |>
+    transmute(TeamID, FbLat = lat, FbLng = lng, FbPrecision = GeocodePrecision)
+}
+
+campus <- school_stats |>
+  select(TeamID, ScLat = CampusLat, ScLng = CampusLng, ScReview = NeedsReview) |>
+  full_join(fallback, by = "TeamID") |>
+  mutate(
+    use_sc  = !is.na(ScLat) & !coalesce(ScReview, FALSE),
+    use_fb  = !use_sc & !is.na(FbLat) & coalesce(FbPrecision == "address", FALSE),
+    CampusSource = case_when(use_sc ~ "scorecard",
+                             use_fb ~ "geocoded address",
+                             !is.na(ScLat) ~ "scorecard (flagged for review)",
+                             !is.na(FbLat) ~ "geocoded city only",
+                             TRUE ~ NA_character_),
+    CampusLat = case_when(use_sc ~ ScLat, use_fb ~ FbLat, !is.na(ScLat) ~ ScLat, TRUE ~ FbLat),
+    CampusLng = case_when(use_sc ~ ScLng, use_fb ~ FbLng, !is.na(ScLng) ~ ScLng, TRUE ~ FbLng)
+  ) |>
+  select(TeamID, CampusLat, CampusLng, CampusSource)
+
+travel_stats <- tournament_games |>
+  filter(Season >= location_first_season) |>
+  select(GameID, Season, DayNum, WTeamID, LTeamID) |>
+  pivot_longer(c(WTeamID, LTeamID), names_to = "Side", values_to = "TeamID") |>
+  mutate(Result = if_else(Side == "WTeamID", "W", "L")) |>
+  select(-Side) |>
+  left_join(select(game_venues, GameID, Round, venue, city, state, VenueSource,
+                   VenueLat = venue_lat, VenueLng = venue_lng), by = "GameID") |>
+  left_join(campus, by = "TeamID") |>
+  mutate(StraightLineMiles = haversine_miles(CampusLat, CampusLng, VenueLat, VenueLng))
+
+write_csv(travel_stats, travel_stats_file)
+
+count(travel_stats, CampusSource)
+summary(travel_stats["StraightLineMiles"])
+```
+
+```{r key_checks}
+# Every dataset must join to every team/season/game. Zero rows = good.
+read_data <- function(f) read_csv(file.path("data", f), show_col_types = FALSE)
+tg  <- read_data("tournament_games.csv")
+tm  <- read_data("teams.csv")
+ts  <- read_data("travel_stats.csv")
+rs  <- read_data("regular_stats.csv")
+tr  <- read_data("team_ratings.csv")
+ua  <- read_data("upset_analysis.csv")
+ss  <- read_data("school_stats.csv")
+
+check <- function(label, n) cat(sprintf("%-60s %s\n", label, if (n == 0) "OK" else paste("PROBLEM:", n)))
+
+check("travel_stats duplicate GameID+TeamID",         sum(duplicated(ts[c("GameID", "TeamID")])))
+check("travel_stats NA keys",                          sum(is.na(ts$GameID) | is.na(ts$TeamID)))
+check("travel_stats GameID not in tournament_games",   nrow(anti_join(ts, tg, by = "GameID")))
+check("travel_stats TeamID not in teams",              nrow(anti_join(ts, tm, by = "TeamID")))
+check("tournament_games (2010+) missing from travel_stats",
+      nrow(anti_join(filter(tg, Season >= location_first_season), ts, by = "GameID")))
+check("school_stats duplicate TeamID", sum(duplicated(ss$TeamID)))
+check("travel_stats TeamID not in school_stats", nrow(anti_join(ts, ss, by = "TeamID")))
+check("upset_analysis GameID not in tournament_games", nrow(anti_join(ua, tg, by = "GameID")))
+check("team-seasons in tournament without regular_stats",
+      nrow(anti_join(bind_rows(select(tg, Season, TeamID = WTeamID), select(tg, Season, TeamID = LTeamID)) |> distinct(),
+                     rs, by = c("Season", "TeamID"))))
+
+cat("\nTravel coverage by season (share of team-games with miles):\n")
+ts |> group_by(Season) |>
+  summarise(games = n(), with_miles = mean(!is.na(StraightLineMiles))) |>
+  print(n = Inf)
+cat("\nTorvik ratings only exist for seasons:", paste(range(tr$Season), collapse = "-"), "\n")
+```

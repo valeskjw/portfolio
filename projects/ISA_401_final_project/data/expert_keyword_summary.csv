@@ -1,0 +1,30 @@
+concept,articles,articles_mentioning,share_of_articles,total_mentions,mentions_per_10k_words,outlets_mentioning,seasons_mentioning,stat_to_test
+seed_bracket_position,87,81,0.9310344827586207,1800,127.93449753726092,5,9,"SeedDifference, WSeed, LSeed (tournament_games.csv)"
+upsets_underdogs,87,78,0.896551724137931,534,37.953900936054076,5,9,"topic marker only (IsUpset, SeedDifference)"
+scoring_offense,87,71,0.8160919540229885,671,47.69113769305672,5,9,"PPG (regular_stats.csv), adj_o (team_ratings.csv)"
+scoring_defense,87,69,0.7931034482758621,479,34.04479128908221,5,9,"PAPG (regular_stats.csv), adj_d (team_ratings.csv), FF_Opp_eFG_Pct (detailed_stats.csv)"
+experience,87,67,0.7701149425287356,253,17.981904376070563,5,9,not in data (roster age or class not sourced)
+three_point_shooting,87,64,0.735632183908046,385,27.36376752880303,5,9,ThreeP_Pct (detailed_stats.csv)
+efficiency_metrics,87,60,0.6896551724137931,399,28.358813620759506,5,9,"barthag, adj_o, adj_d (team_ratings.csv)"
+guard_play,87,58,0.6666666666666666,258,18.33727798034073,5,9,not in data (needs positions or roster data)
+rebounding,87,56,0.6436781609195402,251,17.839754934362496,5,9,"ORPG, DRPG, RPG, FF_ORB_Pct, FF_Opp_ORB_Pct (detailed_stats.csv)"
+coaching,87,55,0.632183908045977,193,13.717421124828531,5,9,YearsAtSchool (coach_stats.csv)
+size_length,87,53,0.6091954022988506,165,11.727328940915585,5,9,"BlocksPerGame, RPG (rough proxies)"
+pace_tempo,87,49,0.5632183908045977,137,9.737236757002636,5,9,"adj_t (team_ratings.csv, 2008-2023)"
+injuries,87,46,0.5287356321839081,123,8.742190665046163,5,9,"MissingPlayers, MissingMinutes (tournament_player_availability.csv)"
+ball_security,87,42,0.4827586206896552,144,10.234759802980873,5,9,"TurnoversPerGame, FF_TOV_Pct (detailed_stats.csv)"
+depth,87,42,0.4827586206896552,101,7.178546806257418,5,9,"Top5MinShare, BenchMinShare, RotationSize (player_stats_team.csv)"
+hot_momentum,87,42,0.4827586206896552,73,5.188454622344471,4,9,Last10WinPct (form_schedule_stats.csv)
+star_power,87,40,0.45977011494252873,89,6.3256501560090115,5,9,"Top2Avg, StarBPM (player_stats_team.csv)"
+ball_movement_assists,87,36,0.41379310344827586,106,7.533920410527587,5,9,APG (detailed_stats.csv)
+scoring_margin_dominance,87,36,0.41379310344827586,66,4.690931576366234,5,9,AvgMargin (regular_stats.csv)
+school_profile_mid_major,87,35,0.40229885057471265,57,4.051259088679929,5,9,"UndergradEnrollment, IsPublic, AcceptanceRate, GraduationRate150 (school_stats.csv)"
+record_win_pct,87,32,0.367816091954023,47,3.3405118801395908,4,9,"WinPct, Wins, Losses (regular_stats.csv)"
+forcing_turnovers,87,31,0.3563218390804598,62,4.406632692950098,5,9,"StealsPerGame, FF_Opp_TOV_Pct (detailed_stats.csv)"
+shooting_efficiency,87,25,0.28735632183908044,58,4.122333809533963,5,9,"FG_Pct, FF_eFG_Pct (detailed_stats.csv)"
+rim_protection_blocks,87,24,0.27586206896551724,45,3.198362438431523,5,9,BlocksPerGame (detailed_stats.csv)
+free_throws,87,21,0.2413793103448276,58,4.122333809533963,4,9,"FT_Pct, FF_FT_Rate (detailed_stats.csv)"
+fouls_foul_trouble,87,21,0.2413793103448276,52,3.6958854844097604,4,9,"FoulsPerGame, FF_FT_Rate, FF_Opp_FT_Rate (detailed_stats.csv)"
+schedule_strength,87,19,0.21839080459770116,47,3.3405118801395908,4,8,"SOS, RPI (form_schedule_stats.csv); wab, ov_elite_sos, nc_elite_sos (team_ratings.csv)"
+travel_home_court,87,10,0.11494252873563218,14,0.9950460919564738,4,6,StraightLineMiles (travel_stats.csv)
+usage_go_to_scorer,87,9,0.10344827586206896,10,0.7107472085403385,4,6,"StarUsage, MaxUsage (player_stats_team.csv)"

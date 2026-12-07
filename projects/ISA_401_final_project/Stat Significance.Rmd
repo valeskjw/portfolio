@@ -1,0 +1,436 @@
+---
+title: "Which stats separate winning underdogs from losing underdogs?"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+For every stat in the project, compares **underdogs that won** with **underdogs
+that lost**, gives each stat a p-value, labels it by type (basic basketball,
+four factors, advanced, schedule, player, travel, coach, school), and saves one
+CSV. It reads the CSVs the other Rmd files already wrote and does not change
+them.
+
+An **underdog** is the team with the worse seed in a game with a seed gap of
+`min_seed_gap` or more (default 5, the First Four is excluded). Each stat is
+tested three ways:
+
+| Version | What is compared |
+|---|---|
+| `Underdog` | The underdog's own value, in games it won vs. games it lost |
+| `Favorite` | The favorite's value, in games the underdog won vs. lost |
+| `Disparity` | Underdog value minus favorite value |
+
+| Output column | Meaning |
+|---|---|
+| `Category` | The type of stat |
+| `Stat`, `Version` | The stat and which of the three versions |
+| `n_win`, `n_loss` | Games with a value, for winning and losing underdogs |
+| `mean_win`, `mean_loss`, `difference` | Averages and their difference (win minus loss) |
+| `cohens_d` | Size of the difference in standard deviations |
+| `p_wilcoxon`, `p_welch` | p-values from two standard tests of win vs. loss |
+| `odds_ratio_per_sd` | Change in the odds of an upset for a 1 standard deviation increase, holding seed gap fixed |
+| `p_seed_gap_adjusted` | p-value for the stat after controlling for the seed gap (logistic regression) |
+| `q_bh` | `p_seed_gap_adjusted` corrected for running many tests (Benjamini-Hochberg) |
+
+`p_seed_gap_adjusted` and `q_bh` are the ones to trust most. A raw difference
+can come from seeding alone (bigger seed gaps have fewer upsets and different
+teams). Lower rank columns (`*_rk`, `SOSRank`) mean a *better* team.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+library(tidyverse)
+```
+
+```{r settings}
+library(tidyverse)   # safe to repeat; keeps this chunk working after an R restart
+
+data_dir      <- "data"
+output_file   <- file.path(data_dir, "stat_significance.csv")
+
+min_seed_gap  <- 5      # an underdog game has a seed gap of at least this
+min_group_n   <- 10     # skip a test if either group has fewer games than this
+alpha         <- 0.05
+```
+
+# Load the data
+
+```{r load_data}
+read_data <- function(name) {
+  path <- file.path(data_dir, name)
+  if (!file.exists(path)) stop("Missing ", path, ". Run the Rmd that builds it first.")
+  read_csv(path, show_col_types = FALSE)
+}
+
+tournament_games <- read_data("tournament_games.csv")
+
+# One row per Season + TeamID
+regular  <- read_data("regular_stats.csv")  |> select(Season, TeamID, Wins, Losses, WinPct, PPG, PAPG, AvgMargin)
+detailed <- read_data("detailed_stats.csv") |> select(-TeamName)
+ratings  <- read_data("team_ratings.csv")   |>
+  filter(!is.na(TeamID)) |>
+  select(Season, TeamID, barthag:ov_cur_sos) |>
+  distinct(Season, TeamID, .keep_all = TRUE)
+form     <- read_data("form_schedule_stats.csv") |>
+  select(Season, TeamID, Last10WinPct, Last10OppWinPct, OWP, OOWP, SOS, SOSRank, RPI)
+players  <- read_data("player_stats_team.csv") |> select(-StarPlayer, -StarMetric)
+
+season_stats <- list(regular, detailed, ratings, form, players) |>
+  reduce(full_join, by = c("Season", "TeamID"))
+
+# One row per GameID + TeamID
+travel   <- read_data("travel_stats.csv")  |> select(GameID, TeamID, StraightLineMiles)
+coach    <- read_data("coach_stats.csv")   |> select(GameID, TeamID, YearsAtSchool, SeasonsEverAtSchool)
+avail    <- read_data("tournament_player_availability.csv") |>
+  select(GameID, TeamID, MissingPlayers, MissingMinutes)
+
+game_stats <- list(travel, coach, avail) |>
+  reduce(full_join, by = c("GameID", "TeamID"))
+
+# One row per TeamID
+school <- read_data("school_stats.csv") |>
+  transmute(TeamID, IsPublic = as.numeric(IsPublic), AcceptanceRate,
+            UndergradEnrollment, GraduationRate150)
+
+# Join keys must be unique, or the joins below would repeat games
+stopifnot(!anyDuplicated(season_stats[c("Season", "TeamID")]),
+          !anyDuplicated(game_stats[c("GameID", "TeamID")]),
+          !anyDuplicated(school$TeamID))
+```
+
+# One row per underdog game
+
+`SeedDifference` is winner seed minus loser seed, so a positive value means the
+worse seed won.
+
+```{r build_games}
+games <- tournament_games |>
+  filter(Round != "First Four", abs(SeedDifference) >= min_seed_gap) |>
+  transmute(
+    GameID, Season,
+    SeedGap     = abs(SeedDifference),
+    UnderdogWon = as.integer(SeedDifference > 0),
+    UID = if_else(SeedDifference > 0, WTeamID, LTeamID),
+    FID = if_else(SeedDifference > 0, LTeamID, WTeamID)
+  )
+
+# All stats for one side of each game, with a U_ or F_ prefix
+side_stats <- function(team_col, prefix) {
+  games |>
+    select(GameID, Season, TeamID = all_of(team_col)) |>
+    left_join(season_stats, by = c("Season", "TeamID")) |>
+    left_join(game_stats,   by = c("GameID", "TeamID")) |>
+    left_join(school,       by = "TeamID") |>
+    select(-Season, -TeamID) |>
+    rename_with(\(x) paste0(prefix, x), -GameID)
+}
+
+games_wide <- games |>
+  left_join(side_stats("UID", "U_"), by = "GameID") |>
+  left_join(side_stats("FID", "F_"), by = "GameID")
+
+stat_names <- names(games_wide) |>
+  str_subset("^U_") |> str_remove("^U_")
+
+# Disparity = underdog minus favorite
+for (s in stat_names) {
+  games_wide[[paste0("D_", s)]] <- games_wide[[paste0("U_", s)]] - games_wide[[paste0("F_", s)]]
+}
+
+cat(nrow(games_wide), "underdog games,", sum(games_wide$UnderdogWon), "upsets,",
+    length(stat_names), "stats\n")
+```
+
+# Stat types
+
+```{r categories}
+categorize <- function(s) {
+  case_when(
+    s %in% c("Wins", "Losses", "WinPct", "PPG", "PAPG", "AvgMargin", "FG_Pct", "ThreeP_Pct",
+             "FT_Pct", "RPG", "ORPG", "DRPG", "APG", "TurnoversPerGame", "StealsPerGame",
+             "BlocksPerGame", "FoulsPerGame")                          ~ "Basic basketball",
+    str_starts(s, "FF_")                                               ~ "Four factors",
+    s %in% c("barthag", "barthag_rk", "adj_o", "adj_o_rk", "adj_d", "adj_d_rk",
+             "adj_t", "adj_t_rk", "wab")                               ~ "Advanced ratings (Torvik)",
+    s %in% c("Last10WinPct", "Last10OppWinPct", "OWP", "OOWP", "SOS", "SOSRank", "RPI") |
+      str_detect(s, "^(nc|ov)_")                                       ~ "Schedule and form",
+    s %in% c("MissingPlayers", "MissingMinutes")                       ~ "Player availability",
+    s %in% c("Players", "Top5MinShare", "Top7MinShare", "BenchMinShare", "RotationSize",
+             "PlayersOver5Pct", "Top2Avg", "MaxUsage") |
+      str_starts(s, "Star")                                            ~ "Player (star power and depth)",
+    s == "StraightLineMiles"                                           ~ "Travel",
+    s %in% c("YearsAtSchool", "SeasonsEverAtSchool")                   ~ "Coach",
+    s %in% c("IsPublic", "AcceptanceRate", "UndergradEnrollment", "GraduationRate150") ~ "School",
+    TRUE                                                               ~ "Other"
+  )
+}
+
+# Any stat that lands in "Other" needs a rule above
+other_stats <- stat_names[categorize(stat_names) == "Other"]
+if (length(other_stats) > 0) message("Stats with no category: ", paste(other_stats, collapse = ", "))
+
+tibble(Stat = stat_names, Category = categorize(stat_names)) |> count(Category)
+```
+
+# Test every stat
+
+```{r tests}
+test_stat <- function(column) {
+  d <- tibble(won = games_wide$UnderdogWon, gap = games_wide$SeedGap, x = games_wide[[column]]) |>
+    filter(!is.na(x))
+  w <- d$x[d$won == 1]
+  l <- d$x[d$won == 0]
+
+  out <- tibble(n_win = length(w), n_loss = length(l),
+                mean_win = NA_real_, mean_loss = NA_real_, difference = NA_real_,
+                cohens_d = NA_real_, p_wilcoxon = NA_real_, p_welch = NA_real_,
+                odds_ratio_per_sd = NA_real_, p_seed_gap_adjusted = NA_real_)
+  if (length(w) < min_group_n || length(l) < min_group_n || sd(d$x) == 0) return(out)
+
+  pooled_sd <- sqrt(((length(w) - 1) * var(w) + (length(l) - 1) * var(l)) /
+                      (length(w) + length(l) - 2))
+  out$mean_win   <- mean(w)
+  out$mean_loss  <- mean(l)
+  out$difference <- mean(w) - mean(l)
+  out$cohens_d   <- if (pooled_sd > 0) (mean(w) - mean(l)) / pooled_sd else NA_real_
+  out$p_wilcoxon <- tryCatch(suppressWarnings(wilcox.test(w, l, exact = FALSE)$p.value),
+                             error = \(e) NA_real_)
+  out$p_welch    <- tryCatch(t.test(w, l)$p.value, error = \(e) NA_real_)
+
+  # Does the stat still matter once the seed gap is held fixed?
+  d <- d |> mutate(x_sd = as.numeric(scale(x)), gap_sd = as.numeric(scale(gap)))
+  fit <- tryCatch(suppressWarnings(glm(won ~ x_sd + gap_sd, data = d, family = binomial())),
+                  error = \(e) NULL)
+  if (!is.null(fit)) {
+    co <- summary(fit)$coefficients
+    if ("x_sd" %in% rownames(co)) {
+      out$odds_ratio_per_sd      <- exp(co["x_sd", "Estimate"])
+      out$p_seed_gap_adjusted    <- co["x_sd", "Pr(>|z|)"]
+    }
+  }
+  out
+}
+
+version_labels <- c(U = "Underdog", F = "Favorite", D = "Disparity (underdog minus favorite)")
+
+results <- expand_grid(Stat = stat_names, Version = c("U", "F", "D")) |>
+  mutate(column = paste0(Version, "_", Stat),
+         res    = map(column, test_stat)) |>
+  unnest(res) |>
+  mutate(
+    Category = categorize(Stat),
+    Version  = unname(version_labels[Version]),
+    q_bh     = p.adjust(p_seed_gap_adjusted, method = "BH"),
+    significant_raw        = p_wilcoxon < alpha,
+    significant_controlled = q_bh < alpha
+  ) |>
+  select(Category, Stat, Version, n_win, n_loss, mean_win, mean_loss, difference, cohens_d,
+         p_wilcoxon, p_welch, odds_ratio_per_sd, p_seed_gap_adjusted, q_bh,
+         significant_raw, significant_controlled) |>
+  arrange(Category, p_seed_gap_adjusted)
+
+write_csv(results, output_file)
+cat("Saved", nrow(results), "rows to", output_file, "\n")
+```
+
+# Strongest stats
+
+```{r top_results}
+# Stats that stay significant after controlling for the seed gap and correcting for many tests
+results |>
+  filter(significant_controlled) |>
+  arrange(q_bh) |>
+  select(Category, Stat, Version, mean_win, mean_loss, cohens_d, odds_ratio_per_sd,
+         p_seed_gap_adjusted, q_bh) |>
+  print(n = 40)
+
+# How many stats pass in each category
+results |>
+  group_by(Category) |>
+  summarise(tests = n(), raw_p_below_alpha = sum(significant_raw, na.rm = TRUE),
+            controlled_q_below_alpha = sum(significant_controlled, na.rm = TRUE),
+            .groups = "drop")
+```
+
+# Plot-ready files (significant stats only)
+
+```{r plot_ready}
+version_prefix <- c("Underdog" = "U_", "Favorite" = "F_",
+                    "Disparity (underdog minus favorite)" = "D_")
+
+sig <- results |>
+  filter(significant_controlled) |>
+  mutate(column = paste0(version_prefix[Version], Stat)) |>
+  select(column, Category, Stat, Version, cohens_d, odds_ratio_per_sd, q_bh) |>
+  arrange(q_bh)
+
+# Game details to carry along, so no joins are needed later
+game_info <- tournament_games |>
+  filter(GameID %in% games_wide$GameID) |>
+  transmute(GameID, Round,
+            UnderdogName = if_else(SeedDifference > 0, WinningTeam, LosingTeam),
+            FavoriteName = if_else(SeedDifference > 0, LosingTeam, WinningTeam),
+            USeed        = if_else(SeedDifference > 0, WSeed, LSeed),
+            FSeed        = if_else(SeedDifference > 0, LSeed, WSeed))
+
+# Wide: one row per game, one column per significant stat (good for Tableau)
+sig_wide <- games_wide |>
+  select(GameID, Season, SeedGap, UnderdogWon, all_of(sig$column)) |>
+  left_join(game_info, by = "GameID") |>
+  mutate(Outcome = if_else(UnderdogWon == 1, "Underdog won", "Underdog lost")) |>
+  relocate(GameID, Season, Round, UnderdogName, FavoriteName, USeed, FSeed,
+           SeedGap, UnderdogWon, Outcome)
+
+# Long: one row per game x stat, with Category and q_bh attached (good for ggplot)
+sig_long <- sig_wide |>
+  pivot_longer(all_of(sig$column), names_to = "column", values_to = "value") |>
+  filter(!is.na(value)) |>
+  left_join(sig, by = "column") |>
+  select(-column) |>
+  arrange(q_bh, GameID)
+
+write_csv(sig_wide, file.path(data_dir, "significant_stats_wide.csv"))
+write_csv(sig_long, file.path(data_dir, "significant_stats_long.csv"))
+cat("Wide:", nrow(sig_wide), "games x", nrow(sig), "stats | Long:", nrow(sig_long), "rows\n")
+```
+
+
+
+# Expert concepts vs. the data
+
+```{r expert_concepts}
+alpha    <- 0.05
+data_dir <- "data"
+
+concepts  <- read_csv(file.path(data_dir, "expert_keyword_summary.csv"), show_col_types = FALSE)
+sig_tests <- read_csv(file.path(data_dir, "stat_significance.csv"),      show_col_types = FALSE)
+
+# Turn "PPG (regular_stats.csv), adj_o (team_ratings.csv)" into one row per stat,
+# keeping only stats that were actually tested
+concept_stats <- concepts |>
+  select(concept, stat_to_test) |>
+  mutate(Stat = str_remove_all(stat_to_test, "\\([^)]*\\)") |> str_split("[,;]")) |>
+  unnest(Stat) |>
+  mutate(Stat = str_trim(Stat)) |>
+  filter(Stat %in% sig_tests$Stat) |>
+  distinct(concept, Stat)
+
+# Best (smallest) q_bh among all the stats and versions tied to each concept
+best <- concept_stats |>
+  inner_join(sig_tests |> select(Stat, Version, q_bh),
+             by = "Stat", relationship = "many-to-many") |>
+  filter(!is.na(q_bh)) |>
+  group_by(concept) |>
+  summarise(n_stats_tested = n_distinct(Stat),
+            best_stat      = Stat[which.min(q_bh)],
+            best_version   = str_extract(Version[which.min(q_bh)], "^\\w+"),
+            n_significant  = sum(q_bh < alpha),
+            q_best         = min(q_bh),
+            .groups = "drop")
+
+expert_vs_data <- concepts |>
+  select(concept, articles_mentioning, share_of_articles) |>
+  inner_join(best, by = "concept") |>          # inner join drops concepts with no tested stat
+  mutate(
+    concept_label = str_to_sentence(str_replace_all(concept, "_", " ")),
+    significant   = if_else(q_best < alpha, "Significant", "Not significant"),
+    evidence      = case_when(q_best < 0.001 ~ "Strong (q < 0.001)",
+                              q_best < alpha ~ "Significant (q < 0.05)",
+                              q_best < 0.20  ~ "Weak (q 0.05 to 0.20)",
+                              TRUE           ~ "None (q 0.20 or more)"),
+    neg_log10_q   = -log10(q_best)
+  ) |>
+  arrange(desc(share_of_articles))
+
+write_csv(expert_vs_data, file.path(data_dir, "expert_concepts_significance.csv"))
+expert_vs_data |> select(concept_label, share_of_articles, q_best, significant, best_stat)
+```
+```{r conferences}
+# Conference for every team in every season. A team's conference can change from
+# year to year, so the join uses Season + TeamID.
+kaggle_url <- "https://media.githubusercontent.com/media/KernelMcgregor/2026MMMLM/refs/heads/main/Data/"
+
+get_conf_file <- function(name) {
+  path <- file.path(data_dir, "kaggle", name)
+  if (file.exists(path)) return(read_csv(path, show_col_types = FALSE))
+  dir.create(file.path(data_dir, "kaggle"), showWarnings = FALSE)
+  df <- read_csv(paste0(kaggle_url, name), show_col_types = FALSE)
+  write_csv(df, path)
+  df
+}
+
+team_conf <- get_conf_file("MTeamConferences.csv") |>
+  left_join(get_conf_file("Conferences.csv"), by = "ConfAbbrev") |>
+  select(Season, TeamID, Conf = ConfAbbrev, ConfName = Description)
+
+stopifnot(!anyDuplicated(team_conf[c("Season", "TeamID")]))
+
+game_conf <- games_wide |>
+  select(GameID, Season, UID, FID) |>
+  left_join(team_conf, by = c("Season", "UID" = "TeamID")) |>
+  rename(UnderdogConf = Conf, UnderdogConfName = ConfName) |>
+  left_join(team_conf, by = c("Season", "FID" = "TeamID")) |>
+  rename(FavoriteConf = Conf, FavoriteConfName = ConfName) |>
+  select(GameID, UnderdogConf, UnderdogConfName, FavoriteConf, FavoriteConfName)
+
+stopifnot(nrow(game_conf) == nrow(games_wide), !anyDuplicated(game_conf$GameID))
+cat("Games with no underdog conference:", sum(is.na(game_conf$UnderdogConf)),
+    "| no favorite conference:", sum(is.na(game_conf$FavoriteConf)), "\n")
+```
+
+# Final dataset: one row per underdog game
+
+```{r final_dataset}
+game_info <- tournament_games |>
+  select(GameID, Round, DayNum, WinningTeam, WSeed, LosingTeam, LSeed)
+
+stopifnot(!anyDuplicated(game_info$GameID))
+
+final_dataset <- games_wide |>
+  left_join(game_info, by = "GameID") |>
+  left_join(game_conf, by = "GameID") |>
+  mutate(
+    UnderdogName = if_else(UnderdogWon == 1, WinningTeam, LosingTeam),
+    FavoriteName = if_else(UnderdogWon == 1, LosingTeam,  WinningTeam),
+    USeed        = if_else(UnderdogWon == 1, WSeed, LSeed),
+    FSeed        = if_else(UnderdogWon == 1, LSeed, WSeed),
+    Outcome      = if_else(UnderdogWon == 1, "Upset win", "Upset loss")
+  ) |>
+  select(GameID, Season, Round, DayNum, UnderdogName, FavoriteName, USeed, FSeed,
+         UnderdogConf, UnderdogConfName, FavoriteConf, FavoriteConfName,
+         SeedGap, UnderdogWon, Outcome, UID, FID,
+         starts_with("U_"), starts_with("F_"), starts_with("D_"))
+
+stopifnot(nrow(final_dataset) == nrow(games_wide), !anyDuplicated(final_dataset$GameID))
+
+write_csv(final_dataset, file.path(data_dir, "final_dataset.csv"))
+cat(nrow(final_dataset), "games,", ncol(final_dataset), "columns\n")
+```
+
+# Coverage and nulls for every stat and version
+
+```{r stat_coverage}
+stat_coverage <- results |>
+  mutate(
+    column       = paste0(str_sub(Version, 1, 1), "_", Stat),   # U_, F_ or D_
+    n_games      = nrow(final_dataset),
+    n_non_null   = map_int(column, \(col) sum(!is.na(final_dataset[[col]]))),
+    n_null       = n_games - n_non_null,
+    pct_coverage = round(100 * n_non_null / n_games, 1),
+    pct_null     = round(100 * n_null / n_games, 1)
+  ) |>
+  select(Category, Stat, Version, column, n_games, n_non_null, n_null,
+         pct_coverage, pct_null, n_win, n_loss, q_bh, significant_controlled) |>
+  arrange(Category, Stat, Version)
+
+write_csv(stat_coverage, file.path(data_dir, "stat_coverage.csv"))
+
+# Significant stats with the thinnest coverage
+stat_coverage |>
+  filter(significant_controlled) |>
+  arrange(pct_coverage) |>
+  select(Category, column, pct_coverage, n_null, q_bh) |>
+  print(n = 15)
+```

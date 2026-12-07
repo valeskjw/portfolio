@@ -1,0 +1,453 @@
+---
+title: "Player-based team measures: star power, depth and missing players"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+Three kinds of measures built from player data (Barttorvik, through the
+`cbbdata` package):
+
+* **Star power**: usage and advanced metrics of each team's best player
+* **Depth**: how a team's minutes are spread across its roster
+* **Missing players**: for each game, players who normally play more than 5
+  minutes a game but are not in that game's box score, and the minutes they
+  normally play
+
+This file reads `data/tournament_games.csv` (from `01 Basketball Stats.Rmd`)
+and `data/torvik_team_crosswalk.csv` (also from that file). It saves its own CSVs
+and reuses them on later runs.
+
+| Output | Contents |
+|---|---|
+| `data/player_season_stats.csv` | One row per player-season for tournament teams (standardized columns) |
+| `data/player_game_minutes.csv` | One row per player per game played, for tournament teams |
+| `data/player_stats_team.csv` | **One row per Season x TeamID**: star power and depth measures |
+| `data/player_absences_all_games.csv` | One row per team per game: missing players and missing minutes |
+| `data/tournament_player_availability.csv` | **One row per GameID x TeamID** (tournament games): missing players and missing minutes |
+
+Join keys: `Season` + `TeamID`; tournament games also have `GameID`.
+
+**Setup (once).** Create a free account with
+`cbbdata::cbd_create_account(username, email, password, confirm_password)`.
+The key is emailed to you. Then add these two lines to `.Renviron` and restart R:
+
+```
+CBD_USER=your_username
+CBD_PW=your_password
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+dir.create("data", showWarnings = FALSE)
+library(tidyverse)
+library(janitor)
+```
+
+```{r settings}
+library(tidyverse)   # safe to repeat; keeps this chunk working after an R restart
+library(janitor)
+
+games_file        <- "data/tournament_games.csv"
+crosswalk_file    <- "data/torvik_team_crosswalk.csv"
+kaggle_mirror     <- "https://media.githubusercontent.com/media/KernelMcgregor/2026MMMLM/refs/heads/main/Data/"
+
+season_file       <- "data/player_season_stats.csv"
+game_minutes_file <- "data/player_game_minutes.csv"
+team_stats_file   <- "data/player_stats_team.csv"
+absences_all_file <- "data/player_absences_all_games.csv"
+availability_file <- "data/tournament_player_availability.csv"
+
+first_year <- 2008          # the first season Barttorvik player data should exist
+last_year  <- 2025
+
+# ---- Star power and depth ----
+star_min_share <- 0.06      # a "qualified" player has at least 6% of the team's minutes
+                            # (about 12 minutes a game); the best player is chosen among them
+
+# ---- Missing players ----
+min_mpg_for_injury   <- 5   # only players averaging MORE than this many minutes a game count
+min_games_for_injury <- 5   # ...and who played in at least this many games before the tournament
+# FALSE: a player is only "missing" from games AFTER their first appearance of the season.
+# This avoids counting midseason transfers or new players for games before they joined.
+count_before_first_appearance <- FALSE
+
+refresh_player_data <- FALSE   # TRUE = pull everything from cbbdata again
+```
+
+```{r helpers}
+read_if_filled <- function(path, required_cols = NULL) {
+  if (!file.exists(path) || file.size(path) == 0) return(NULL)
+  df <- suppressWarnings(read_csv(path, show_col_types = FALSE))
+  if (nrow(df) == 0) return(NULL)
+  if (!is.null(required_cols) && !all(required_cols %in% names(df))) return(NULL)
+  df
+}
+
+get_mirror_file <- function(name) {
+  local <- file.path("data/kaggle", name)
+  if (!file.exists(local)) {
+    dir.create("data/kaggle", showWarnings = FALSE, recursive = TRUE)
+    download.file(paste0(kaggle_mirror, name), local, mode = "wb", quiet = TRUE)
+  }
+  read_csv(local, show_col_types = FALSE)
+}
+
+# cbbdata's column names are matched by candidate names so a small naming
+# difference does not break the file. If none match, the error lists the
+# columns that exist so you can add the right name to the candidates below.
+pick_col <- function(df, candidates, label, required = TRUE) {
+  hit <- candidates[candidates %in% names(df)]
+  if (length(hit) == 0) {
+    if (!required) return(NA_character_)
+    stop("Could not find a column for '", label, "'. Tried: ", paste(candidates, collapse = ", "),
+         "\nColumns available: ", paste(names(df), collapse = ", "), call. = FALSE)
+  }
+  hit[1]
+}
+
+to_minutes <- function(x) {
+  if (is.numeric(x)) return(x)
+  x <- as.character(x)
+  ifelse(str_detect(x, ":"),
+         as.numeric(str_extract(x, "^\\d+")) + as.numeric(str_extract(x, "(?<=:)\\d+")) / 60,
+         suppressWarnings(as.numeric(x)))
+}
+
+to_date <- function(x) {
+  d <- suppressWarnings(as.Date(x))
+  if (mean(is.na(d)) > 0.5) d <- suppressWarnings(lubridate::mdy(x))
+  d
+}
+```
+
+```{r load_inputs}
+if (!file.exists(games_file)) stop("Missing ", games_file, ". Run '01 Basketball Stats.Rmd' first.")
+if (!file.exists(crosswalk_file)) stop("Missing ", crosswalk_file, ". Run '01 Basketball Stats.Rmd' first.")
+
+tournament_games <- read_csv(games_file, show_col_types = FALSE)
+crosswalk <- read_csv(crosswalk_file, show_col_types = FALSE) |> distinct(TorvikTeam, TeamID)
+
+tourney_team_seasons <- bind_rows(
+  select(tournament_games, Season, TeamID = WTeamID),
+  select(tournament_games, Season, TeamID = LTeamID)
+) |> distinct()
+
+player_years <- intersect(first_year:last_year, unique(tournament_games$Season))
+```
+
+# Pull from cbbdata
+
+Only seasons not already saved are pulled. Seasons that fail (no data, API
+error) are reported and retried next time.
+
+```{r pull_player_data}
+season_cols <- c("Season", "TeamID", "TorvikTeam", "Player", "Minutes")
+game_cols   <- c("Season", "TeamID", "TorvikTeam", "Player", "GameDate", "Minutes")
+
+season_saved <- if (refresh_player_data) NULL else read_if_filled(season_file, season_cols)
+game_saved   <- if (refresh_player_data) NULL else read_if_filled(game_minutes_file, game_cols)
+
+years_season <- setdiff(player_years, season_saved$Season)
+years_game   <- setdiff(player_years, game_saved$Season)
+
+if (length(years_season) > 0 || length(years_game) > 0) {
+
+  if (!requireNamespace("cbbdata", quietly = TRUE)) {
+    # If this fails, see the install steps in the cbbdata README on GitHub.
+    if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
+    remotes::install_github("andreweatherman/cbbdata")
+  }
+  if (Sys.getenv("CBD_USER") == "" || Sys.getenv("CBD_PW") == "") {
+    stop("Add CBD_USER and CBD_PW to .Renviron (see the top of this file) and restart R.")
+  }
+  cbbdata::cbd_login(username = Sys.getenv("CBD_USER"), password = Sys.getenv("CBD_PW"))
+}
+
+# Metrics kept from the season table when they exist (candidate column names).
+optional_metrics <- list(
+  Usage  = c("usg", "usage", "usg_pct", "usage_rate"),
+  BPM    = c("bpm"),
+  OBPM   = c("obpm"),
+  DBPM   = c("dbpm"),
+  PORPAG = c("porpag", "prpg"),
+  ORtg   = c("ortg", "o_rtg", "off_rtg", "adj_oe"),
+  TS     = c("ts_per", "ts_pct", "ts", "ts_percent")
+)
+
+standardize_season <- function(raw, y) {
+  raw <- janitor::clean_names(raw)
+  team_col   <- pick_col(raw, c("team", "team_name"), "team")
+  player_col <- pick_col(raw, c("player", "player_name", "name"), "player")
+  min_col    <- pick_col(raw, c("mp", "min", "mpg", "min_per", "minutes"), "minutes")
+  gp_col     <- pick_col(raw, c("g", "gp", "games", "games_played"), "games played", required = FALSE)
+
+  out <- tibble(Season = y, TorvikTeam = raw[[team_col]], Player = raw[[player_col]],
+                Minutes = to_minutes(raw[[min_col]]),
+                GamesPlayed = if (is.na(gp_col)) NA_real_ else as.numeric(raw[[gp_col]]))
+  for (nm in names(optional_metrics)) {
+    col <- pick_col(raw, optional_metrics[[nm]], nm, required = FALSE)
+    out[[nm]] <- if (is.na(col)) NA_real_ else suppressWarnings(as.numeric(raw[[col]]))
+  }
+  out
+}
+
+standardize_game <- function(raw, y) {
+  raw <- janitor::clean_names(raw)
+  team_col   <- pick_col(raw, c("team", "team_name"), "team")
+  player_col <- pick_col(raw, c("player", "player_name", "name"), "player")
+  date_col   <- pick_col(raw, c("date", "game_date"), "game date")
+  min_col    <- pick_col(raw, c("min", "mp", "minutes", "mins"), "minutes")
+  tibble(Season = y, TorvikTeam = raw[[team_col]], Player = raw[[player_col]],
+         GameDate = to_date(raw[[date_col]]), Minutes = to_minutes(raw[[min_col]]))
+}
+
+attach_team_id <- function(df) {
+  df <- df |> left_join(crosswalk, by = "TorvikTeam")
+  unmatched <- df |> filter(is.na(TeamID)) |> distinct(TorvikTeam)
+  if (nrow(unmatched) > 0) message("  ", nrow(unmatched), " team names not in the crosswalk (ignored unless they made the tournament)")
+  df |> semi_join(tourney_team_seasons, by = c("Season", "TeamID"))
+}
+
+pull_one <- function(fun, y, standardize) {
+  raw <- tryCatch(fun(year = y), error = function(e) { message("  ", y, ": ", conditionMessage(e)); NULL })
+  if (is.null(raw) || nrow(raw) == 0) { message("  ", y, ": no rows returned"); return(NULL) }
+  standardize(raw, y) |> attach_team_id()
+}
+
+if (length(years_season) > 0) {
+  message("Pulling player season stats: ", paste(years_season, collapse = ", "))
+  new <- map(years_season, \(y) pull_one(cbbdata::cbd_torvik_player_season, y, standardize_season))
+  season_saved <- bind_rows(season_saved, bind_rows(new))
+  if (nrow(season_saved) > 0) write_csv(season_saved, season_file)
+}
+
+if (length(years_game) > 0) {
+  message("Pulling player game logs: ", paste(years_game, collapse = ", "))
+  for (y in years_game) {
+    new <- pull_one(cbbdata::cbd_torvik_player_game, y, standardize_game)
+    if (is.null(new)) next
+    game_saved <- bind_rows(game_saved, new)
+    write_csv(game_saved, game_minutes_file)      # saved after every season
+  }
+}
+
+season_players <- season_saved
+game_logs      <- game_saved
+if (is.null(season_players) || nrow(season_players) == 0) {
+  stop("No player season data was pulled. Check the messages above (login, package, or column names).")
+}
+if (is.null(game_logs) || nrow(game_logs) == 0) {
+  stop("No player game logs were pulled. Check the messages above (login, package, or column names).")
+}
+
+cat("Season stats: ", nrow(season_players), "players, seasons",
+    paste(range(season_players$Season), collapse = "-"), "\n")
+cat("Game logs:    ", nrow(game_logs), "player-games, seasons",
+    paste(range(game_logs$Season), collapse = "-"), "\n")
+```
+
+# Star power and depth
+
+Built from each player's **season** averages.
+
+* **Star power.** Among players with at least `star_min_share` of the team's
+  minutes, the best player is the one with the highest BPM (if present, otherwise
+  PORPAG, otherwise usage). `Star*` columns are that player's usage and advanced
+  metrics. `MaxUsage` is the highest usage on the team. `Top2Avg` is the average
+  of the top two players on the same metric.
+* **Depth.** `Top5MinShare` and `Top7MinShare` are the share of the team's
+  minutes played by its top 5 and top 7 players. `BenchMinShare` is
+  `1 - Top5MinShare`. `RotationSize` is the effective number of players in the
+  rotation (`1 / sum(share^2)`, so five equal players give 5 and ten equal
+  players give 10). `PlayersOver5Pct` counts players with at least 5% of the
+  minutes.
+
+Season-level stats can include tournament games, so these are not strictly
+"before the tournament". The missing-players measure below is cut off at the
+start of the tournament.
+
+```{r star_depth}
+stopifnot(nrow(season_players) > 0)
+
+team_players <- season_players |>
+  filter(!is.na(Minutes), Minutes > 0) |>
+  group_by(Season, TeamID) |>
+  mutate(MinShare = Minutes / sum(Minutes)) |>
+  ungroup()
+
+depth <- team_players |>
+  group_by(Season, TeamID) |>
+  arrange(desc(MinShare), .by_group = TRUE) |>
+  summarise(
+    Players         = n(),
+    Top5MinShare    = sum(head(MinShare, 5)),
+    Top7MinShare    = sum(head(MinShare, 7)),
+    BenchMinShare   = 1 - Top5MinShare,
+    RotationSize    = 1 / sum(MinShare^2),
+    PlayersOver5Pct = sum(MinShare >= 0.05),
+    .groups = "drop"
+  )
+
+star_candidates <- c("BPM", "PORPAG", "Usage")   # in order of preference
+star_metric <- star_candidates[map_lgl(star_candidates, \(m) m %in% names(team_players) && any(!is.na(team_players[[m]])))][1]
+if (is.na(star_metric)) stop("None of BPM, PORPAG or Usage were found, so the best player cannot be chosen.")
+message("Best player chosen by: ", star_metric)
+
+qualified <- team_players |> filter(MinShare >= star_min_share, !is.na(.data[[star_metric]]))
+
+star <- qualified |>
+  group_by(Season, TeamID) |>
+  arrange(desc(.data[[star_metric]]), .by_group = TRUE) |>
+  slice_head(n = 1) |>
+  ungroup() |>
+  transmute(Season, TeamID, StarPlayer = Player, StarMetric = star_metric, StarMinShare = MinShare,
+            across(any_of(names(optional_metrics)), \(x) x, .names = "Star{.col}"))
+
+extras <- qualified |>
+  group_by(Season, TeamID) |>
+  summarise(
+    Top2Avg  = mean(head(sort(.data[[star_metric]], decreasing = TRUE), 2)),
+    MaxUsage = if (all(is.na(Usage))) NA_real_ else max(Usage, na.rm = TRUE),
+    .groups = "drop"
+  )
+
+player_stats_team <- depth |>
+  left_join(star,   by = c("Season", "TeamID")) |>
+  left_join(extras, by = c("Season", "TeamID"))
+
+write_csv(player_stats_team, team_stats_file)
+glimpse(player_stats_team)
+```
+
+# Missing players
+
+For each team and season: a player counts as a regular if they averaged more
+than `min_mpg_for_injury` minutes **in games before the tournament** and played
+at least `min_games_for_injury` of them. In any game where a regular is not in
+the box score (and the game is after their first appearance, unless you change
+that setting), they are "missing". For each team-game:
+
+* `MissingPlayers`: how many regulars are missing
+* `MissingMinutes`: the sum of those players' usual minutes per game (a 10-minute
+  player and a 7-minute player missing gives 17)
+
+This includes anyone not playing, not only injuries (suspensions, coach's
+decisions and illness look the same in a box score).
+
+```{r missing_players}
+stopifnot(nrow(game_logs) > 0)
+
+logs <- game_logs |> filter(!is.na(Minutes), Minutes > 0, !is.na(GameDate))
+
+# First tournament day of each season, as a date (Kaggle's day numbers count from DayZero).
+seasons_tbl <- get_mirror_file("MSeasons.csv") |>
+  transmute(Season, DayZero = lubridate::mdy(DayZero))
+
+tourney_start <- tournament_games |>
+  group_by(Season) |>
+  summarise(StartDay = min(DayNum), .groups = "drop") |>
+  left_join(seasons_tbl, by = "Season") |>
+  transmute(Season, TourneyStartDate = DayZero + StartDay)
+
+logs <- logs |> left_join(tourney_start, by = "Season")
+
+# A team's games = every date on which at least one of its players has a box score row.
+team_games <- logs |> distinct(Season, TeamID, GameDate)
+
+# Usual minutes use only games before the tournament.
+regulars <- logs |>
+  filter(GameDate < TourneyStartDate) |>
+  group_by(Season, TeamID, Player) |>
+  summarise(GamesPlayed = n(), Mpg = mean(Minutes), FirstDate = min(GameDate), .groups = "drop") |>
+  filter(Mpg > min_mpg_for_injury, GamesPlayed >= min_games_for_injury)
+
+absences <- regulars |>
+  inner_join(team_games, by = c("Season", "TeamID"), relationship = "many-to-many") |>
+  filter(count_before_first_appearance | GameDate > FirstDate) |>
+  anti_join(distinct(logs, Season, TeamID, Player, GameDate),
+            by = c("Season", "TeamID", "Player", "GameDate"))
+
+team_absences <- absences |>
+  group_by(Season, TeamID, GameDate) |>
+  summarise(
+    MissingPlayers = n(),
+    MissingMinutes = sum(Mpg),
+    MissingPlayerNames = paste(sprintf("%s (%.1f)", Player, Mpg), collapse = "; "),
+    .groups = "drop"
+  )
+
+absences_all_games <- team_games |>
+  left_join(team_absences, by = c("Season", "TeamID", "GameDate")) |>
+  mutate(MissingPlayers = coalesce(MissingPlayers, 0L),
+         MissingMinutes = coalesce(MissingMinutes, 0),
+         MissingPlayerNames = coalesce(MissingPlayerNames, ""))
+
+write_csv(absences_all_games, absences_all_file)
+
+absences_all_games |>
+  summarise(team_games = n(),
+            share_with_missing = mean(MissingPlayers > 0),
+            avg_missing_minutes = mean(MissingMinutes))
+```
+
+# Link to tournament games
+
+Tournament games are matched to box scores by team and date (Kaggle `DayNum`
+counted from the season's `DayZero`). A box score dated within one day is
+accepted, in case of a time-zone difference, and the closest date wins.
+
+```{r tournament_availability}
+tournament_team_games <- tournament_games |>
+  select(GameID, Season, DayNum, WTeamID, LTeamID) |>
+  pivot_longer(c(WTeamID, LTeamID), names_to = "Side", values_to = "TeamID") |>
+  mutate(Result = if_else(Side == "WTeamID", "W", "L")) |>
+  select(-Side) |>
+  left_join(seasons_tbl, by = "Season") |>
+  mutate(GameDate = DayZero + DayNum) |>
+  select(-DayZero)
+
+matched <- tournament_team_games |>
+  inner_join(absences_all_games, by = c("Season", "TeamID"),
+             suffix = c("", "_box"), relationship = "many-to-many") |>
+  mutate(DateGap = abs(as.numeric(GameDate_box - GameDate))) |>
+  filter(DateGap <= 1) |>
+  group_by(GameID, TeamID) |>
+  slice_min(DateGap, n = 1, with_ties = FALSE) |>
+  ungroup() |>
+  select(GameID, TeamID, BoxScoreDate = GameDate_box, MissingPlayers, MissingMinutes, MissingPlayerNames)
+
+tournament_availability <- tournament_team_games |>
+  left_join(matched, by = c("GameID", "TeamID")) |>
+  select(GameID, Season, DayNum, TeamID, Result, GameDate, BoxScoreDate,
+         MissingPlayers, MissingMinutes, MissingPlayerNames)
+
+write_csv(tournament_availability, availability_file)
+
+tournament_availability |>
+  group_by(Season) |>
+  summarise(team_games = n(), with_box_score = sum(!is.na(MissingPlayers)),
+            with_missing_players = sum(MissingPlayers > 0, na.rm = TRUE),
+            avg_missing_minutes = mean(MissingMinutes, na.rm = TRUE),
+            .groups = "drop") |>
+  print(n = Inf)
+```
+
+```{r key_checks}
+check <- function(label, n) cat(sprintf("%-58s %s\n", label, if (n == 0) "OK" else paste("PROBLEM:", n)))
+
+check("player_stats_team duplicate Season + TeamID",
+      sum(duplicated(player_stats_team[c("Season", "TeamID")])))
+check("tournament_availability duplicate GameID + TeamID",
+      sum(duplicated(tournament_availability[c("GameID", "TeamID")])))
+check("tournament_availability rows vs expected (2 per game)",
+      abs(nrow(tournament_availability) - 2 * nrow(tournament_games)))
+check("tournament team-seasons with no player_stats_team row",
+      nrow(anti_join(filter(tourney_team_seasons, Season %in% player_years), player_stats_team, by = c("Season", "TeamID"))))
+
+cat("\nTournament team-games with a matched box score:",
+    sum(!is.na(tournament_availability$MissingPlayers)), "of", nrow(tournament_availability), "\n")
+cat("Seasons covered:", paste(sort(unique(player_stats_team$Season)), collapse = ", "), "\n")
+```

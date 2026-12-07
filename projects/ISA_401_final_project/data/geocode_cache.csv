@@ -1,0 +1,394 @@
+provider,address,lat,lng,formatted_address,status
+nominatim,"Alabama State University, Montgomery, AL",32.3634509,-86.2935823,"Alabama State University, 915, South Jackson Street, Montgomery, Montgomery County, Alabama, 36104, United States",OK
+nominatim,"University of North Carolina at Chapel Hill, Chapel Hill, NC",35.9050354,-79.0477533,"University of North Carolina at Chapel Hill, North Fordham Boulevard, Meadowmont, Chapel Hill, Orange County, North Carolina, 27599, United States",OK
+nominatim,"San Diego State University, San Diego, CA",32.7761529,-117.0733037,"San Diego State University, 1, Campanile Mall, Montezuma Mesa, San Diego, San Diego County, California, 92182, United States",OK
+nominatim,"Mount St. Mary's University, Emmitsburg, MD",39.6805605,-77.3465509,"Mount Saint Mary's University, 16300, Old Emmitsburg Road, Saint Anthony, Emmitsburg, Frederick County, Maryland, 21727, United States",OK
+nominatim,"American University, Washington, DC",38.9377662,-77.0894641,"American University, 4400, Massachusetts Avenue Northwest, Spring Valley, Ward 3, Washington, District of Columbia, 20016, United States",OK
+nominatim,"Xavier University, Cincinnati, OH",39.1513078,-84.4708348,"Xavier University, Montgomery Road, O’Bryonville, Evanston, Cincinnati, Hamilton County, Ohio, 45207, United States",OK
+nominatim,"University of Texas at Austin, Austin, TX",30.2851494,-97.7339352,"University of Texas at Austin, 1, Allandale, Austin, Travis County, Texas, 78712, United States",OK
+nominatim,"University of Arkansas, Fayetteville, AR",36.0970389,-94.1703322,"University of Arkansas, South School Avenue, Fayetteville, Washington County, Arkansas, 72701, United States",OK
+nominatim,"University of Kansas, Lawrence, KS",38.9535052,-95.263093,"University of Kansas, 1450, Jayhawk Boulevard, Lawrence, Douglas County, Kansas, 66045, United States",OK
+nominatim,"Auburn University, Auburn, AL",32.5919529,-85.4959775,"Auburn University, Auburn, Lee County, Alabama, 36849, United States",OK
+nominatim,"Brigham Young University, Provo, UT",40.2498073,-111.6499458,"Brigham Young University, 900 East, BYU, Provo, Utah County, Utah, 84602, United States",OK
+nominatim,"Virginia Commonwealth University, Richmond, VA",37.5461246,-77.4540609,"Virginia Commonwealth University, 907, Floyd Avenue, Richmond, Virginia, 23284, United States",OK
+nominatim,"Creighton University, Omaha, NE",41.2658565,-95.9450555,"Creighton University, North 24th Street, Omaha, Douglas County, Nebraska, 68112, United States",OK
+nominatim,"University of Louisville, Louisville, KY",38.2133224,-85.7577075,"University of Louisville, 2301, South 3rd Street, Louisville, Jefferson County, Kentucky, 40292, United States",OK
+nominatim,"Drake University, Des Moines, IA",41.6030743,-93.6552753,"Drake University, University Avenue, Drake, Des Moines, Polk County, Iowa, 50311, United States",OK
+nominatim,"University of Missouri, Columbia, MO",38.9364147,-92.329703,"University of Missouri, Columbia, Columbia Township, Boone County, Missouri, 65211, United States",OK
+nominatim,"Gonzaga University, Spokane, WA",47.6671025,-117.4030546,"Gonzaga University, 502, East Boone Avenue, Logan, Spokane, Spokane County, Washington, 99258, United States",OK
+nominatim,"University of Georgia, Athens, GA",33.9404278,-83.3730682,"University of Georgia, Athens, Clarke County, Georgia, United States",OK
+nominatim,"University of Houston, Houston, TX",29.7207902,-95.3440627,"University of Houston, 4800, Calhoun Road, University Oaks, MacGregor, Houston, Harris County, Texas, 77004, United States",OK
+nominatim,"Southern Illinois University Edwardsville, Edwardsville, IL",38.7941616,-90.0002789,"Southern Illinois University Edwardsville, 1, Hairpin Drive, Edwardsville, Madison County, Illinois, 62026, United States",OK
+nominatim,"McNeese State University, Lake Charles, LA",30.1751363,-93.2112786,"McNeese State University, Elton, Lake Charles, Calcasieu Parish, Louisiana, 70607, United States",OK
+nominatim,"Clemson University, Clemson, SC",34.6686916,-82.8374348,"Clemson University, Green Crescent Trail, Douthit Hills, Pickens County, South Carolina, 29634, United States",OK
+nominatim,"University of Michigan, Ann Arbor, MI",42.2942142,-83.7100389,"University of Michigan, 500, South State Street, Burns Park, Ann Arbor, Washtenaw County, Michigan, 48109, United States",OK
+nominatim,"University of California, San Diego, La Jolla, CA",32.8792438,-117.2311247,"University of California, San Diego, 9500, Gilman Drive, La Jolla Village, San Diego, San Diego County, California, 92093, United States",OK
+nominatim,"Purdue University, West Lafayette, IN",40.430028,-86.9264211,"Purdue University, 610, West Lafayette, Tippecanoe County, Indiana, 47907, United States",OK
+nominatim,"High Point University, High Point, NC",35.9720859,-79.9936582,"High Point University, Blessing Way, High Point, Guilford County, North Carolina, 27268, United States",OK
+nominatim,"Saint John's University, Queens, NY",40.721731,-73.7940147,"Saint John's University Queens Campus, Union Turnpike, Utopia, Queens, Queens County, New York, 11366, United States",OK
+nominatim,"University of Nebraska Omaha, Omaha, NE",41.2577933,-96.0104971,"University of Nebraska at Omaha, South 67th Street, Omaha, Douglas County, Nebraska, 68132, United States",OK
+nominatim,"University of Tennessee, Knoxville, TN",35.9516352,-83.9308819,"University of Tennessee, Knoxville, Scottish Pike Southwest, Scottish Pike, South Waterfront, Fort Sanders, Knoxville, Knox County, East Tennessee, Tennessee, 37996, United States",OK
+nominatim,"Wofford College, Spartanburg, SC",34.9611582,-81.9353216,"Wofford College, Cummings Street, Spartanburg, Spartanburg County, South Carolina, 29303, United States",OK
+nominatim,"Texas A&M University, College Station, TX",30.6108618,-96.3520606,"Texas A&M University, 400, Bizzell Street, The Gardens Apartments, College Station, Brazos County, Texas, 77843, United States",OK
+nominatim,"Yale University, New Haven, CT",41.3135727,-72.9231731,"Yale University, Trumbull Street, Dixwell, New Haven, South Central Connecticut Planning Region, Connecticut, 06511, United States",OK
+nominatim,"Texas Tech University, Lubbock, TX",33.5937526,-101.8995955,"Texas Tech University, 2500, Broadway, Lubbock, Lubbock County, Texas, 79409, United States",OK
+nominatim,"University of North Carolina Wilmington, Wilmington, NC",34.2249827,-77.8690774,"University of North Carolina at Wilmington, 601, South College Road, Winter Park, Wilmington, New Hanover County, North Carolina, 28403, United States",OK
+nominatim,"University of California, Los Angeles, Los Angeles, CA",34.0708777,-118.4468503,"University of California, Los Angeles, Stone Canyon Road, Bel Air, Westwood, Los Angeles, Los Angeles County, California, 90077, United States",OK
+nominatim,"Utah State University, Logan, UT",41.7526959,-111.808733,"Utah State University, 2050 North, North Logan, Cache County, Utah, 84341, United States",OK
+nominatim,"University of Wisconsin–Madison, Madison, WI",43.0802745,-89.4309587,"University of Wisconsin-Madison, Owen Parkway, Sunset Hills, Madison, Dane County, Wisconsin, 53705, United States",OK
+nominatim,"University of Montana, Missoula, MT",46.8541841,-113.9655283,"University of Montana, Yreka Court, Missoula, Missoula County, Montana, 59801, United States",OK
+nominatim,"University of Alabama, Tuscaloosa, AL",33.2120822,-87.5396735,"University of Alabama, Tuscaloosa Riverwalk, Sherwood, Tuscaloosa, Tuscaloosa County, Alabama, 35487, United States",OK
+nominatim,"Robert Morris University, Moon, PA",40.5215586,-80.2115783,"Robert Morris University, 6001, University Boulevard, Carnot, Moon Township, Allegheny County, Pennsylvania, 15108, United States",OK
+nominatim,"University of Arizona, Tucson, AZ",32.2356985,-110.951744,"University of Arizona, North Martin Avenue, Rincon Heights, Tucson, Pima County, Arizona, 85721, United States",OK
+nominatim,"University of Akron, Akron, OH",41.0757383,-81.5114532,"University of Akron, East Exchange Street, Spicertown, University Park, Akron, Summit County, Ohio, 44306, United States",OK
+nominatim,"Baylor University, Waco, TX",31.5504341,-97.1102906,"Baylor University, 1301, South University Parks Drive, Waco, McLennan County, Texas, 76706, United States",OK
+nominatim,"Mississippi State University, Mississippi State, MS",33.4386876,-88.7943232,"Mississippi State University, 75, Mary Lee Lane, College Vista, Oktibbeha County, Mississippi, 39762, United States",OK
+nominatim,"Colorado State University, Fort Collins, CO",40.5706567,-105.0853995,"Colorado State University, North College Avenue, River Rock Cohousing, Fort Collins, Larimer County, Colorado, 80523, United States",OK
+nominatim,"University of Memphis, Memphis, TN",35.1189387,-89.9372196,"The University of Memphis, Echles Street, Normal, Memphis, Shelby County, West Tennessee, Tennessee, 38111, United States",OK
+nominatim,"University of Connecticut, Storrs, CT",41.8119263,-72.2647704,"University of Connecticut, Whitney Road, West Campus, Storrs, Mansfield, Capitol Planning Region, Connecticut, 06269, United States",OK
+nominatim,"University of Oklahoma, Norman, OK",35.1959878,-97.4457083,"University of Oklahoma, 660, Parrington Oval, Norman, Cleveland County, Oklahoma, 73019, United States",OK
+nominatim,"Duke University, Durham, NC",36.0001557,-78.9442297,"Duke University, Towerview Road, Durham, Durham County, North Carolina, 27708, United States",OK
+nominatim,"University of Florida, Gainesville, FL",29.6411884,-82.3562296,"University of Florida, Depot Avenue Rails-to-Trails Bike Path, Gainesville, Alachua County, Florida, 32611, United States",OK
+nominatim,"Norfolk State University, Norfolk, VA",36.8482215,-76.2629642,"Norfolk State University, Wolferton Lane, Norfolk, Virginia, 23504, United States",OK
+nominatim,"University of Illinois Urbana-Champaign, Urbana, IL",40.1131563,-88.2247919,"University of Illinois Laboratory High School, 1212, West Springfield Avenue, Downtown, Urbana, Champaign County, Illinois, 61801, United States",OK
+nominatim,"Iowa State University, Ames, IA",42.0279608,-93.6447375,"Iowa State University, Summit Avenue, Ridgewood, Ames, Story County, Iowa, 50011, United States",OK
+nominatim,"Lipscomb University, Nashville, TN",36.1050717,-86.7986409,"Lipscomb University, Mayfair Avenue, Nashville, Davidson County, Middle Tennessee, Tennessee, 37204, United States",OK
+nominatim,"University of Kentucky, Lexington, KY",38.0266291,-84.5047222,"University of Kentucky, 101, Marquis Avenue, Hollywood Terrace, Hollywood, Lexington, Fayette County, Kentucky, 40506, United States",OK
+nominatim,"Troy University, Troy, AL",31.8022235,-85.9556867,"Troy University, University Avenue, Troy, Pike County, Alabama, 36082, United States",OK
+nominatim,"University of Maryland, College Park, College Park, MD",38.9904124,-76.9438586,"University of Maryland, College Park, Cornell Avenue, Lord Calvert Manor, Calvert Hills, College Park, Prince George's County, Maryland, 20742, United States",OK
+nominatim,"Grand Canyon University, Phoenix, AZ",33.5131857,-112.127183,"Grand Canyon University, 3300, West Camelback Road, Alhambra, Phoenix, Maricopa County, Arizona, 85017, United States",OK
+nominatim,"Michigan State University, East Lansing, MI",42.7023794,-84.4803869,"Michigan State University, 426, Auditorium Road, North Neighborhood, East Lansing, Ingham County, Michigan, 48824, United States",OK
+nominatim,"Bryant University, Smithfield, RI",41.9220914,-71.5371517,"Bryant University, 1150, Douglas Pike, Smithfield, Providence County, Rhode Island, 02917, United States",OK
+nominatim,"University of Mississippi, University, MS",34.3646125,-89.5396349,"University of Mississippi, Insight Park Avenue, Lafayette County, Mississippi, 38677, United States",OK
+nominatim,"University of New Mexico, Albuquerque, NM",35.0866328,-106.6202094,"University of New Mexico, Marble Avenue Northeast, Nob Hill, Albuquerque, Bernalillo County, New Mexico, 87131, United States",OK
+nominatim,"Marquette University, Milwaukee, WI",43.0374344,-87.9294774,"Marquette University, 1250, West Wisconsin Avenue, University Hill, Avenues West, Downtown, Milwaukee, Milwaukee County, Wisconsin, 53233, United States",OK
+nominatim,"University of Oregon, Eugene, OR",44.0444197,-123.0717603,"University of Oregon, 1585, East 13th Avenue, College Hill, Eugene, Lane County, Oregon, 97403, United States",OK
+nominatim,"Liberty University, Lynchburg, VA",37.3539467,-79.1531533,"Liberty University, 1971, University Boulevard, Lynchburg, Virginia, 24515, United States",OK
+nominatim,"Saint Mary's College of California, Moraga, CA",37.8409597,-122.109459,"Saint Mary's College of California, De La Salle Drive, Moraga, Contra Costa County, California, 94575, United States",OK
+nominatim,"Vanderbilt University, Nashville, TN",36.1438011,-86.8028189,"Vanderbilt University, 2201, West End Avenue, Nashville, Davidson County, Middle Tennessee, Tennessee, 37235, United States",OK
+nominatim,"University of Virginia, Charlottesville, VA",38.0324342,-78.4990607,"University of Virginia Medical Center, 1215, Lee Street, Jefferson Park Avenue, Charlottesville, Virginia, 22908, United States",OK
+nominatim,"Wagner College, Staten Island, NY",40.6147187,-74.0935587,"Wagner College, Grand Avenue, Sunnyside, Staten Island, Richmond County, New York, 10301, United States",OK
+nominatim,"Howard University, Washington, DC",38.9221121,-77.0196303,"Howard University, 2400, 6th Street Northwest, Ward 1, Washington, District of Columbia, 20059, United States",OK
+nominatim,"University of Colorado Boulder, Boulder, CO",40.0070061,-105.2664423,"University of Colorado Boulder (Main Campus), 28th Street Path, Boulder, Boulder County, Colorado, 80309, United States",OK
+nominatim,"Boise State University, Boise, ID",43.6032821,-116.1994141,"Boise State University, South Orchard Street, Boise, Ada County, Idaho, 83705, United States",OK
+nominatim,"Grambling State University, Grambling, LA",32.5195028,-92.7211638,"Grambling State University, 403, Main Street, Grambling, Lincoln Parish, Louisiana, 71245, United States",OK
+nominatim,"Montana State University, Bozeman, MT",45.6639222,-111.079277,"Montana State University, 100, South 3rd Avenue, Southwood, Bozeman, Gallatin County, Montana, 59715, United States",OK
+nominatim,"California State University, Long Beach, Long Beach, CA",33.7817709,-118.1152001,"California State University, Long Beach, East Rochelle Lane, Bixby Hill, Los Altos, Long Beach, Los Angeles County, California, 90815, United States",OK
+nominatim,"University of Dayton, Dayton, OH",39.7383807,-84.1791678,"University of Dayton, Caldwell Street, Dayton, Montgomery County, Ohio, 45469, United States",OK
+nominatim,"University of Nevada, Reno, Reno, NV",39.5442688,-119.8163105,"University of Nevada, Reno, 1664, North Virginia Street, Reno, Washoe County, Nevada, 89557, United States",OK
+nominatim,"Duquesne University, Pittsburgh, PA",40.4381665,-79.9921461,"Duquesne University, Forbes Avenue, Bluff, Pittsburgh, Allegheny County, Pennsylvania, 15213, United States",OK
+nominatim,"Morehead State University, Morehead, KY",38.1867483,-83.4332396,"Morehead State University, Gevedon Place, Morehead, Rowan County, Kentucky, 40351, United States",OK
+nominatim,"South Dakota State University, Brookings, SD",44.344449,-96.7982371,"South Dakota State University, 42nd Street, Brookings Township, Brookings County, South Dakota, 57006, United States",OK
+nominatim,"Samford University, Homewood, AL",33.4641484,-86.7939592,"Samford University, Tailbird Circle, Windsor Highlands, Homewood, Jefferson County, Alabama, 35229, United States",OK
+nominatim,"North Carolina State University, Raleigh, NC",35.7718497,-78.674087,"North Carolina State University, Centennial Parkway, Caraleigh, Raleigh, Wake County, North Carolina, 27695, United States",OK
+nominatim,"Oakland University, Rochester, MI",42.6666333,-83.2065575,"Oakland University, 201, Meadow Brook Road, Rochester, Oakland County, Michigan, 48309, United States",OK
+nominatim,"University of South Carolina, Columbia, SC",33.9928841,-81.0268676,"University of South Carolina, Williams Street, Rivers Edge at Carolina Stadium, The Vista, Columbia, Richland County, South Carolina, 29201, United States",OK
+nominatim,"Saint Peter's University, Jersey City, NJ",40.7276245,-74.0721679,"Saint Peter's University, Freeman Avenue, Marion, Jersey City, Hudson County, New Jersey, 07306, United States",OK
+nominatim,"Washington State University, Pullman, WA",46.7337716,-117.1498035,"Washington State University, 150, Ward 3, Pullman, Whitman County, Washington, 99164, United States",OK
+nominatim,"College of Charleston, Charleston, SC",32.7840902,-79.9380024,"College of Charleston, 66, George Street, King Street Fashion District, Ansonborough, Charleston, Charleston County, South Carolina, 29424, United States",OK
+nominatim,"Colgate University, Hamilton, NY",42.8154037,-75.5395816,"Colgate University, Oak Drive, Village of Hamilton, Town of Hamilton, Madison County, New York, 13346, United States",OK
+nominatim,"Stetson University, DeLand, FL",29.0365347,-81.3005411,"Stetson University, 421, North Woodland Boulevard, DeLand, Volusia County, Florida, 32723, United States",OK
+nominatim,"University of Vermont, Burlington, VT",44.4737365,-73.1941468,"University of Vermont, Mansfield Avenue, North Hill Section, Burlington, Chittenden County, Vermont, 05404, United States",OK
+nominatim,"Longwood University, Farmville, VA",37.3090314,-78.4016795,"Longwood University, Belmont Circle, Farmville, Prince Edward County, Virginia, 23909, United States",OK
+nominatim,"James Madison University, Harrisonburg, VA",38.4362412,-78.8687576,"James Madison University, 800, South Main Street, Harrisonburg, Virginia, 22807, United States",OK
+nominatim,"Western Kentucky University, Bowling Green, KY",36.984529,-86.457647,"Western Kentucky University, 1906, College Heights Boulevard, Bowling Green, Warren County, Kentucky, 42101, United States",OK
+nominatim,"Northwestern University, Evanston, IL",42.0557157,-87.6752945,"Northwestern University, 633, Clark Street, Downtown, Evanston, Evanston Township, Cook County, Illinois, 60208, United States",OK
+nominatim,"Florida Atlantic University, Boca Raton, FL",26.3743445,-80.1027236,"Florida Atlantic University - Boca Raton Campus, 777, Glades Road, Boca Raton, Palm Beach County, Florida, 33431, United States",OK
+nominatim,"University of Alabama at Birmingham, Birmingham, AL",33.5016153,-86.8060476,"University of Alabama at Birmingham, 1720, University Boulevard, Five Points South, Birmingham, Jefferson County, Alabama, 35294, United States",OK
+nominatim,"University of Nebraska–Lincoln, Lincoln, NE",40.8305567,-96.6697373,"University of Nebraska - Lincoln (East Campus), 2000, North 33rd Street, Clinton, Lincoln, Lancaster County, Nebraska, 68503, United States",OK
+nominatim,"Texas Christian University, Fort Worth, TX",32.7080148,-97.3611939,"Texas Christian University, West Devitt Street, Fort Worth, Tarrant County, Texas, 76109, United States",OK
+nominatim,"University of Pittsburgh, Pittsburgh, PA",40.444153,-79.962461,"University of Pittsburgh, 4200, Fifth Avenue, Fifth & Forbes, Downtown, Pittsburgh, Allegheny County, Pennsylvania, 15260, United States",OK
+nominatim,"Texas A&M University–Corpus Christi, Corpus Christi, TX",27.7127514,-97.3233877,"Texas A&M University-Corpus Christi, Seagull Lane, Corpus Christi, Nueces County, Texas, 78412, United States",OK
+nominatim,"Southeast Missouri State University, Cape Girardeau, MO",37.3175802,-89.5284899,"Southeast Missouri State University, Village Drive, Cape Girardeau, Cape Girardeau County, Missouri, 63701, United States",OK
+nominatim,"Arizona State University, Tempe, AZ",33.4213174,-111.9331631,"Arizona State University, 1151, South Forest Avenue, Tempe, Maricopa County, Arizona, 85281, United States",OK
+nominatim,"Fairleigh Dickinson University, Metropolitan Campus, Hackensack, NJ",NA,NA,NA,ZERO_RESULTS
+nominatim,"Texas Southern University, Houston, TX",29.7209058,-95.3596267,"Texas Southern University, Cuney Drive, Cuney Homes, Third Ward, Houston, Harris County, Texas, 77004, United States",OK
+nominatim,"University of Iowa, Iowa City, IA",41.6311024,-91.540752,"University of Iowa, McCollister Boulevard, Iowa City, Johnson County, Iowa, 52246, United States",OK
+nominatim,"Oral Roberts University, Tulsa, OK",36.0508252,-95.9521355,"Oral Roberts University, East 75th Street South, Walnut Creek, Tulsa, Oklahoma, 74136, United States",OK
+nominatim,"Furman University, Greenville, SC",34.9257744,-82.4385258,"Furman University, 3300, Poinsett Highway, North Village, Travelers Rest, Greenville County, South Carolina, 29613, United States",OK
+nominatim,"Northern Kentucky University, Highland Heights, KY",39.0346853,-84.4659598,"Northern Kentucky University, Alexandria Pike, Highland Heights, Campbell County, Kentucky, 41099, United States",OK
+nominatim,"West Virginia University, Morgantown, WV",39.6348398,-79.9542095,"West Virginia University, 1st Street, Sunnyside, Morgantown, Monongalia County, West Virginia, 26505, United States",OK
+nominatim,"Pennsylvania State University, University Park, PA",40.8128971,-77.8710571,"Penn State University, 201, South Corl Street, Struble, Ferguson Township, Centre County, Pennsylvania, 16802, United States",OK
+nominatim,"Princeton University, Princeton, NJ",40.3386752,-74.6583655,"Princeton University, Palmer Square West, Palmer Square, Princeton Center, Princeton, Mercer County, New Jersey, 08540, United States",OK
+nominatim,"University of Louisiana at Lafayette, Lafayette, LA",30.2117256,-92.0195772,"University of Louisiana at Lafayette, Rue Congres Est, Arbolada Addition, Lafayette, Lafayette Parish, Louisiana, 70501, United States",OK
+nominatim,"University of North Carolina at Asheville, Asheville, NC",35.6163156,-82.5676257,"University of North Carolina at Asheville, Klondyke Avenue, Asheville, Buncombe County, North Carolina, 28801, United States",OK
+nominatim,"University of California, Santa Barbara, Santa Barbara, CA",34.4146025,-119.84581,"University of California, Santa Barbara, 552, to Baggage Claim, Santa Barbara, Santa Barbara County, California, 93106, United States",OK
+nominatim,"Iona University, New Rochelle, NY",40.9272305,-73.7856909,"Iona University, 715;45, Summit Avenue, Pine Brook, Beechmont, New Rochelle, Westchester County, New York, 10801, United States",OK
+nominatim,"Indiana University Bloomington, Bloomington, IN",39.1802358,-86.5093526,"Indiana University Bloomington, Blue Ridge Trail, Bloomington, Monroe County, Indiana, 47406, United States",OK
+nominatim,"Kent State University, Kent, OH",41.1441814,-81.3398329,"Kent State University, Horning Road, Rockton Heights, Kent, Franklin Township, Portage County, Ohio, 44242, United States",OK
+nominatim,"Kansas State University, Manhattan, KS",39.2086412,-96.5884966,"Kansas State University, Stone Post Road, Manhattan, Riley County, Kansas, 66506, United States",OK
+nominatim,"Providence College, Providence, RI",41.8442938,-71.4354886,"Providence College, 1, Cunningham Square, Providence, Providence County, Rhode Island, 02918, United States",OK
+nominatim,"University of Miami, Coral Gables, FL",25.7172725,-80.2787069,"University of Miami, Stanford Drive, Coral Gables, Miami-Dade County, Florida, 33124, United States",OK
+nominatim,"University of Southern California, Los Angeles, CA",34.021869,-118.2858579,"University of Southern California, South Flower Street, University Park, Historic South-Central, Los Angeles, Los Angeles County, California, 90089, United States",OK
+nominatim,"Kennesaw State University, Kennesaw, GA",34.0383452,-84.5831053,"Kennesaw State University, 1000, Chastain Road, Kennesaw, Cobb County, Georgia, 30144, United States",OK
+nominatim,"University of Wyoming, Laramie, WY",41.314986,-105.5644551,"University of Wyoming, 1000, East University Avenue, Downtown Laramie, Laramie, Albany County, Wyoming, 82071, United States",OK
+nominatim,"University of Notre Dame, Notre Dame, IN",41.7045677,-86.2382203,"University of Notre Dame du Lac, Hansel Lane, Notre Dame, Saint Joseph County, Indiana, 46556, United States",OK
+nominatim,"Rutgers University–New Brunswick, New Brunswick, NJ",40.496895,-74.4490361,"Rutgers School of Dental Medicine at The Aspire, 135, Somerset Street, New Brunswick, Middlesex County, New Jersey, 08901, United States",OK
+nominatim,"Wright State University, Dayton, OH",39.7842039,-84.0567799,"Wright State University, 3640, Colonel Glenn Highway, Dayton, Bath Township, Greene County, Ohio, 45435, United States",OK
+nominatim,"Georgia State University, Atlanta, GA",33.7535889,-84.3854209,"Georgia State University, 33, Gilmer Street Southeast, Five Points, Atlanta, Fulton County, Georgia, 30303, United States",OK
+nominatim,"Murray State University, Murray, KY",36.6129699,-88.322088,"Murray State University, North 15th Street, Five Points, Murray, Calloway County, Kentucky, 42071, United States",OK
+nominatim,"University of San Francisco, San Francisco, CA",37.7793627,-122.4514473,"University of San Francisco, 2130, Fulton Street, North of Panhandle, Haight-Ashbury, San Francisco, California, 94117, United States",OK
+nominatim,"New Mexico State University, Las Cruces, NM",32.2729032,-106.7434927,"New Mexico State University, 1780, East University Avenue, Las Cruces, Doña Ana County, New Mexico, 88003, United States",OK
+nominatim,"University of Richmond, Richmond, VA",37.5758797,-77.5412837,"University of Richmond, 28, Westhampton Way, Richmond, Virginia, 23173, United States",OK
+nominatim,"Jacksonville State University, Jacksonville, AL",33.8249359,-85.7641095,"Jacksonville State University, 700, Pelham Road North, Eastwood, Jacksonville, Calhoun County, Alabama, 36265, United States",OK
+nominatim,"California State University, Fullerton, Fullerton, CA",33.8830939,-117.8852152,"California State University Fullerton, 800, North State College Boulevard, Fullerton, Orange County, California, 92831, United States",OK
+nominatim,"University of Tennessee at Chattanooga, Chattanooga, TN",NA,NA,NA,ZERO_RESULTS
+nominatim,"Louisiana State University, Baton Rouge, LA",30.4062005,-91.1854129,"Louisiana State University, Burbank Drive, University South, Baton Rouge, East Baton Rouge Parish, Louisiana, 70803, United States",OK
+nominatim,"Davidson College, Davidson, NC",35.5032193,-80.8339303,"Davidson College, Williams Road, Downtown, Davidson, Mecklenburg County, North Carolina, 28123, United States",OK
+nominatim,"Ohio State University, Columbus, OH",40.0056982,-83.0286573,"The Ohio State University, 281, West Lane Avenue, Upper Arlington Historic District, Columbus, Franklin County, Ohio, 43210, United States",OK
+nominatim,"Loyola University Chicago, Chicago, IL",41.9990955,-87.6572748,"Loyola University Chicago, 1032, West Sheridan Road, Rogers Park, Chicago, Rogers Park Township, Cook County, Illinois, 60660, United States",OK
+nominatim,"Seton Hall University, South Orange, NJ",40.7433314,-74.2468921,"Seton Hall University, Seton Drive, South Orange, Essex County, New Jersey, 07106, United States",OK
+nominatim,"Virginia Polytechnic Institute and State University, Blacksburg, VA",37.2219268,-80.4272818,"Virginia Tech, 800, Drillfield Drive, Blacksburg, Montgomery County, Virginia, 24061, United States",OK
+nominatim,"Villanova University, Villanova, PA",40.0396086,-75.3395217,"Villanova University Police, East County Line Road, Villanova, Rosemont, Radnor Township, Delaware County, Pennsylvania, 19085, United States",OK
+nominatim,"University of Delaware, Newark, DE",39.6802837,-75.7530984,"University of Delaware, West Park Place, Studio Green, Newark, New Castle County, Delaware, 19716, United States",OK
+nominatim,"Wichita State University, Wichita, KS",37.719343,-97.2898878,"Wichita State University, 1845, Fairmount Street, Wichita, Sedgwick County, Kansas, 67260, United States",OK
+nominatim,"Appalachian State University, Boone, NC",36.2113525,-81.6860913,"Appalachian State University, 287, Rivers Street, Grandview Heights, Boone, Watauga County, North Carolina, 28608, United States",OK
+nominatim,"Cleveland State University, Cleveland, OH",41.5025834,-81.6750871,"Cleveland State University, 2121, Euclid Avenue, Downtown Cleveland, Cleveland, Cuyahoga County, Ohio, 44115, United States",OK
+nominatim,"Drexel University, Philadelphia, PA",39.9545335,-75.1865653,"Drexel University, 3141, Chestnut Street, University City, West Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19104, United States",OK
+nominatim,"Georgia Institute of Technology, Atlanta, GA",33.7760948,-84.3988077,"Georgia Tech, Techwood Drive Northwest, Atlanta, Fulton County, Georgia, 30332, United States",OK
+nominatim,"University of North Texas, Denton, TX",33.2099083,-97.1514715,"University of North Texas, 1155, Union Circle, Denton, Denton County, Texas, 76203, United States",OK
+nominatim,"Oklahoma State University, Stillwater, OK",36.1313523,-97.0890651,"Oklahoma State University, Stillwater, Payne County, Oklahoma, United States",OK
+nominatim,"Oregon State University, Corvallis, OR",44.563056,-123.2839234,"Oregon State University, 1500, Southwest Jefferson Way, Corvallis, Benton County, Oregon, 97331, United States",OK
+nominatim,"Syracuse University, Syracuse, NY",43.0171129,-76.1185536,"Syracuse University, Skytop Road, Skytop, City of Syracuse, Onondaga County, New York, 13210, United States",OK
+nominatim,"Winthrop University, Rock Hill, SC",34.9391203,-81.0324911,"Winthrop University, Camden Avenue, Boyd Hill, Rock Hill, York County, South Carolina, 29732, United States",OK
+nominatim,"Abilene Christian University, Abilene, TX",32.4699728,-99.7073595,"Abilene Christian University, 1600, Newcastle Drive, University Hills, Abilene, Taylor County, Texas, 79699, United States",OK
+nominatim,"Georgetown University, Washington, DC",38.9089393,-77.0745796,"Georgetown University, 3700, O Street Northwest, Georgetown, Ward 2, Washington, District of Columbia, 20057, United States",OK
+nominatim,"Florida State University, Tallahassee, FL",30.442216,-84.297453,"Florida State University, 600, West College Avenue, Tallahassee, Leon County, Florida, 32306, United States",OK
+nominatim,"University of North Carolina at Greensboro, Greensboro, NC",36.0683549,-79.8105666,"University of North Carolina - Greensboro, 1400, Spring Garden Street, Greensboro, Guilford County, North Carolina, 27412, United States",OK
+nominatim,"Eastern Washington University, Cheney, WA",47.4910113,-117.5842545,"Eastern Washington University, 526, 5th Street, Cheney, Spokane County, Washington, 99004, United States",OK
+nominatim,"Saint Bonaventure University, Saint Bonaventure, NY",NA,NA,NA,ZERO_RESULTS
+nominatim,"Ohio University, Athens, OH",39.3241782,-82.1015648,"Ohio University, South Shafer Street, Athens, Athens Township, Athens County, Ohio, 45701, United States",OK
+nominatim,"Belmont University, Nashville, TN",36.1327716,-86.7925822,"Belmont University, 16th Avenue South, Nashville, Davidson County, Middle Tennessee, Tennessee, 37212, United States",OK
+nominatim,"Temple University, Philadelphia, PA",39.981188,-75.1562828,"Temple University, 1801, North Broad Street, Stanton, North Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19122, United States",OK
+nominatim,"Prairie View A&M University, Prairie View, TX",30.0960955,-95.9870007,"Prairie View A&M University, 700, University Drive, Prairie View, Waller County, Texas, 77446, United States",OK
+nominatim,"North Dakota State University, Fargo, ND",46.897155,-96.8182654,"North Dakota State University, 12th Avenue North, Fargo, Cass County, North Dakota, 58102, United States",OK
+nominatim,"North Carolina Central University, Durham, NC",35.973209,-78.8975505,"North Carolina Central University, Fitzgerald Avenue, Durham, Durham County, North Carolina, 27707, United States",OK
+nominatim,"Northeastern University, Boston, MA",42.3389515,-71.0893854,"Northeastern University, 360, Huntington Avenue, Fenway-Kenmore, Boston, Suffolk County, Massachusetts, 02115, United States",OK
+nominatim,"Bradley University, Peoria, IL",40.6981131,-89.6155139,"Bradley University, 1501, West Bradley Avenue, Cottage District, Peoria, Peoria County, Illinois, 61625, United States",OK
+nominatim,"University of Minnesota, Minneapolis, MN",44.9863418,-93.1794451,"University of Minnesota, Twin Cities Campus, Northeast Pierce Street, Northeast Park, Northeast, Falcon Heights, Hennepin County, Minnesota, 55455, United States",OK
+nominatim,"Old Dominion University, Norfolk, VA",36.8862699,-76.3097248,"Old Dominion University, 5115, Hampton Boulevard, Larchmont, Norfolk, Virginia, 23529, United States",OK
+nominatim,"University at Buffalo, Buffalo, NY",42.9002153,-78.869362,"University at Buffalo, High Street, Buffalo Niagara Medical Campus, Downtown, Buffalo, Erie County, New York, 14204, United States",OK
+nominatim,"University of Cincinnati, Cincinnati, OH",39.1314079,-84.5205867,"University of Cincinnati, Clifton Avenue, Uptown Cincinnati, University Heights, Clifton Heights–University Heights–Fairview, Cincinnati, Hamilton County, Ohio, 45221, United States",OK
+nominatim,"University of California, Irvine, Irvine, CA",33.6429469,-117.8401606,"University of California, Irvine, Shady Canyon, The Highlands, Turtle Rock, Irvine, Orange County, California, 92603, United States",OK
+nominatim,"University of Central Florida, Orlando, FL",28.599591,-81.1971284,"University of Central Florida, 4000, Central Florida Boulevard, Orlando, Orange County, Florida, 32816, United States",OK
+nominatim,"Gardner–Webb University, Boiling Springs, NC",35.2478295,-81.670238,"Gardner-Webb University, 110, South Main Street, Boiling Springs, Cleveland County, North Carolina, 28017, United States",OK
+nominatim,"Saint Louis University, Saint Louis, MO",38.635359,-90.231845,"Saint Louis University, 1, North Grand Boulevard, Midtown, Saint Louis, Missouri, 63103, United States",OK
+nominatim,"University of Washington, Seattle, WA",47.6554303,-122.3001692,"University of Washington, 1410, Northeast Campus Parkway, West Campus, University District, Seattle, King County, Washington, 98195, United States",OK
+nominatim,"Radford University, Radford, VA",37.1369987,-80.5497604,"Radford University, 801, East Main Street, East Radford, Radford, Virginia, 24142, United States",OK
+nominatim,"Long Island University, Brooklyn & Brookville, NY",NA,NA,NA,ZERO_RESULTS
+nominatim,"University of Pennsylvania, Philadelphia, PA",39.9522148,-75.1955729,"University of Pennsylvania, 1, Walnut Street, University City, West Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19104, United States",OK
+nominatim,"University of Rhode Island, Kingston, RI",41.4875099,-71.5343116,"University of Rhode Island, Old North Road, Kingston, South Kingstown, South County, Rhode Island, 02881, United States",OK
+nominatim,"Stephen F. Austin State University, Nacogdoches, TX",31.623554,-94.6434449,"Stephen F. Austin State University, 1936, North Street, Nacogdoches, Nacogdoches County, Texas, 75965, United States",OK
+nominatim,"Butler University, Indianapolis, IN",39.8407191,-86.1737494,"Butler University, Westfield Boulevard Trail, Indianapolis, Washington Township, Marion County, Indiana, 46208, United States",OK
+nominatim,"Marshall University, Huntington, WV",38.4236258,-82.4274024,"Marshall University, 1, John Marshall Drive, Huntington, Cabell County, West Virginia, 25755, United States",OK
+nominatim,"Bucknell University, Lewisburg, PA",40.9515356,-76.8879603,"Bucknell University, University Avenue, Lewisburg, Union County, Pennsylvania, 17837, United States",OK
+nominatim,"University of Maryland, Baltimore County, Catonsville, MD",39.252377,-76.7089181,"University of Maryland Baltimore County, 1000, Hilltop Circle, Baltimore, Baltimore County, Maryland, 21250, United States",OK
+nominatim,"Wake Forest University, Winston-Salem, NC",36.133893,-80.2755578,"Wake Forest University, 1834, Wake Forest Road, Brookwood, Winston-Salem, Forsyth County, North Carolina, 27109, United States",OK
+nominatim,"Louisiana State University New Orleans, New Orleans, LA",29.9911944,-90.0835067,"Louisiana State University School of Dentistry, Tensas Street, Faubourg St. John, New Orleans, Orleans Parish, Louisiana, 70119, United States",OK
+nominatim,"University of California, Davis, Davis, CA",38.5337904,-121.7907544,"University of California, Davis, 1, University Avenue, Davis, Yolo County, California, 95616, United States",OK
+nominatim,"University of North Dakota, Grand Forks, ND",47.9265412,-97.0721209,"University of North Dakota, North 42nd Street, Grand Forks, Grand Forks County, North Dakota, 58202, United States",OK
+nominatim,"East Tennessee State University, Johnson City, TN",36.3024236,-82.3692822,"East Tennessee State University, 1276, Gilbreath Drive, Buckstone Hills, Johnson City, Washington County, East Tennessee, Tennessee, 37614, United States",OK
+nominatim,"Florida Gulf Coast University, Fort Myers, FL",26.4636478,-81.7747246,"Florida Gulf Coast University, 10501, FGCU Boulevard South, South Village, Fort Myers, Lee County, Florida, 33965, United States",OK
+nominatim,"Middle Tennessee State University, Murfreesboro, TN",35.8486008,-86.3609036,"Middle Tennessee State University, 1301, East Main Street, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37132, United States",OK
+nominatim,"Southern Methodist University, Dallas, TX",32.8418011,-96.7815281,"Southern Methodist University, 6425, Bishop Boulevard, University Park, Dallas County, Texas, 75205, United States",OK
+nominatim,"College of the Holy Cross, Worcester, MA",42.2366865,-71.8070248,"College of the Holy Cross, 1, College Street, College Hill, Quinsigamond Village, Worcester, Worcester County, Massachusetts, 01610, United States",OK
+nominatim,"Southern University, Baton Rouge, Baton Rouge, LA",30.5258157,-91.194946,"Southern University and A&M College, Rosenwald Road, Elm Grove Garden, Baton Rouge, East Baton Rouge Parish, Louisiana, 70807, United States",OK
+nominatim,"University of Tulsa, Tulsa, OK",36.1523306,-95.9459602,"University of Tulsa, East 4th Street South, Kendall-Whittier, Tulsa, Oklahoma, 74104, United States",OK
+nominatim,"University of Arkansas at Little Rock, Little Rock, AR",34.7223681,-92.3383026,"University of Arkansas At Little Rock, 2801, Trojan Way North, College Terrace, Oak Forest, Little Rock, Big Rock Township, Pulaski County, Arkansas, 72204, United States",OK
+nominatim,"Austin Peay State University, Clarksville, TN",36.5342965,-87.3543085,"Austin Peay State University, 601, College Street, Clarksville, Montgomery County, Middle Tennessee, Tennessee, 37044, United States",OK
+nominatim,"Stony Brook University, Stony Brook, NY",40.9090809,-73.1205518,"Stony Brook University, Stony Brook, Town of Brookhaven, Suffolk County, New York, United States",OK
+nominatim,"University of Utah, Salt Lake City, UT",40.7628137,-111.8368719,"University of Utah, 201, Presidents Circle, Salt Lake City, Salt Lake County, Utah, 84112, United States",OK
+nominatim,"California State University, Fresno, Fresno, CA",36.8210007,-119.7372795,"California State University, Fresno, 5241, North Maple Avenue, Fresno, Fresno County, California, 93740, United States",OK
+nominatim,"Hampton University, Hampton, VA",37.0210096,-76.3386255,"Hampton University, 100, East Queen Street, East Hampton, Hampton, Virginia, 23668, United States",OK
+nominatim,"University of Hawaiʻi at Mānoa, Honolulu, HI",21.2982795,-157.8186932,"University of Hawaiʻi at Mānoa, 2500, Campus Road, Lower Mānoa, Mānoa, East Honolulu, Honolulu, Honolulu County, Hawaii, 96822, United States",OK
+nominatim,"University of California, Berkeley, Berkeley, CA",37.8707751,-122.2656754,"University of California, The Crescent, Downtown Berkeley, Berkeley, Alameda County, California, 94704, United States",OK
+nominatim,"University of Northern Iowa, Cedar Falls, IA",42.5102697,-92.4630553,"University of Northern Iowa, 1227, West 27th Street, Cedar Falls, Black Hawk County, Iowa, 50614, United States",OK
+nominatim,"California State University, Bakersfield, Bakersfield, CA",35.3493892,-119.1033969,"California State University Bakersfield, Don Hart Drive East, Bakersfield, Kern County, California, 93311, United States",OK
+nominatim,"Saint Joseph's University, Philadelphia, PA",39.9965297,-75.2415117,"Saint Joseph's University, Drexel Road, Overbrook, West Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19066, United States",OK
+nominatim,"University of Wisconsin–Green Bay, Green Bay, WI",44.526527,-87.9073466,"University of Wisconsin Green Bay, 2420, Nicolet Drive, Green Bay, Brown County, Wisconsin, 54311, United States",OK
+nominatim,"Weber State University, Ogden, UT",41.1920906,-111.9391269,"Weber State University, 3848, Harrison Boulevard, Ogden, Weber County, Utah, 84408, United States",OK
+nominatim,"Manhattan University, Riverdale, NY",NA,NA,NA,ZERO_RESULTS
+nominatim,"University of North Florida, Jacksonville, FL",30.2689865,-81.5096561,"University of North Florida, 1, Butler Boulevard, Jacksonville, Duval County, Florida, 32224, United States",OK
+nominatim,"Harvard University, Cambridge, MA",42.3791064,-71.1196785,"Harvard Law School, 1585, Massachusetts Avenue, Baldwin, Cambridge, Middlesex County, Massachusetts, 02138, United States",OK
+nominatim,"Lafayette College, Easton, PA",40.6986698,-75.209255,"Lafayette College, 730, High Street, College Hill, Easton, Northampton County, Pennsylvania, 18042, United States",OK
+nominatim,"Valparaiso University, Valparaiso, IN",41.4629628,-87.044689,"Valparaiso University, East Lincolnway, Valparaiso, Porter County, Indiana, 46383, United States",OK
+nominatim,"University at Albany, Albany, NY",42.6840271,-73.8258773,"University at Albany, The State University of New York, City of Albany, Albany County, New York, 12222, United States",OK
+nominatim,"Coastal Carolina University, Conway, SC",33.7953227,-79.0126825,"Coastal Carolina University, 100, Chanticleer Drive West, Conway, Horry County, South Carolina, 29528, United States",OK
+nominatim,"California Polytechnic State University, San Luis Obispo, San Luis Obispo, CA",35.3074623,-120.6646483,"California Polytechnic State University, 1, Grand Avenue, San Luis Obispo County, California, 93407, United States",OK
+nominatim,"Western Michigan University, Kalamazoo, MI",42.2832928,-85.6102812,"Western Michigan University, 1903, West Michigan Avenue, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",OK
+nominatim,"University of Wisconsin–Milwaukee, Milwaukee, WI",43.077639,-87.8819425,"University of Wisconsin-Milwaukee, 2200, East Kenwood Boulevard, Cambridge Woods, East Side, Milwaukee, Milwaukee County, Wisconsin, 53211, United States",OK
+nominatim,"Eastern Kentucky University, Richmond, KY",37.7341619,-84.3011984,"Eastern Kentucky University, Bradbury Pointe Drive, Richmond, Madison County, Kentucky, 40475, United States",OK
+nominatim,"George Washington University, Washington, DC",38.899865,-77.0474485,"George Washington University, Ward 2, Washington, District of Columbia, United States",OK
+nominatim,"Mercer University, Macon, GA",32.8289341,-83.6506702,"Mercer University, Stadium Drive, Unionville, Macon, Bibb County, Georgia, 31207, United States",OK
+nominatim,"Stanford University, Stanford, CA",37.4313138,-122.1693654,"Stanford University, 450, Jane Stanford Way, Escondido Village, Stanford, Santa Clara County, California, 94305, United States",OK
+nominatim,"University of Massachusetts Amherst, Amherst, MA",42.3893259,-72.5283614,"University of Massachusetts Amherst, Maplewood Drive, East Amherst, Amherst, Hampshire County, Massachusetts, 01002, United States",OK
+nominatim,"North Carolina A&T State University, Greensboro, NC",NA,NA,NA,ZERO_RESULTS
+nominatim,"La Salle University, Philadelphia, PA",40.0376298,-75.1540025,"La Salle University, Church Lane, East Germantown, Northwest Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19138, United States",OK
+nominatim,"University of Nevada, Las Vegas, Paradise, NV",36.1079411,-115.1439051,"University of Nevada, Las Vegas, 4505, South Maryland Parkway, Midtown UNLV, Las Vegas, Clark County, Nevada, 89154, United States",OK
+nominatim,"Northwestern State University, Natchitoches, LA",31.7473401,-93.0989873,"Northwestern State University, 175, Sam Sibley Drive, Natchitoches, Natchitoches Parish, Louisiana, 71497, United States",OK
+nominatim,"University of the Pacific, Stockton, CA",37.9804238,-121.3128472,"University of the Pacific, 3601, Pacific Avenue, Stockton, San Joaquin County, California, 95211, United States",OK
+nominatim,"Mississippi Valley State University, Itta Bena, MS",NA,NA,NA,ZERO_RESULTS
+nominatim,"University of South Florida, Tampa, FL",28.0599999,-82.4138362,"University of South Florida, 4202, East Fowler Avenue, Tampa, Hillsborough County, Florida, 33620, United States",OK
+nominatim,"Lamar University, Beaumont, TX",30.0388947,-94.0758929,"Lamar University, 4400, South Martin Luther King Junior Parkway, Zummo, Spindletop, Beaumont, Jefferson County, Texas, 77705, United States",OK
+nominatim,"University of Southern Mississippi, Hattiesburg, MS",31.3292985,-89.3364747,"University of Southern Mississippi, 118, College Drive, Hattiesburg, Forrest County, Mississippi, 39406, United States",OK
+nominatim,"Loyola University Maryland, Baltimore, MD",39.3483538,-76.6159318,"Loyola University Maryland, 4501, North Charles Street, Loyola/Notre Dame, Greater Roland Park, Baltimore, Maryland, 21210, United States",OK
+nominatim,"University of Detroit Mercy, Detroit, MI",42.4140329,-83.1378653,"University of Detroit Mercy, 4001, West McNichols Road, Detroit, Wayne County, Michigan, 48221, United States",OK
+nominatim,"Lehigh University, Bethlehem, PA",40.6068028,-75.3782488,"Lehigh University, Library Drive, South Bethlehem, Bethlehem, Northampton County, Pennsylvania, 18015, United States",OK
+nominatim,"University of Texas at San Antonio, San Antonio, TX",NA,NA,NA,ZERO_RESULTS
+nominatim,"University of Northern Colorado, Greeley, CO",40.4028503,-104.7017242,"University of Northern Colorado, 501, 20th Street, Jackson Field, Greeley, Weld County, Colorado, 80631, United States",OK
+nominatim,"George Mason University, Fairfax, VA",38.8313333,-77.3079884,"George Mason University, 4400, University Drive, George Mason, Fairfax County, Virginia, 22030, United States",OK
+nominatim,"Boston University, Boston, MA",42.3504215,-71.1032247,"Boston University, Storrow Drive, Landsdown, Fenway-Kenmore, Boston, Suffolk County, Massachusetts, 02215, United States",OK
+nominatim,"Indiana State University, Terre Haute, IN",39.4709168,-87.4092058,"Indiana State University, 200, North 7th Street, Terre Haute, Vigo County, Indiana, 47809, United States",OK
+nominatim,"University of Arkansas at Pine Bluff, Pine Bluff, AR",34.2510696,-92.0289075,"University of Arkansas at Pine Bluff, North Marion Drive, Pine Bluff, Jefferson County, Arkansas, 71601, United States",OK
+nominatim,"Sam Houston State University, Huntsville, TX",30.7133471,-95.5449136,"Sam Houston State University, 1905, University Avenue, Huntsville, Walker County, Texas, 77340, United States",OK
+nominatim,"University of Texas at El Paso, El Paso, TX",NA,NA,NA,ZERO_RESULTS
+nominatim,"Cornell University, Ithaca, NY",42.452916,-76.4800635,"Cornell University, Town of Dryden, City of Ithaca, Tompkins County, New York, 14850, United States",OK
+nominatim,"Siena University, Loudonville, NY",NA,NA,NA,ZERO_RESULTS
+nominatim,"Morgan State University, Baltimore, MD",39.3446663,-76.5836094,"Morgan State University, 1700, East Cold Spring Lane, Northwood, Baltimore, Maryland, 21251, United States",OK
+nominatim,"Hackensack, NJ",40.8870781,-74.0410667,"Hackensack, Bergen County, New Jersey, 07601, United States",OK
+nominatim,"Chattanooga, TN",35.0457219,-85.3094883,"Chattanooga, Hamilton County, East Tennessee, Tennessee, United States",OK
+nominatim,"Saint Bonaventure, NY",42.08047,-78.4772369,"Saint Bonaventure, Town of Allegany, Cattaraugus County, New York, 14778, United States",OK
+nominatim,"Brooklyn & Brookville, NY",NA,NA,NA,ZERO_RESULTS
+nominatim,"Riverdale, NY",40.90056,-73.90639,"Riverdale, The Bronx, Bronx County, New York, 10471, United States",OK
+nominatim,"Greensboro, NC",36.0726355,-79.7919754,"Greensboro, Guilford County, North Carolina, United States",OK
+nominatim,"Itta Bena, MS",33.4951269,-90.3229458,"Itta Bena, Leflore County, Mississippi, 38941, United States",OK
+nominatim,"San Antonio, TX",29.4246002,-98.4951405,"San Antonio, Bexar County, Texas, United States",OK
+nominatim,"El Paso, TX",31.7601001,-106.4870476,"El Paso, El Paso County, Texas, United States",OK
+nominatim,"Loudonville, NY",42.7032355,-73.7636489,"Loudonville, Town of Colonie, Albany County, New York, United States",OK
+geoapify,"University of Dayton Arena, Dayton, OH",39.7355245,-84.1998363,"University of Dayton Arena, 1801 South Edwin C. Moses Boulevard, Dayton, OH 45417, United States of America",OK
+geoapify,"Amica Mutual Pavilion, Providence, RI",41.8236194,-71.4180896,"Amica Mutual Pavilion, 1 Sabin Street, Providence, RI 02902, United States of America",OK
+geoapify,"Rupp Arena, Lexington, KY",38.0494124,-84.5023586,"Rupp Arena, 432 West Vine Street, Lexington, KY 40507, United States of America",OK
+geoapify,"Intrust Bank Arena, Wichita, KS",37.6833852,-97.3319986,"Intrust Bank Arena, East English Street, Wichita, KS 67202, United States of America",OK
+geoapify,"Ball Arena, Denver, CO",39.7486838,-105.007544,"Ball Arena, 1000 Chopper Circle, Denver, CO 80204, United States of America",OK
+geoapify,"Rocket Arena, Cleveland, OH",41.4966862,-81.6885754,"Rocket Arena, 1 Huron Road East, Downtown Cleveland, Cleveland, OH 44115, United States of America",OK
+geoapify,"Fiserv Forum, Milwaukee,",43.0450096,-87.9174871,"Fiserv Forum, 1111 North Vel R. Phillips Avenue, Milwaukee, WI 53203, United States of America",OK
+geoapify,"Alamodome, San Antonio, TX",29.4168923,-98.4788949,"Alamodome, 100 Montana Street, San Antonio, TX 78203, United States of America",OK
+geoapify,"Spectrum Center, Charlotte, NC",35.225098,-80.8391541,"Spectrum Center, 333 East Trade Street, Charlotte, NC 28202, United States of America",OK
+geoapify,"CHI Health Center, Omaha, NE",41.2636669,-95.9279385,"CHI Health Center Omaha, 455 North 10th Street, Omaha, NE 68102, United States of America",OK
+geoapify,"PPG Paints Arena, Pittsburgh, PA",40.4395912,-79.9895408,"PPG Paints Arena, 1001 Fifth Avenue, Pittsburgh, PA 15219, United States of America",OK
+geoapify,"Delta Center, Salt Lake City, UT",40.7683274,-111.9010551,"Delta Center, 301 South Temple, Salt Lake City, UT 84101, United States of America",OK
+geoapify,"Barclays Center, Brooklyn, NY",40.6825106,-73.9752519,"Barclays Center, 620 Atlantic Avenue, Brooklyn, New York, NY 11217, United States of America",OK
+geoapify,", Boston,",42.3588336,-71.0578303,"Boston, MA, United States of America",OK
+geoapify,", Dallas,",32.7762719,-96.7968559,"Dallas, TX, United States of America",OK
+geoapify,", Detroit,",42.3315509,-83.046640300000007,"Detroit, MI, United States of America",OK
+geoapify,", Los Angeles,",34.0536909,-118.242766,"Los Angeles, CA, United States of America",OK
+geoapify,"State Farm Stadium, Glendale, AZ",33.5277957,-112.2626719,"State Farm Stadium, 1 West Cardinals Drive, Glendale, AZ 85305, United States of America",OK
+geoapify,"Amway Center, Orlando, FL",28.5392739,-81.3840071,"Amway Center, South Hughey Avenue, Orlando, FL 32801, United States of America",OK
+geoapify,"Legacy Arena, Birmingham, AL",33.5237958,-86.8128958,"Legacy Arena, 19th Street North, Birmingham, AL 35234, United States of America",OK
+geoapify,"Wells Fargo Arena, Des Moines, IA",41.5845122,-93.6251203,"Wells Fargo, 7th Street, Des Moines, IA 50309, United States of America",OK
+geoapify,"Golden 1 Center, Sacramento, CA",38.5801405,-121.4995008,"Golden 1 Center, 500 David J Stern Walk, Sacramento, CA 95814, United States of America",OK
+geoapify,"MVP Arena, Albany, NY",42.6486276,-73.754719,"MVP Arena, 51 South Pearl Street, City of Albany, NY 12207, United States of America",OK
+geoapify,", New York,",43.1561681,-75.8449946,"New York, United States of America",OK
+geoapify,", Las Vegas,",36.1674263,-115.1484131,"Las Vegas, NV, United States of America",OK
+geoapify,", Louisville,",38.2542376,-85.759407,"Louisville, KY, United States of America",OK
+geoapify,", Kansas City,",39.100105,-94.5781416,"Kansas City, MO, United States of America",OK
+geoapify,"NRG Stadium, Houston, TX",29.6848581,-95.4108015,"NRG Stadium, 1 NRG Parkway, Houston, TX 77054, United States of America",OK
+geoapify,"Dickies Arena, Fort Worth, TX",32.7410656,-97.3684832,"Dickies Arena, 1911 Montgomery Street, Fort Worth, TX 76107, United States of America",OK
+geoapify,"Gainbridge Fieldhouse, Indianapolis, IN",39.7639331,-86.1555024,"Gainbridge Fieldhouse, 125 South Pennsylvania Street, Indianapolis, IN 46204, United States of America",OK
+geoapify,"KeyBank Center, Buffalo, NY",42.8751467,-78.8766359,"KeyBank Center, 1 Seymore H. Knox III Plaza, Buffalo, NY 14203, United States of America",OK
+geoapify,"Moda Center, Portland, OR",45.5315787,-122.6668337,"Moda Center, North Williams Avenue, Portland, OR 97240, United States of America",OK
+geoapify,"Bon Secours Wellness Arena, Greenville, SC",34.852706,-82.3915606,"Bon Secours Wellness Arena, 650 North Academy Street, Greenville, SC 29601, United States of America",OK
+geoapify,"Fiserv Forum, Milwaukee, WI",43.0450096,-87.9174871,"Fiserv Forum, 1111 North Vel R. Phillips Avenue, Milwaukee, WI 53203, United States of America",OK
+geoapify,"Viejas Arena, San Diego, CA",32.7738109,-117.0745404,"Viejas Arena, 5500 Canyon Crest Drive, San Diego, CA 92182, United States of America",OK
+geoapify,"Chase Center, San Francisco, CA",37.7679001,-122.3874223,"Chase Center, 1 Warriors Way, San Francisco, CA 94158, United States of America",OK
+geoapify,"AT&T Center, San Antonio, TX",29.4246002,-98.4951405,"San Antonio, TX, United States of America",OK
+geoapify,"Wells Fargo Center, Philadelphia, PA",39.9527237,-75.1635262,"Philadelphia, PA, United States of America",OK
+geoapify,"United Center, Chicago, IL",41.8806831,-87.6741851,"United Center, 1901 West Madison Street, Chicago, IL 60612, United States of America",OK
+geoapify,"Caesars Superdome, New Orleans, LA",29.9510489,-90.0823076,"Caesars Superdome, 1500 Sugar Bowl Drive, New Orleans, LA 70112, United States of America",OK
+geoapify,"XL Center, Hartford, CT",41.7661621,-72.6732726,"Hartford, CT, United States of America",OK
+geoapify,"VyStar Veterans Memorial Arena, Jacksonville, FL",30.3257439,-81.6449811,"VyStar Veterans Memorial Arena, 300 A. Philip Randolph Boulevard, Jacksonville, FL 32202, United States of America",OK
+geoapify,"Vivint Smart Home Arena, Salt Lake City, UT",40.74208,-111.859934,"Vivint Smart Home, Salt Lake City, UT 84105, United States of America",OK
+geoapify,"Colonial Life Arena, Columbia, SC",33.9947839,-81.0373546,"Colonial Life Arena, 801 Lincoln Street, Columbia, SC 29208, United States of America",OK
+geoapify,"Nationwide Arena, Columbus, OH",39.9691873,-83.00608,"Nationwide Arena, 200 West Nationwide Boulevard, Columbus, OH 43215, United States of America",OK
+geoapify,"BOK Center, Tulsa, OK",36.1526653,-95.9963745,"BOK Center, 200 South Denver Avenue West, Downtown Tulsa, Tulsa, OK 74103, United States of America",OK
+geoapify,"SAP Center, San Jose, CA",37.3328604,-121.9012247,"SAP Center, 525 West Santa Clara Street, San Jose, CA 95113, United States of America",OK
+geoapify,"Honda Center, Anaheim, CA",33.8078316,-117.876534,"Honda Center, 2695 East Katella Avenue, Anaheim, CA 92806, United States of America",OK
+geoapify,"KFC Yum! Center, Louisville, KY",38.2576964,-85.7538599,"KFC Yum! Center, 1 Escalator to Upper Suites, Louisville, KY 40202, United States of America",OK
+geoapify,"Capital One Arena, Washington, DC",38.8981883,-77.0209378,"Capital One Arena, 601 F Street Northwest, Washington, DC 20004, United States of America",OK
+geoapify,"Sprint Center, Kansas City, MO",39.100105,-94.5781416,"Kansas City, MO, United States of America",OK
+geoapify,"U.S. Bank Stadium, Minneapolis, MN",44.9751097,-93.2593387,"U.S. Bank Stadium, US Bank Stadium Station, Minneapolis, MN 55415, United States of America",OK
+geoapify,"American Airlines Center, Dallas, TX",32.7904894,-96.810283,"American Airlines Center, 2500 Victory Avenue, Dallas, TX 75219, United States of America",OK
+geoapify,"ExtraMile Arena, Boise, ID",43.6035694,-116.1989476,"ExtraMile Arena, 1401 South Bronco Lane, Boise, ID 83706, United States of America",OK
+geoapify,"Little Caesars Arena, Detroit, MI",42.3409774,-83.0549545,"Little Caesars Arena, 2645 Woodward Avenue, Detroit, MI 48201, United States of America",OK
+geoapify,"Bridgestone Arena, Nashville, TN",36.1589806,-86.7783819,"Bridgestone Arena, 501 Broadway, Downtown Nashville, Nashville, TN 37203, United States of America",OK
+geoapify,"Crypto.com Arena, Los Angeles, CA",34.0429979,-118.2671352,"Crypto.com Arena, 1111 South Figueroa Street, Los Angeles, CA 90015, United States of America",OK
+geoapify,"State Farm Arena, Atlanta, GA",33.7573698,-84.3963848,"State Farm Arena, 1, Atlanta, GA 30303, United States of America",OK
+geoapify,"TD Garden, Boston, MA",42.3662986,-71.0621622,"TD Garden, 100 Legends Way, Boston, MA 02114, United States of America",OK
+geoapify,"CHI Health Center Omaha, Omaha, NE",41.2636669,-95.9279385,"CHI Health Center Omaha, 455 North 10th Street, Omaha, NE 68102, United States of America",OK
+geoapify,"Bradley Center, Milwaukee, WI",43.0392485,-87.9134008,"Bradley Symphony Center, 212 West Wisconsin Avenue, Milwaukee, WI 53203, United States of America",OK
+geoapify,"Vivint Arena, Salt Lake City,",40.774154,-111.923032,"Concert Arena, Salt Lake City, UT 84116, United States of America",OK
+geoapify,"Bankers Life Fieldhouse, Indianapolis, IN",39.7683331,-86.1583502,"Indianapolis, IN, United States of America",OK
+geoapify,"Madison Square Garden, New York, NY",40.7505129,-73.9935159,"Madison Square Garden, 4 Pennsylvania Plaza, New York, NY 10001, United States of America",OK
+geoapify,"FedExForum, Memphis, TN",35.1382327,-90.0507689,"FedExForum, 191 Beale Street, Memphis, TN 38103, United States of America",OK
+geoapify,"University of Phoenix Stadium, Glendale, AZ",33.52778,-112.26278,"University of Phoenix Stadium, Glendale, AZ, United States of America",OK
+geoapify,"Jacksonville Veterans Memorial Arena, Jacksonville, FL",30.32556,-81.64472,"Jacksonville Veterans Memorial Arena, Jacksonville, FL 32202, United States of America",OK
+geoapify,"Consol Energy Center, Pittsburgh, PA",40.4406968,-80.0025666,"Pittsburgh, PA, United States of America",OK
+geoapify,"Time Warner Cable Arena, Charlotte, NC",35.2272086,-80.8430827,"Charlotte, NC, United States of America",OK
+geoapify,"CenturyLink Center Omaha, Omaha, NE",41.2587459,-95.9383758,"Omaha, NE, United States of America",OK
+geoapify,"KeyArena, Seattle, WA",47.6038321,-122.330062,"Seattle, WA, United States of America",OK
+geoapify,"Quicken Loans Arena, Cleveland, OH",41.49644,-81.6893,"Quicken Loans Arena, Tower City District, Cleveland, OH, United States of America",OK
+geoapify,"Staples Center, Los Angeles,",34.04333,-118.26694,"Staples Center, Downtown Los Angeles, Los Angeles, CA, United States of America",OK
+geoapify,"Carrier Dome, Syracuse, NY",43.03611,-76.13639,"Carrier Dome, Syracuse, NY 13210, United States of America",OK
+geoapify,"Lucas Oil Stadium, Indianapolis, IN",39.7590621,-86.1638376,"Lucas Oil Stadium, Indianapolis Cultural Trail, Indianapolis, IN 46206, United States of America",OK
+geoapify,"First Niagara Center, Buffalo, NY",42.8864163,-78.8781493,"Buffalo, NY, United States of America",OK
+geoapify,"Spokane Veterans Memorial Arena, Spokane, WA",47.6571934,-117.42351,"Spokane, WA, United States of America",OK
+geoapify,"PNC Arena, Raleigh, NC",35.7803977,-78.6390989,"Raleigh, NC, United States of America",OK
+geoapify,"Scottrade Center, St. Louis, MO",38.6254063,-90.190009,"Saint Louis, MO, United States of America",OK
+geoapify,"AT&T Stadium, Arlington, TX",32.7478503,-97.0928337,"AT&T Stadium, 1 AT&T Way, Arlington, TX 76011, United States of America",OK
+geoapify,"The Palace of Auburn Hills, Auburn Hills, MI",42.6875323,-83.2341028,"Auburn Hills, MI, United States of America",OK
+geoapify,"EnergySolutions Arena, Salt Lake City, UT",40.774154,-111.923032,"Concert Arena, Salt Lake City, UT 84116, United States of America",OK
+geoapify,"HP Pavilion, San Jose, CA",37.368035,-121.877669,"The Pavilion, San Jose Flea Market, San Jose, CA 95133, United States of America",OK
+geoapify,"Frank Erwin Center, Austin, TX",30.2769192,-97.7322018,"Permanently CLOSED: Frank Erwin Center, North Interstate 35, Austin, TX 78778, United States of America",OK
+geoapify,"Verizon Center, Washington, DC",38.89761,-77.02081,"Verizon Center, Downtown, Washington, DC, United States of America",OK
+geoapify,"Staples Center, Los Angeles, CA",34.04333,-118.26694,"Staples Center, Downtown Los Angeles, Los Angeles, CA, United States of America",OK
+geoapify,"Cowboys Stadium, Arlington, TX",32.74772,-97.09279,"Cowboys Stadium, Arlington, TX 76011, United States of America",OK
+geoapify,"Georgia Dome, Atlanta, GA",33.75761,-84.40076,"Georgia Dome, Atlanta, GA, United States of America",OK
+geoapify,"Rose Garden, Portland, OR",45.519326,-122.705112,"International Rose Test Garden, Arlington Heights, Portland, OR, United States of America",OK
+geoapify,"University Arena (""The Pit""), Albuquerque, NM",35.0841034,-106.650985,"Albuquerque, NM, United States of America",OK
+geoapify,"Greensboro Coliseum, Greensboro, NC",36.04377,-79.844682,"Baymont Greensboro/Coliseum, 2001 Veasley Street, Greensboro, NC 27407, United States of America",OK
+geoapify,"US Airways Center, Phoenix, AZ",33.4484367,-112.074141,"Phoenix, AZ, United States of America",OK
+geoapify,"Edward Jones Dome, St. Louis, MO",38.63283,-90.18844,"Edward Jones Dome, Columbus Square, St. Louis, MO, United States of America",OK
+geoapify,"Mercedes-Benz Superdome, New Orleans, LA",29.95076,-90.08146,"Mercedes - Benz Superdome, Central Business District, New Orleans, LA, United States of America",OK
+geoapify,"McKale Center, Tucson, AZ",32.2304278,-110.9459943,"McKale Memorial Center, Enke Drive, Tucson, AZ 85721, United States of America",OK
+geoapify,"Pepsi Center, Denver, CO",39.74866,-105.00745,"Pepsi Center, Denver, CO 80204, United States of America",OK
+geoapify,"Tampa Bay Times Forum, Tampa, FL",27.980486,-82.537891,"Tampa Bay Times, Tampa, FL 33607, United States of America",OK
+geoapify,"New Orleans Arena, New Orleans, LA",29.9461665,-90.0784417,"New Orleans, Pontchartrain Expy (HOV), New Orleans, LA 70113, United States of America",OK
+geoapify,"Prudential Center, Newark, NJ",40.7334302,-74.1711482,"Prudential Center, 25 Lafayette Street, Newark, NJ 07102, United States of America",OK
+geoapify,"Reliant Stadium, Houston, TX",29.68551,-95.41133,"Reliant Stadium, South Main, Houston, TX, United States of America",OK
+geoapify,"Dunkin' Donuts Center, Providence, RI",41.8239891,-71.4128343,"Providence, RI, United States of America",OK
+geoapify,"Ford Center, Oklahoma City, OK",35.46278,-97.51458,"Ford Center, Oklahoma City, OK, United States of America",OK
+geoapify,"HP Pavilion at San Jose, San Jose, CA",37.3361663,-121.890591,"San Jose, CA, United States of America",OK
+geoapify,"HSBC Arena, Buffalo, NY",42.9889409,-78.6975124,"HSBC, 8100 Transit Road, Buffalo, NY 14221, United States of America",OK
+geoapify,"Seattle, WA",47.6038321,-122.330062,"Seattle, WA, United States of America",OK
+geoapify,"Raleigh, NC",35.7803977,-78.6390989,"Raleigh, NC, United States of America",OK
+geoapify,"Milwaukee, WI",43.0386475,-87.9090751,"Milwaukee, WI, United States of America",OK
+geoapify,"Newark, NJ",40.735657,-74.1723667,"Newark, NJ, United States of America",OK
+geoapify,"San Francisco, CA",37.7879363,-122.4075201,"San Francisco, CA, United States of America",OK
+geoapify,"Atlanta, GA",33.7544657,-84.3898151,"Atlanta, GA, United States of America",OK
+geoapify,"Indianapolis, IN",39.7683331,-86.1583502,"Indianapolis, IN, United States of America",OK
+geoapify,"Spokane, WA",47.6571934,-117.42351,"Spokane, WA, United States of America",OK
+geoapify,"Memphis, TN",35.146026,-90.0517786,"Memphis, TN, United States of America",OK
+geoapify,"Los Angeles, CA",34.0536909,-118.242766,"Los Angeles, CA, United States of America",OK
+geoapify,"Boston, MA",42.3588336,-71.0578303,"Boston, MA, United States of America",OK
+geoapify,"Dallas, TX",32.7762719,-96.7968559,"Dallas, TX, United States of America",OK
+geoapify,"Detroit, MI",42.3315509,-83.046640300000007,"Detroit, MI, United States of America",OK
+geoapify,"Denver, CO",39.7392364,-104.984862,"Denver, CO, United States of America",OK
+geoapify,"Columbus, OH",39.9622601,-83.0007065,"Columbus, OH, United States of America",OK
+geoapify,"Greensboro, NC",36.0726355,-79.7919754,"Greensboro, NC, United States of America",OK
+geoapify,"Las Vegas, NV",36.1674263,-115.1484131,"Las Vegas, NV, United States of America",OK
+geoapify,"New York, NY",40.7127281,-74.0060152,"New York, NY, United States of America",OK
+geoapify,"Louisville, KY",38.2542376,-85.759407,"Louisville, KY, United States of America",OK
+geoapify,"Kansas City, MO",39.100105,-94.5781416,"Kansas City, MO, United States of America",OK
+geoapify,"West Lafayette, IN",40.4258686,-86.9080655,"West Lafayette, IN, United States of America",OK
+geoapify,"Bloomington, IN",39.1670396,-86.5342881,"Bloomington, IN, United States of America",OK
+geoapify,"Salt Lake City, UT",40.7596198,-111.886797,"Salt Lake City, UT, United States of America",OK
+geoapify,"Dayton, OH",39.7589478,-84.1916069,"Dayton, OH, United States of America",OK
+geoapify,"Des Moines, IA",41.5868654,-93.6249494,"Des Moines, IA, United States of America",OK
+geoapify,"Providence, RI",41.8239891,-71.4128343,"Providence, RI, United States of America",OK
+geoapify,"Brooklyn, NY",40.6526006,-73.9497211,"Brooklyn, New York, NY, United States of America",OK
+geoapify,"St. Louis, MO",38.6254063,-90.190009,"Saint Louis, MO, United States of America",OK
+geoapify,"Oklahoma City, OK",35.4729886,-97.5170536,"Oklahoma City, OK, United States of America",OK
+geoapify,"Anaheim, CA",33.8347516,-117.911732,"Anaheim, CA, United States of America",OK
+geoapify,"Philadelphia, PA",39.9527237,-75.1635262,"Philadelphia, PA, United States of America",OK
+geoapify,"Chicago, IL",41.8755616,-87.6244212,"Chicago, IL, United States of America",OK
+geoapify,"Houston, TX",29.7589382,-95.3676974,"Houston, TX, United States of America",OK

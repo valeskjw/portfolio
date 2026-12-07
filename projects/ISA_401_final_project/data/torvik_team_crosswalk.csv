@@ -1,0 +1,371 @@
+TorvikTeam,TeamID,MatchType
+Kansas,1242,automatic
+Memphis,1272,automatic
+UCLA,1417,automatic
+North Carolina,1314,automatic
+Wisconsin,1458,automatic
+Louisville,1257,automatic
+Duke,1181,automatic
+Texas,1400,automatic
+Georgetown,1207,automatic
+Washington St.,1450,automatic
+Stanford,1390,automatic
+Marquette,1266,automatic
+Clemson,1155,automatic
+Tennessee,1397,automatic
+Davidson,1172,automatic
+Michigan St.,1277,automatic
+Xavier,1462,automatic
+Texas A&M,1401,automatic
+West Virginia,1452,automatic
+Kansas St.,1243,automatic
+Drake,1179,automatic
+Purdue,1345,automatic
+Pittsburgh,1338,automatic
+Connecticut,1163,automatic
+Arizona,1112,automatic
+Gonzaga,1211,automatic
+Notre Dame,1323,automatic
+Butler,1139,automatic
+USC,1425,automatic
+Indiana,1231,automatic
+New Mexico,1307,automatic
+Ohio St.,1326,automatic
+Virginia Tech,1439,automatic
+Mississippi St.,1280,automatic
+BYU,1140,automatic
+Nebraska,1304,automatic
+Miami FL,1274,automatic
+Arkansas,1116,automatic
+Florida,1196,automatic
+Baylor,1124,automatic
+Oregon,1332,automatic
+Illinois,1228,automatic
+Syracuse,1393,automatic
+UNLV,1424,automatic
+Saint Mary's,1388,manual
+Villanova,1437,automatic
+Oklahoma,1328,automatic
+Western Kentucky,1443,manual
+Saint Joseph's,1386,manual
+Missouri,1281,automatic
+Mississippi,1279,automatic
+Georgia Tech,1210,automatic
+Florida St.,1199,automatic
+Vanderbilt,1435,automatic
+Arizona St.,1113,automatic
+Maryland,1268,automatic
+Massachusetts,1269,automatic
+Illinois St.,1229,automatic
+Southern Illinois,1356,manual
+Kent St.,1245,manual
+Oklahoma St.,1329,automatic
+Minnesota,1278,automatic
+Washington,1449,automatic
+California,1143,automatic
+Wake Forest,1448,automatic
+UAB,1412,automatic
+Temple,1396,automatic
+Kentucky,1246,automatic
+VCU,1433,automatic
+Houston,1222,automatic
+Dayton,1173,automatic
+Tulsa,1409,automatic
+Creighton,1166,automatic
+South Alabama,1375,automatic
+Utah,1428,automatic
+Alabama,1104,automatic
+Rhode Island,1348,automatic
+Bradley,1133,automatic
+Akron,1103,automatic
+IUPUI,1237,automatic
+Oral Roberts,1331,automatic
+Duquesne,1182,automatic
+Missouri St.,1283,automatic
+Virginia,1438,automatic
+Providence,1344,automatic
+George Mason,1206,automatic
+Miami OH,1275,automatic
+Texas Tech,1403,automatic
+Charlotte,1150,automatic
+Georgia,1208,automatic
+New Mexico St.,1308,automatic
+San Diego St.,1361,automatic
+Western Michigan,1444,manual
+South Carolina,1376,automatic
+UCF,1416,automatic
+Boston College,1130,automatic
+Siena,1373,automatic
+LSU,1261,automatic
+Southern Miss,1379,automatic
+Cal St. Fullerton,1168,manual
+North Carolina St.,1301,manual
+Ohio,1325,automatic
+UTEP,1431,automatic
+DePaul,1177,automatic
+Cincinnati,1153,automatic
+Cleveland St.,1156,automatic
+South Florida,1378,automatic
+Nevada,1305,automatic
+UNC Greensboro,1422,automatic
+Seton Hall,1371,automatic
+Winthrop,1457,automatic
+San Diego,1360,automatic
+Stephen F. Austin,1372,manual
+Iowa St.,1235,automatic
+Colorado,1160,automatic
+Illinois Chicago,1227,manual
+Wright St.,1460,automatic
+Old Dominion,1330,automatic
+Northern Iowa,1320,automatic
+Portland St.,1340,automatic
+Utah St.,1429,automatic
+Michigan,1276,automatic
+Penn St.,1336,automatic
+Valparaiso,1434,automatic
+Auburn,1120,automatic
+North Texas,1317,automatic
+Rider,1351,automatic
+Indiana St.,1232,automatic
+Iowa,1234,automatic
+North Dakota St.,1295,manual
+Marshall,1267,automatic
+Cornell,1165,automatic
+UC Santa Barbara,1364,automatic
+Boise St.,1129,automatic
+Robert Morris,1352,automatic
+Cal St. Northridge,1169,manual
+Georgia Southern,1204,manual
+Sam Houston St.,1358,automatic
+St. John's,1385,automatic
+UMBC,1420,automatic
+Air Force,1102,automatic
+La Salle,1247,automatic
+Richmond,1350,automatic
+Brown,1135,automatic
+Wichita St.,1455,automatic
+Green Bay,1453,manual
+Oakland,1324,automatic
+Belmont,1125,automatic
+Niagara,1310,automatic
+Pacific,1334,automatic
+Fordham,1200,automatic
+Northeastern,1318,automatic
+Saint Louis,1387,manual
+Marist,1265,automatic
+Appalachian St.,1111,automatic
+Northern Arizona,1319,automatic
+American,1110,manual
+Santa Clara,1365,automatic
+UNC Wilmington,1423,automatic
+Milwaukee,1454,manual
+UC Irvine,1414,automatic
+Tulane,1408,automatic
+Lamar,1249,automatic
+Chattanooga,1151,automatic
+George Washington,1203,manual
+College of Charleston,1158,manual
+Austin Peay,1122,automatic
+Middle Tennessee,1292,manual
+Loyola MD,1259,automatic
+Mount St. Mary's,1291,manual
+TCU,1395,automatic
+Holy Cross,1221,automatic
+Northwestern,1321,automatic
+Rutgers,1353,automatic
+Albany,1107,manual
+Morgan St.,1288,automatic
+UNC Asheville,1421,automatic
+Eastern Michigan,1185,manual
+Vermont,1436,automatic
+Buffalo,1138,automatic
+Wyoming,1461,automatic
+Central Michigan,1141,manual
+New Orleans,1309,automatic
+Weber St.,1451,automatic
+UT Arlington,1426,automatic
+Little Rock,1114,manual
+Elon,1189,automatic
+Fresno St.,1201,automatic
+East Tennessee St.,1190,manual
+William & Mary,1456,automatic
+Gardner Webb,1205,automatic
+High Point,1219,automatic
+Lipscomb,1252,automatic
+Lafayette,1248,automatic
+Loyola Chicago,1260,automatic
+Louisiana Lafayette,1418,manual
+Colgate,1159,automatic
+Montana,1285,automatic
+Murray St.,1293,automatic
+Fort Wayne,1236,manual
+Navy,1298,automatic
+St. Bonaventure,1382,automatic
+Central Connecticut,1148,manual
+Hofstra,1220,automatic
+Florida Atlantic,1194,manual
+Fairfield,1193,automatic
+East Carolina,1187,automatic
+Wofford,1459,automatic
+Sacred Heart,1357,automatic
+Bowling Green,1132,automatic
+Boston University,1131,manual
+Youngstown St.,1464,automatic
+Evansville,1191,automatic
+Delaware,1174,automatic
+Southeastern Louisiana,1368,manual
+James Madison,1241,automatic
+Southern Utah,1381,automatic
+LIU Brooklyn,1254,automatic
+Binghamton,1127,automatic
+Liberty,1251,automatic
+Hampton,1214,automatic
+Alabama St.,1106,automatic
+Utah Valley,1430,automatic
+Hawaii,1218,automatic
+Jacksonville,1239,automatic
+Iona,1233,automatic
+Ball St.,1123,automatic
+Tennessee St.,1398,automatic
+Manhattan,1264,automatic
+Toledo,1405,automatic
+Wagner,1447,automatic
+Oregon St.,1333,automatic
+Towson,1406,automatic
+Western Carolina,1441,manual
+Yale,1463,automatic
+Denver,1176,automatic
+Northern Colorado,1294,manual
+Detroit,1178,automatic
+Eastern Washington,1186,manual
+Troy,1407,automatic
+Pepperdine,1337,automatic
+Hartford,1216,automatic
+UMKC,1282,manual
+Bucknell,1137,automatic
+Montana St.,1286,automatic
+Lehigh,1250,automatic
+Quinnipiac,1346,automatic
+McNeese St.,1270,automatic
+Colorado St.,1161,automatic
+Georgia St.,1209,automatic
+Nicholls St.,1311,automatic
+Tennessee Martin,1404,manual
+Tennessee Tech,1399,automatic
+Northwestern St.,1322,manual
+UT Rio Grande Valley,1410,manual
+San Francisco,1362,automatic
+Texas St.,1402,automatic
+FIU,1198,manual
+Western Illinois,1442,manual
+Drexel,1180,automatic
+San Jose St.,1363,automatic
+Columbia,1162,automatic
+Louisiana Monroe,1419,manual
+Northern Illinois,1296,manual
+VMI,1440,automatic
+Arkansas St.,1117,automatic
+Texas A&M Corpus Chris,1394,manual
+Army,1119,automatic
+Chicago St.,1152,automatic
+South Dakota St.,1355,manual
+Portland,1339,automatic
+SMU,1374,automatic
+Saint Peter's,1389,manual
+Cal Poly,1142,automatic
+Stetson,1391,automatic
+Centenary,1147,automatic
+New Hampshire,1306,automatic
+Delaware St.,1175,automatic
+Eastern Kentucky,1184,manual
+Coastal Carolina,1157,manual
+Penn,1335,automatic
+UTSA,1427,manual
+Harvard,1217,automatic
+Idaho,1225,automatic
+Mercer,1273,automatic
+Central Arkansas,1146,manual
+USC Upstate,1367,manual
+UC Riverside,1415,automatic
+Morehead St.,1287,automatic
+Furman,1202,automatic
+Norfolk St.,1313,automatic
+Idaho St.,1226,automatic
+Campbell,1144,automatic
+Coppin St.,1164,automatic
+Savannah St.,1366,automatic
+Stony Brook,1392,automatic
+Rice,1349,automatic
+Presbyterian,1342,automatic
+Samford,1359,automatic
+St. Francis NY,1383,automatic
+Radford,1347,automatic
+Florida A&M,1197,automatic
+Monmouth,1284,manual
+Long Beach St.,1253,automatic
+Canisius,1145,automatic
+Princeton,1343,automatic
+Kennesaw St.,1244,manual
+Fairleigh Dickinson,1192,manual
+Mississippi Valley St.,1290,manual
+Southeast Missouri St.,1369,manual
+Florida Gulf Coast,1195,manual
+North Carolina A&T,1299,manual
+St. Francis PA,1384,automatic
+Charleston Southern,1149,manual
+Dartmouth,1171,automatic
+South Carolina St.,1354,manual
+Jackson St.,1238,automatic
+Jacksonville St.,1240,automatic
+Alabama A&M,1105,automatic
+Eastern Illinois,1183,manual
+Cal St. Bakersfield,1167,manual
+Louisiana Tech,1256,automatic
+Southern,1380,manual
+UC Davis,1413,automatic
+Maine,1263,automatic
+Bethune Cookman,1126,automatic
+Winston Salem St.,1445,manual
+Longwood,1255,automatic
+The Citadel,1154,manual
+Arkansas Pine Bluff,1115,manual
+Sacramento St.,1170,manual
+Prairie View A&M,1341,manual
+Loyola Marymount,1258,manual
+Texas Southern,1411,manual
+North Florida,1316,automatic
+Grambling St.,1212,manual
+North Carolina Central,1300,manual
+Alcorn St.,1108,automatic
+Howard,1224,automatic
+Maryland Eastern Shore,1271,manual
+NJIT,1312,automatic
+Arkansas Little Rock,1114,manual
+IPFW,1236,manual
+SIU Edwardsville,1188,manual
+Houston Baptist,1223,manual
+Bryant,1136,automatic
+Seattle,1370,automatic
+South Dakota,1377,automatic
+North Dakota,1315,automatic
+Nebraska Omaha,1303,manual
+Northern Kentucky,1297,manual
+Grand Canyon,1213,automatic
+Incarnate Word,1230,automatic
+UMass Lowell,1262,manual
+Abilene Christian,1101,manual
+Cal Baptist,1465,automatic
+North Alabama,1466,automatic
+Merrimack,1467,automatic
+Bellarmine,1468,automatic
+Tarleton St.,1470,automatic
+UC San Diego,1471,automatic
+Dixie St.,1469,manual
+St. Thomas,1472,manual
+Utah Tech,1469,automatic
+Queens,1474,manual
+Southern Indiana,1475,automatic
+Texas A&M Commerce,1477,manual
+Stonehill,1476,automatic
+Lindenwood,1473,automatic
+Houston Christian,1223,manual
